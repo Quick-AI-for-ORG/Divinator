@@ -1,0 +1,94 @@
+Height:
+height_short
+height_average
+height_tall
+
+Build/Body Type:
+build_slim
+build_average
+build_muscular
+build_heavyset
+
+Hair Length:
+hair_bald
+hair_short
+hair_medium
+hair_long
+
+Hair Texture:
+hair_straight
+hair_wavy
+hair_curly
+hair_coily
+
+Hair Color:
+hair_black
+hair_brown
+hair_blonde
+hair_red
+hair_white
+hair_gray
+hair_blue
+hair_pink
+hair_green
+
+Eye Color:
+eyes_brown
+eyes_blue
+eyes_green
+eyes_gray
+eyes_black
+eyes_red
+eyes_purple
+eyes_gold
+
+Facial Hair:
+facial_hair_none
+facial_hair_beard
+facial_hair_mustache
+facial_hair_stubble
+facial_hair_goatee
+
+Tattoos:
+tattoos_none
+tattoos_visible
+tattoos_full_body
+
+Scars:
+scars_none
+scars_few
+scars_many
+
+Piercings:
+piercings_none
+piercings_ear
+piercings_facial
+piercings_multiple
+
+Body Mods (fantasy/sci-fi):
+cybernetic_implants
+mechanical_limbs
+glowing_eyes
+wings
+horns
+tail
+robotic_voice
+
+Clothing Style:
+clothing_formal
+clothing_casual
+clothing_combat
+clothing_fantasy
+clothing_sci_fi
+clothing_military
+clothing_stealth
+clothing_royal
+
+Accessories:
+accessory_glasses
+accessory_hat
+accessory_helmet
+accessory_cape
+accessory_jewelry
+accessory_mask
+accessory_shades
