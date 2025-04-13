@@ -1,0 +1,101 @@
+Name,Material,Color_Common,Size_Category,Is_Electric,Is_Movable,Is_Sharp,Is_Fragile,Common_Location,Is_Tool,Is_Consumable,Is_Decorative,Is_Office_Item
+Backpack,Glass,White,Large,False,True,False,True,Garage,False,False,False,False
+Laptop,Fabric,Brown,Small,True,True,False,False,Kitchen,False,False,False,False
+Smartphone,Wood,Yellow,Small,True,True,False,False,Living Room,False,False,False,False
+Book,Ceramic,Gray,Small,False,True,False,True,Living Room,False,False,False,False
+Pen,Fabric,White,Small,False,True,False,False,Living Room,False,False,False,True
+Pencil,Fabric,Yellow,Large,False,True,False,False,Outdoors,False,False,False,True
+Notebook,Paper,Brown,Small,False,True,False,False,Living Room,False,False,False,True
+Chair,Metal,White,Medium,False,True,False,False,Garage,False,False,False,False
+Table,Ceramic,Brown,Small,False,True,False,True,Garage,False,False,False,False
+Desk,Paper,Yellow,Small,False,True,False,False,Bedroom,False,False,False,False
+Lamp,Fabric,Blue,Large,True,True,False,False,Bathroom,False,False,False,False
+Television,Paper,Transparent,Medium,True,True,False,False,Office,False,False,False,False
+Remote Control,Plastic,Brown,Large,False,True,False,False,Bedroom,False,False,False,False
+Microwave,Paper,Brown,Large,True,True,False,False,Living Room,False,False,False,False
+Toaster,Rubber,Gray,Large,True,True,False,False,Kitchen,False,False,False,False
+Refrigerator,Paper,Gray,Medium,True,True,False,False,Living Room,False,False,False,False
+Blender,Wood,Green,Medium,True,True,False,False,Bathroom,False,False,False,False
+Clock,Fabric,Blue,Large,False,True,False,False,Office,False,False,False,False
+Watch,Wood,Yellow,Large,False,True,False,False,Bathroom,False,False,False,False
+Sunglasses,Plastic,Blue,Large,False,True,False,False,Garage,False,False,False,False
+Wallet,Metal,Brown,Large,False,True,False,False,Outdoors,False,False,False,False
+Key,Plastic,Yellow,Large,False,True,False,False,Office,False,False,False,False
+Umbrella,Rubber,Yellow,Small,False,True,False,False,Bathroom,False,False,False,False
+Bottle,Paper,Brown,Medium,False,True,False,False,Kitchen,False,False,False,False
+Mug,Paper,Red,Medium,False,True,False,False,Living Room,False,False,False,False
+Cup,Fabric,Green,Medium,False,True,False,False,Bathroom,False,False,False,False
+Plate,Glass,Gray,Small,False,True,False,True,Outdoors,False,False,False,False
+Fork,Electronic,Transparent,Small,False,True,False,False,Outdoors,False,False,False,False
+Spoon,Plastic,Yellow,Medium,False,True,False,False,Kitchen,False,False,False,False
+Knife,Wood,White,Large,False,True,True,False,Living Room,False,False,False,False
+Headphones,Metal,Transparent,Small,True,True,False,False,Office,False,False,False,False
+Speaker,Metal,Transparent,Medium,True,True,False,False,Bathroom,False,False,False,False
+Camera,Glass,Red,Small,True,True,False,True,Outdoors,False,False,False,False
+Tripod,Paper,Red,Small,True,True,False,False,Living Room,False,False,False,False
+Fan,Paper,Red,Small,True,True,False,False,Bedroom,False,False,False,False
+Heater,Metal,Blue,Small,True,True,False,False,Bedroom,False,False,False,False
+Air Conditioner,Plastic,Gray,Medium,True,True,False,False,Bedroom,False,False,False,False
+Iron,Ceramic,Yellow,Small,True,True,False,True,Living Room,False,False,False,False
+Vacuum Cleaner,Plastic,Blue,Large,True,True,False,False,Garage,False,False,False,False
+Broom,Metal,White,Small,False,True,False,False,Office,True,False,False,False
+Rug,Glass,Transparent,Small,False,True,False,True,Outdoors,False,False,True,False
+Curtain,Ceramic,Transparent,Medium,False,True,False,True,Garage,False,False,True,False
+Pillow,Glass,Gray,Large,False,True,False,True,Living Room,False,False,False,False
+Blanket,Wood,Black,Medium,False,True,False,False,Outdoors,False,False,False,False
+Mirror,Glass,Red,Large,False,True,False,True,Outdoors,False,False,True,False
+Painting,Plastic,Transparent,Large,False,True,False,False,Kitchen,False,False,True,False
+Calendar,Paper,Gray,Small,False,True,False,False,Kitchen,False,False,False,False
+Whiteboard,Ceramic,Gray,Small,False,True,False,True,Living Room,False,False,False,True
+Marker,Rubber,Red,Medium,False,True,False,False,Living Room,False,False,False,False
+Scissors,Ceramic,Gray,Large,False,True,True,True,Kitchen,False,False,False,False
+Tape,Wood,Gray,Large,False,True,False,False,Bedroom,False,False,False,False
+Glue,Plastic,White,Medium,False,True,False,False,Living Room,False,False,False,False
+Paper,Plastic,Red,Medium,False,True,False,False,Bedroom,False,False,False,True
+Envelope,Ceramic,Yellow,Large,False,True,False,True,Bedroom,False,False,False,False
+Stapler,Paper,Transparent,Medium,False,True,False,False,Garage,False,False,False,True
+Hole Punch,Electronic,Green,Large,False,True,False,False,Bedroom,False,False,False,False
+File Folder,Paper,Red,Large,False,True,False,False,Bathroom,False,False,False,False
+Clipboard,Glass,Transparent,Medium,False,True,False,True,Living Room,False,False,False,True
+Calculator,Plastic,Blue,Small,False,True,False,False,Bedroom,False,False,False,True
+Flashlight,Rubber,Red,Small,True,True,False,False,Bedroom,False,False,False,False
+Battery,Paper,Yellow,Medium,False,True,False,False,Office,False,False,False,False
+Charger,Rubber,Black,Medium,True,True,False,False,Bathroom,False,False,False,False
+Extension Cord,Wood,Black,Small,False,True,False,False,Bathroom,False,False,False,False
+Power Strip,Glass,Brown,Large,False,True,False,True,Outdoors,False,False,False,False
+Screwdriver,Glass,Red,Medium,False,True,True,True,Living Room,True,False,False,False
+Hammer,Glass,Black,Small,False,True,False,True,Bathroom,True,False,False,False
+Wrench,Fabric,Brown,Medium,False,True,False,False,Bathroom,True,False,False,False
+Pliers,Ceramic,Green,Small,False,True,False,True,Bathroom,True,False,False,False
+Nail,Glass,Yellow,Small,False,True,True,True,Living Room,False,False,False,False
+Screw,Glass,White,Medium,False,True,False,True,Office,False,False,False,False
+Shovel,Plastic,Green,Medium,False,True,False,False,Bathroom,True,False,False,False
+Rake,Paper,White,Large,False,True,False,False,Office,True,False,False,False
+Hose,Rubber,Transparent,Large,False,True,False,False,Bathroom,False,False,False,False
+Drill,Plastic,Brown,Small,True,True,False,False,Office,True,False,False,False
+Ladder,Rubber,Blue,Medium,False,True,False,False,Bedroom,True,False,False,False
+Bucket,Glass,Black,Small,False,True,False,True,Living Room,False,False,False,False
+Trash Can,Electronic,Red,Small,False,True,False,False,Kitchen,False,False,False,False
+Recycling Bin,Electronic,Blue,Large,False,True,False,False,Bedroom,False,False,False,False
+Soap,Rubber,Black,Medium,False,True,False,False,Bathroom,False,True,False,False
+Toothbrush,Rubber,Brown,Medium,False,True,False,False,Bedroom,False,False,False,False
+Toothpaste,Rubber,Red,Medium,False,True,False,False,Kitchen,False,True,False,False
+Towel,Electronic,White,Medium,False,True,False,False,Outdoors,False,False,False,False
+Shampoo,Ceramic,Yellow,Large,False,True,False,True,Kitchen,False,True,False,False
+Conditioner,Electronic,Transparent,Small,False,True,False,False,Living Room,False,False,False,False
+Razor,Paper,Green,Large,False,True,True,False,Garage,False,False,False,False
+Comb,Ceramic,Red,Small,False,True,False,True,Living Room,False,False,False,False
+Brush,Wood,White,Large,False,True,False,False,Bathroom,False,False,False,False
+Lip Balm,Fabric,Yellow,Small,False,True,False,False,Kitchen,False,False,False,False
+Deodorant,Plastic,Red,Small,False,True,False,False,Living Room,False,False,False,False
+Lotion,Wood,Yellow,Large,False,True,False,False,Living Room,False,True,False,False
+Hand Sanitizer,Paper,Gray,Medium,False,True,False,False,Bedroom,False,True,False,False
+Mask,Fabric,Blue,Small,False,True,False,False,Kitchen,False,False,False,False
+Thermometer,Glass,Black,Medium,True,True,False,True,Garage,False,False,False,False
+First Aid Kit,Ceramic,White,Small,False,True,False,True,Bathroom,False,False,False,False
+Bandage,Glass,Brown,Small,False,True,False,True,Kitchen,False,False,False,False
+Glasses,Ceramic,Green,Large,False,True,False,True,Garage,False,False,False,False
+Matches,Rubber,Brown,Medium,False,True,False,False,Bedroom,False,True,False,False
+Lighter,Electronic,Transparent,Large,False,True,False,False,Office,False,False,False,False
+Candle,Rubber,Transparent,Small,False,True,False,False,Garage,False,False,True,False
+Batteries,Electronic,Red,Large,False,True,False,False,Outdoors,False,True,False,False

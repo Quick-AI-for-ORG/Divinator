@@ -1,0 +1,91 @@
+Name,Type,Continent,Country,Is_Capital,Is_Natural,Is_Man_Made,Is_Tourist_Attraction,Famous_For,UNESCO_Site,Population_Millions,Language,Climate,Has_Historical_Significance,Known_For_Modernity
+France,Country,Europe,France,False,False,False,True,Tourism,False,37.98,Mandarin,Tropical,False,False
+Japan,Country,Asia,Japan,False,False,False,True,Tourism,False,32.7,Russian,Cold,False,False
+Brazil,Country,South America,Brazil,False,False,False,True,Tourism,False,19.13,English,Temperate,False,False
+Egypt,Country,Africa,Egypt,False,False,False,True,Tourism,False,18.95,English,Arid,False,False
+Canada,Country,North America,Canada,False,False,False,True,Tourism,False,17.6,Mandarin,Temperate,False,False
+India,Country,Asia,India,False,False,False,True,Tourism,False,11.42,Mandarin,Arid,False,False
+Italy,Country,Europe,Italy,False,False,False,True,Tourism,False,1.68,Hindi,Arid,False,False
+Australia,Country,Oceania,Australia,False,False,False,True,Tourism,False,2.39,French,Arid,False,False
+South Africa,Country,Africa,South Africa,False,False,False,True,Tourism,False,2.43,Portuguese,Tropical,False,False
+Mexico,Country,North America,Mexico,False,False,False,True,Tourism,False,4.28,French,Tropical,False,False
+Germany,Country,Europe,Germany,False,False,False,True,Tourism,False,6.64,Russian,Cold,False,False
+China,Country,Asia,China,False,False,False,True,Tourism,False,14.47,Russian,Tropical,False,False
+United Kingdom,Country,Europe,United Kingdom,False,False,False,True,Tourism,False,33.0,Russian,Temperate,False,False
+United States,Country,North America,United States,False,False,False,True,Tourism,False,13.74,English,Tropical,False,False
+Russia,Country,Europe,Russia,False,False,False,True,Tourism,False,39.1,French,Cold,False,False
+Paris,City,South America,France,True,False,False,True,Tourism,False,39.23,French,Arid,False,False
+Tokyo,City,Oceania,Japan,True,False,False,True,Modernity,False,30.22,Portuguese,Cold,False,True
+Rio de Janeiro,City,Europe,Brazil,False,False,False,True,Tourism,False,8.17,Mandarin,Temperate,False,False
+Cairo,City,North America,Egypt,True,False,False,True,History,False,38.64,Arabic,Arid,True,False
+Toronto,City,Africa,Italy,False,False,False,True,Tourism,False,21.05,Arabic,Temperate,False,False
+New Delhi,City,Africa,India,True,False,False,True,Tourism,False,23.36,Arabic,Cold,False,False
+Rome,City,Africa,Italy,True,False,False,True,History,False,30.13,Spanish,Arid,True,False
+Sydney,City,South America,India,False,False,False,True,Tourism,False,2.78,Portuguese,Tropical,False,False
+Cape Town,City,Oceania,South Africa,False,False,False,True,Tourism,False,12.11,English,Cold,False,False
+Mexico City,City,Asia,Mexico,False,False,False,True,Tourism,False,1.73,Portuguese,Tropical,False,False
+Berlin,City,Africa,Germany,True,False,False,True,Tourism,False,11.42,Hindi,Temperate,False,False
+Beijing,City,Asia,China,True,False,False,True,History,False,9.77,Hindi,Tropical,True,False
+London,City,Europe,United Kingdom,True,False,False,True,Tourism,False,24.84,Russian,Cold,False,False
+New York City,City,Oceania,United States,False,False,False,True,Modernity,False,24.21,Portuguese,Cold,False,True
+Moscow,City,South America,France,True,False,False,True,Tourism,False,14.38,Hindi,Arid,False,False
+Dubai,City,North America,UAE,False,False,False,True,Modernity,False,6.92,Russian,Tropical,False,True
+Istanbul,City,South America,Turkey,False,False,False,True,Tourism,False,28.21,Portuguese,Arid,False,False
+Bangkok,City,North America,Thailand,False,False,False,True,Tourism,False,2.26,French,Cold,False,False
+Lagos,City,South America,Brazil,False,False,False,True,Tourism,False,4.24,Hindi,Arid,False,False
+Barcelona,City,Africa,Spain,False,False,False,True,Tourism,False,30.28,Russian,Cold,False,False
+Eiffel Tower,Landmark,Europe,France,False,False,True,True,History,False,,Spanish,Tropical,True,False
+Mount Fuji,Landmark,South America,Japan,False,True,False,True,History,False,,Hindi,Cold,True,False
+Christ the Redeemer,Landmark,North America,Brazil,False,False,True,True,History,False,,English,Arid,True,False
+Pyramids of Giza,Landmark,South America,Egypt,False,False,True,True,History,True,,Russian,Tropical,True,False
+Niagara Falls,Landmark,North America,Italy,False,True,False,True,History,False,,Spanish,Cold,True,False
+Taj Mahal,Landmark,South America,India,False,False,True,True,History,True,,French,Temperate,True,False
+Colosseum,Landmark,North America,Italy,False,False,True,True,History,True,,Arabic,Tropical,True,False
+Sydney Opera House,Landmark,Europe,Italy,False,False,True,True,History,False,,Mandarin,Tropical,True,False
+Table Mountain,Landmark,Asia,South Africa,False,True,False,True,History,False,,Portuguese,Cold,True,False
+Chichen Itza,Landmark,Africa,Mexico,False,False,True,True,History,True,,Arabic,Cold,True,False
+Brandenburg Gate,Landmark,South America,Germany,False,False,True,True,History,False,,Mandarin,Arid,True,False
+Great Wall of China,Landmark,Africa,China,False,False,True,True,History,True,,French,Arid,True,False
+Big Ben,Landmark,South America,United Kingdom,False,False,True,True,History,False,,Portuguese,Tropical,True,False
+Statue of Liberty,Landmark,North America,United States,False,False,True,True,History,False,,Russian,Cold,True,False
+Red Square,Landmark,Africa,USA,False,False,True,True,History,False,,Spanish,Tropical,True,False
+Burj Khalifa,Landmark,North America,UAE,False,False,True,True,History,False,,Mandarin,Temperate,True,False
+Hagia Sophia,Landmark,South America,Turkey,False,False,True,True,History,False,,Hindi,Cold,True,False
+Grand Palace,Landmark,Oceania,Thailand,False,False,True,True,History,False,,Spanish,Temperate,True,False
+Victoria Falls,Landmark,North America,Zambia/Zimbabwe,False,True,False,True,History,False,,Portuguese,Cold,True,False
+Sagrada Familia,Landmark,North America,Spain,False,False,True,True,History,False,,Arabic,Temperate,True,False
+Athens,City,South America,Greece,True,False,False,True,History,False,9.74,French,Cold,True,False
+Lisbon,City,Europe,Brazil,True,False,False,True,Tourism,False,24.78,Spanish,Cold,False,False
+Seoul,City,Oceania,France,True,False,False,True,Modernity,False,38.12,English,Cold,False,True
+Los Angeles,City,South America,United States,False,False,False,True,Tourism,False,20.94,Arabic,Tropical,False,False
+Buenos Aires,City,North America,Brazil,False,False,False,True,Tourism,False,29.2,Arabic,Tropical,False,False
+San Francisco,City,North America,United States,False,False,False,True,Tourism,False,37.55,Arabic,Arid,False,False
+Jakarta,City,Asia,Brazil,False,False,False,True,Tourism,False,3.53,English,Tropical,False,False
+Tehran,City,South America,USA,True,False,False,True,Tourism,False,18.91,Russian,Tropical,False,False
+Baghdad,City,Asia,USA,True,False,False,True,Tourism,False,20.51,French,Arid,False,False
+Nairobi,City,Asia,Japan,True,False,False,True,Tourism,False,19.03,French,Temperate,False,False
+Vatican City,Country,Europe,Vatican City,False,False,False,True,Tourism,False,2.26,Portuguese,Cold,False,False
+Thailand,Country,Asia,Thailand,False,False,False,True,Tourism,False,3.74,Portuguese,Arid,False,False
+Argentina,Country,South America,Argentina,False,False,False,True,Tourism,False,21.96,English,Cold,False,False
+South Korea,Country,Asia,South Korea,False,False,False,True,Tourism,False,33.28,English,Arid,False,False
+Portugal,Country,Europe,Portugal,False,False,False,True,Tourism,False,33.3,English,Arid,False,False
+Greece,Country,Europe,Greece,False,False,False,True,Tourism,False,28.95,Russian,Cold,False,False
+Iran,Country,Asia,Iran,False,False,False,True,Tourism,False,5.04,Mandarin,Temperate,False,False
+Kenya,Country,Africa,Kenya,False,False,False,True,Tourism,False,7.59,Portuguese,Arid,False,False
+Iraq,Country,Asia,Iraq,False,False,False,True,Tourism,False,36.61,Russian,Tropical,False,False
+Indonesia,Country,Asia,Indonesia,False,False,False,True,Tourism,False,4.79,French,Cold,False,False
+Acropolis,Landmark,Oceania,Greece,False,False,True,True,History,False,,Russian,Tropical,True,False
+Petra,Landmark,Africa,Jordan,False,False,True,True,History,True,,Hindi,Arid,True,False
+Golden Gate Bridge,Landmark,Oceania,United States,False,False,True,True,History,False,,Russian,Arid,True,False
+Angkor Wat,Landmark,North America,Cambodia,False,False,True,True,History,True,,Mandarin,Arid,True,False
+Machu Picchu,Landmark,South America,Peru,False,False,True,True,History,True,,English,Tropical,True,False
+Stonehenge,Landmark,Asia,United Kingdom,False,False,True,True,History,True,,Mandarin,Temperate,True,False
+Louvre Museum,Landmark,Asia,Brazil,False,False,True,True,History,False,,Hindi,Arid,True,False
+CN Tower,Landmark,Africa,India,False,False,True,True,History,False,,Spanish,Arid,True,False
+Hollywood Sign,Landmark,North America,United States,False,False,True,True,History,False,,Russian,Arid,True,False
+The Shard,Landmark,Asia,United Kingdom,False,False,True,True,History,False,,Spanish,Tropical,True,False
+Forbidden City,Landmark,South America,China,False,False,True,True,History,False,,Mandarin,Cold,True,False
+Tower of Pisa,Landmark,Africa,Italy,False,False,True,True,History,False,,Arabic,Temperate,True,False
+Mount Everest,Landmark,Asia,Italy,False,True,False,True,History,False,,Mandarin,Tropical,True,False
+Galápagos Islands,Landmark,South America,Ecuador,False,True,False,True,History,False,,English,Arid,True,False
+Serengeti,Landmark,Africa,Tanzania,False,True,False,True,History,False,,Portuguese,Cold,True,False

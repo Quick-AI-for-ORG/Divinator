@@ -1,0 +1,101 @@
+Name,Category,Color,Texture,Taste,Is_Sweet,Is_Savory,Typical_Use,Cooked_or_Raw,Spiciness_Level,Common_Region,Plant_or_Animal,Allergen_Risk,Vegan_Friendly,Gluten_Content,Contains_Dairy,Contains_Nuts,Calories_per_100g,Shelf_Life_Days,Can_Be_Frozen,Is_Processed
+Apple,Fruit,Green,Juicy,Sweet,True,False,Snack,Raw,None,North America,Plant,False,True,False,False,False,55,30,False,False
+Banana,Fruit,Pink,Juicy,Sweet,True,False,Snack,Raw,None,Global,Plant,False,True,False,False,False,40,14,False,False
+Orange,Fruit,Brown,Juicy,Sweet,True,False,Snack,Raw,None,Global,Plant,False,True,False,False,False,44,25,False,False
+Strawberry,Fruit,Orange,Juicy,Sweet,True,False,Snack,Raw,None,Global,Plant,False,True,False,False,False,47,28,False,False
+Blueberry,Fruit,Green,Juicy,Sweet,True,False,Snack,Raw,None,Middle East,Plant,False,True,False,False,False,80,17,False,False
+Watermelon,Fruit,Purple,Juicy,Sweet,True,False,Snack,Raw,None,Asia,Plant,False,True,False,False,False,82,28,False,False
+Grapes,Fruit,Brown,Juicy,Sweet,True,False,Snack,Raw,None,Middle East,Plant,False,True,False,False,False,35,7,False,False
+Pear,Fruit,Green,Juicy,Sweet,True,False,Snack,Raw,None,North America,Plant,False,True,False,False,False,76,27,False,False
+Pineapple,Fruit,Purple,Juicy,Sweet,True,False,Snack,Raw,None,Global,Plant,False,True,False,False,False,30,28,False,False
+Mango,Fruit,Black,Juicy,Sweet,True,False,Snack,Raw,None,North America,Plant,False,True,False,False,False,88,9,False,False
+Carrot,Vegetable,Green,Fibrous,Bitter,False,False,Side Dish,Both,None,South America,Plant,False,True,False,False,False,57,19,True,False
+Broccoli,Vegetable,Purple,Fibrous,Bitter,False,False,Side Dish,Both,None,Asia,Plant,False,True,False,False,False,58,20,True,False
+Spinach,Vegetable,Brown,Fibrous,Bitter,False,False,Side Dish,Both,None,Middle East,Plant,False,True,False,False,False,40,13,True,False
+Tomato,Vegetable,Black,Fibrous,Bitter,False,False,Side Dish,Both,None,South America,Plant,False,True,False,False,False,21,11,True,False
+Cucumber,Vegetable,Brown,Fibrous,Bitter,False,False,Side Dish,Both,None,Africa,Plant,False,True,False,False,False,32,8,True,False
+Bell Pepper,Vegetable,Brown,Fibrous,Bitter,False,False,Side Dish,Both,None,South America,Plant,False,True,False,False,False,56,14,True,False
+Potato,Vegetable,Purple,Fibrous,Bitter,False,False,Side Dish,Both,None,Europe,Plant,False,True,False,False,False,47,8,True,False
+Onion,Vegetable,Orange,Fibrous,Bitter,False,False,Side Dish,Both,None,Africa,Plant,False,True,False,False,False,55,11,True,False
+Lettuce,Vegetable,Pink,Fibrous,Bitter,False,False,Side Dish,Both,None,Europe,Plant,False,True,False,False,False,54,15,True,False
+Zucchini,Vegetable,Orange,Fibrous,Bitter,False,False,Side Dish,Both,None,Africa,Plant,False,True,False,False,False,21,14,True,False
+Chicken,Meat,Purple,Chewy,Umami,False,True,Meal,Cooked,None,Europe,Animal,False,False,False,False,False,345,13,True,False
+Beef,Meat,Green,Chewy,Umami,False,True,Meal,Cooked,None,Africa,Animal,False,False,False,False,False,207,14,True,False
+Pork,Meat,Red,Chewy,Umami,False,True,Meal,Cooked,None,Africa,Animal,False,False,False,False,False,347,8,True,False
+Lamb,Meat,Pink,Chewy,Umami,False,True,Meal,Cooked,None,Europe,Animal,False,False,False,False,False,272,14,True,False
+Turkey,Meat,Green,Chewy,Umami,False,True,Meal,Cooked,None,South America,Animal,False,False,False,False,False,229,10,True,False
+Duck,Meat,Yellow,Chewy,Umami,False,True,Meal,Cooked,None,Middle East,Animal,False,False,False,False,False,311,6,True,False
+Bacon,Meat,Green,Chewy,Umami,False,True,Meal,Cooked,None,North America,Animal,False,False,False,False,False,193,8,True,False
+Sausage,Meat,Pink,Chewy,Umami,False,True,Meal,Cooked,None,North America,Animal,False,False,False,False,False,213,6,True,False
+Ham,Meat,Yellow,Chewy,Umami,False,True,Meal,Cooked,None,Africa,Animal,False,False,False,False,False,307,12,True,False
+Veal,Meat,Black,Chewy,Umami,False,True,Meal,Cooked,None,South America,Animal,False,False,False,False,False,364,14,True,False
+Milk,Dairy,Orange,Smooth,Umami,False,True,Side Dish,Both,None,Global,Animal,True,False,False,True,False,246,22,False,False
+Cheddar Cheese,Dairy,Brown,Smooth,Umami,False,True,Side Dish,Both,None,Africa,Animal,True,False,False,True,False,129,30,False,False
+Yogurt,Dairy,White,Smooth,Umami,False,True,Side Dish,Both,None,Middle East,Animal,True,False,False,True,False,88,8,False,False
+Butter,Dairy,White,Smooth,Umami,False,True,Side Dish,Both,None,South America,Animal,True,False,False,True,False,194,26,False,False
+Cream,Dairy,Purple,Smooth,Umami,False,True,Side Dish,Both,None,Middle East,Animal,True,False,False,True,False,51,15,False,False
+Mozzarella,Dairy,Orange,Smooth,Umami,False,True,Side Dish,Both,None,Middle East,Animal,True,False,False,True,False,193,22,False,False
+Feta Cheese,Dairy,Black,Smooth,Umami,False,True,Side Dish,Both,None,Africa,Animal,True,False,False,True,False,130,27,False,False
+Sour Cream,Dairy,Orange,Smooth,Umami,False,True,Side Dish,Both,None,Europe,Animal,True,False,False,True,False,168,29,False,False
+Cottage Cheese,Dairy,Pink,Smooth,Umami,False,True,Side Dish,Both,None,North America,Animal,True,False,False,True,False,192,30,False,False
+Gouda,Dairy,Green,Smooth,Umami,False,True,Side Dish,Both,None,Global,Animal,True,False,False,True,False,158,29,False,False
+Rice,Grain,Green,Soft,Neutral,False,True,Meal,Cooked,None,Africa,Plant,False,True,True,False,False,132,36,False,False
+Wheat Bread,Grain,Yellow,Soft,Neutral,False,True,Meal,Cooked,None,North America,Plant,False,True,True,False,False,291,92,False,False
+Oats,Grain,Yellow,Soft,Neutral,False,True,Meal,Cooked,None,Asia,Plant,False,True,True,False,False,212,88,False,False
+Barley,Grain,Red,Soft,Neutral,False,True,Meal,Cooked,None,Africa,Plant,False,True,True,False,False,226,117,False,False
+Quinoa,Grain,Black,Soft,Neutral,False,True,Meal,Cooked,None,Africa,Plant,False,True,True,False,False,135,310,False,False
+Couscous,Grain,Purple,Soft,Neutral,False,True,Meal,Cooked,None,Africa,Plant,False,True,True,False,False,102,181,False,False
+Cornmeal,Grain,Green,Soft,Neutral,False,True,Meal,Cooked,None,Africa,Plant,False,True,True,False,False,175,168,False,False
+Rye Bread,Grain,Black,Soft,Neutral,False,True,Meal,Cooked,None,Europe,Plant,False,True,True,False,False,257,220,False,False
+Millet,Grain,Yellow,Soft,Neutral,False,True,Meal,Cooked,None,Asia,Plant,False,True,True,False,False,174,297,False,False
+Crackers,Grain,Orange,Soft,Neutral,False,True,Meal,Cooked,None,Middle East,Plant,False,True,True,False,False,257,220,False,False
+Almond,Nut,Black,Crunchy,Umami,False,True,Snack,Raw,None,North America,Plant,True,True,False,False,True,278,150,False,False
+Cashew,Nut,Pink,Crunchy,Umami,False,True,Snack,Raw,None,Asia,Plant,True,True,False,False,True,319,64,False,False
+Peanut,Nut,Yellow,Crunchy,Umami,False,True,Snack,Raw,None,North America,Plant,True,True,False,False,True,516,151,False,False
+Walnut,Nut,Red,Crunchy,Umami,False,True,Snack,Raw,None,Europe,Plant,True,True,False,False,True,363,75,False,False
+Pistachio,Nut,Yellow,Crunchy,Umami,False,True,Snack,Raw,None,Africa,Plant,True,True,False,False,True,184,31,False,False
+Hazelnut,Nut,Brown,Crunchy,Umami,False,True,Snack,Raw,None,South America,Plant,True,True,False,False,True,246,81,False,False
+Macadamia,Nut,Green,Crunchy,Umami,False,True,Snack,Raw,None,North America,Plant,True,True,False,False,True,384,114,False,False
+Brazil Nut,Nut,Green,Crunchy,Umami,False,True,Snack,Raw,None,Global,Plant,True,True,False,False,True,469,149,False,False
+Pecan,Nut,Yellow,Crunchy,Umami,False,True,Snack,Raw,None,Global,Plant,True,True,False,False,True,329,173,False,False
+Chestnut,Nut,Orange,Crunchy,Umami,False,True,Snack,Raw,None,Europe,Plant,True,True,False,False,True,471,33,False,False
+Salmon,Seafood,Orange,Tender,Umami,False,True,Meal,Cooked,None,Europe,Animal,True,False,False,False,False,172,5,True,False
+Tuna,Seafood,Brown,Tender,Umami,False,True,Meal,Cooked,None,Europe,Animal,True,False,False,False,False,259,5,True,False
+Shrimp,Seafood,Brown,Tender,Umami,False,True,Meal,Cooked,None,North America,Animal,True,False,False,False,False,238,7,True,False
+Crab,Seafood,Orange,Tender,Umami,False,True,Meal,Cooked,None,Global,Animal,True,False,False,False,False,251,3,True,False
+Lobster,Seafood,Green,Tender,Umami,False,True,Meal,Cooked,None,South America,Animal,True,False,False,False,False,155,4,True,False
+Sardines,Seafood,Yellow,Tender,Umami,False,True,Meal,Cooked,None,Europe,Animal,True,False,False,False,False,244,2,True,False
+Cod,Seafood,Yellow,Tender,Umami,False,True,Meal,Cooked,None,Middle East,Animal,True,False,False,False,False,233,6,True,False
+Trout,Seafood,Purple,Tender,Umami,False,True,Meal,Cooked,None,Europe,Animal,True,False,False,False,False,247,6,True,False
+Octopus,Seafood,Brown,Tender,Umami,False,True,Meal,Cooked,None,Middle East,Animal,True,False,False,False,False,288,6,True,False
+Mussels,Seafood,Pink,Tender,Umami,False,True,Meal,Cooked,None,Asia,Animal,True,False,False,False,False,143,2,True,False
+Lentil,Legume,Orange,Soft,Neutral,False,True,Meal,Cooked,None,Asia,Plant,False,True,False,False,False,123,165,True,False
+Chickpea,Legume,Yellow,Soft,Neutral,False,True,Meal,Cooked,None,Asia,Plant,False,True,False,False,False,221,90,True,False
+Black Bean,Legume,White,Soft,Neutral,False,True,Meal,Cooked,None,Global,Plant,False,True,False,False,False,113,160,True,False
+Kidney Bean,Legume,Black,Soft,Neutral,False,True,Meal,Cooked,None,Middle East,Plant,False,True,False,False,False,212,307,True,False
+Pea,Legume,Pink,Soft,Neutral,False,True,Meal,Cooked,None,Europe,Plant,False,True,False,False,False,177,346,True,False
+Soybean,Legume,Green,Soft,Neutral,False,True,Meal,Cooked,None,Asia,Plant,False,True,False,False,False,243,291,True,False
+Green Bean,Legume,Purple,Soft,Neutral,False,True,Meal,Cooked,None,Middle East,Plant,False,True,False,False,False,198,332,True,False
+Navy Bean,Legume,White,Soft,Neutral,False,True,Meal,Cooked,None,Europe,Plant,False,True,False,False,False,233,252,True,False
+Pinto Bean,Legume,Black,Soft,Neutral,False,True,Meal,Cooked,None,Global,Plant,False,True,False,False,False,154,175,True,False
+Mung Bean,Legume,Brown,Soft,Neutral,False,True,Meal,Cooked,None,South America,Plant,False,True,False,False,False,136,313,True,False
+Cinnamon,Spice,Black,Fine,Bitter,False,True,Condiment,Cooked,Medium,Africa,Plant,False,True,False,False,False,41,436,False,True
+Black Pepper,Spice,Green,Fine,Bitter,False,True,Condiment,Cooked,Medium,North America,Plant,False,True,False,False,False,37,536,False,True
+Turmeric,Spice,Yellow,Fine,Bitter,False,True,Condiment,Cooked,Medium,Global,Plant,False,True,False,False,False,33,657,False,True
+Cumin,Spice,White,Fine,Bitter,False,True,Condiment,Cooked,Medium,South America,Plant,False,True,False,False,False,37,398,False,True
+Paprika,Spice,Black,Fine,Bitter,False,True,Condiment,Cooked,Medium,Asia,Plant,False,True,False,False,False,34,563,False,True
+Clove,Spice,Yellow,Fine,Bitter,False,True,Condiment,Cooked,Medium,South America,Plant,False,True,False,False,False,10,380,False,True
+Nutmeg,Spice,Pink,Fine,Bitter,False,True,Condiment,Cooked,Medium,Europe,Plant,False,True,False,False,False,43,379,False,True
+Ginger,Spice,Red,Fine,Bitter,False,True,Condiment,Cooked,Medium,North America,Plant,False,True,False,False,False,29,516,False,True
+Cardamom,Spice,Green,Fine,Bitter,False,True,Condiment,Cooked,Medium,Europe,Plant,False,True,False,False,False,26,694,False,True
+Mustard Seed,Spice,Red,Fine,Bitter,False,True,Condiment,Cooked,Medium,North America,Plant,False,True,False,False,False,27,214,False,True
+Ketchup,Condiment,Brown,Smooth,Salty,False,True,Condiment,Raw,Mild,South America,Plant,False,True,False,False,False,142,131,False,True
+Mayonnaise,Condiment,Red,Smooth,Salty,False,True,Condiment,Raw,Mild,South America,Plant,False,True,False,False,False,200,94,False,True
+Mustard,Condiment,Brown,Smooth,Salty,False,True,Condiment,Raw,Mild,South America,Plant,False,True,False,False,False,34,176,False,True
+Soy Sauce,Condiment,Red,Smooth,Salty,False,True,Condiment,Raw,Mild,Middle East,Plant,False,True,False,False,False,140,146,False,True
+Hot Sauce,Condiment,Pink,Smooth,Salty,False,True,Condiment,Raw,Mild,Asia,Plant,False,True,False,False,False,141,169,False,True
+Vinegar,Condiment,Green,Smooth,Salty,False,True,Condiment,Raw,Mild,Global,Plant,False,True,False,False,False,114,37,False,True
+Barbecue Sauce,Condiment,Yellow,Smooth,Salty,False,True,Condiment,Raw,Mild,South America,Plant,False,True,False,False,False,65,63,False,True
+Hummus,Condiment,Green,Smooth,Salty,False,True,Condiment,Raw,Mild,Africa,Plant,False,True,False,False,False,50,44,False,True
+Pesto,Condiment,Pink,Smooth,Salty,False,True,Condiment,Raw,Mild,South America,Plant,False,True,False,False,False,35,110,False,True
+Salsa,Condiment,Green,Smooth,Salty,False,True,Condiment,Raw,Mild,Middle East,Plant,False,True,False,False,False,159,101,False,True

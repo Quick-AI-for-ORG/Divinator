@@ -1,0 +1,88 @@
+Name,Category,Material,Color_Common,Is_Electronic,Is_Movable,Used_Indoors,Used_Outdoors,Can_Sit_On,Can_Lie_On,Can_Store_Items,Is_Hangable,Typical_Location,Size_Category,Weight_Category,Is_Fragile,Is_Decorative,Price_Estimate,Is_Common
+Chair,Furniture,Composite,Black,False,True,True,False,True,False,False,False,Garden,Large,Heavy,False,False,324,True
+Table,Furniture,Wood,Brown,False,True,True,False,False,False,False,False,Garage,Medium,Medium,False,False,354,True
+Bed,Furniture,Ceramic,Black,False,True,True,False,False,True,False,False,Office,Medium,Medium,True,False,379,True
+Sofa,Furniture,Fabric,White,False,True,True,False,True,True,False,False,Garden,Medium,Medium,False,False,216,True
+Desk,Furniture,Composite,Silver,False,True,True,False,False,False,True,False,Garden,Small,Light,False,False,41,True
+Stool,Furniture,Metal,Blue,False,True,True,False,True,False,False,False,Garage,Small,Light,False,False,266,True
+Bench,Furniture,Ceramic,Brown,False,True,True,False,True,False,False,False,Bedroom,Medium,Medium,True,False,98,True
+Dresser,Furniture,Wood,Brown,False,True,True,False,False,False,True,False,Office,Large,Heavy,False,False,111,True
+Wardrobe,Furniture,Fabric,Gray,False,True,True,False,False,False,True,False,Living Room,Large,Heavy,False,False,335,True
+Bookshelf,Furniture,Composite,Blue,False,True,True,False,False,False,True,False,Bedroom,Medium,Medium,False,False,169,True
+Coffee Table,Furniture,Fabric,Brown,False,True,True,False,False,False,False,False,Bedroom,Medium,Medium,False,False,184,True
+Nightstand,Furniture,Fabric,Blue,False,True,True,False,False,False,False,False,Garden,Large,Heavy,False,False,54,True
+TV Stand,Furniture,Glass,White,False,True,True,False,False,False,True,False,Bedroom,Small,Light,True,False,480,True
+Cabinet,Furniture,Metal,Silver,False,True,True,False,False,False,True,False,Bedroom,Medium,Medium,False,False,105,True
+Recliner,Furniture,Fabric,Silver,False,True,True,False,True,True,False,False,Bedroom,Small,Light,False,False,402,True
+Toaster,Appliance,Composite,White,True,False,True,False,False,False,False,False,Living Room,Medium,Medium,False,False,1406,True
+Microwave,Appliance,Glass,White,True,False,True,False,False,False,False,False,Garden,Medium,Medium,True,False,605,True
+Refrigerator,Appliance,Composite,Silver,True,False,True,False,False,False,False,False,Garden,Small,Light,False,False,1946,True
+Oven,Appliance,Ceramic,Blue,True,False,True,False,False,False,False,False,Garden,Medium,Medium,True,False,371,True
+Washing Machine,Appliance,Wood,Gray,True,False,True,False,False,False,False,False,Garden,Small,Light,False,False,687,True
+Dryer,Appliance,Plastic,Black,True,False,True,False,False,False,False,False,Office,Medium,Medium,False,False,746,True
+Blender,Appliance,Metal,Blue,True,False,True,False,False,False,False,False,Living Room,Small,Light,False,False,658,True
+Coffee Maker,Appliance,Metal,Brown,True,False,True,False,False,False,False,False,Kitchen,Medium,Medium,False,False,1528,True
+Electric Kettle,Appliance,Plastic,White,True,False,True,False,False,False,False,False,Bathroom,Large,Heavy,False,False,827,True
+Vacuum Cleaner,Appliance,Plastic,Brown,True,False,True,False,False,False,False,False,Garage,Large,Heavy,False,False,1414,True
+Hammer,Tool,Glass,Blue,False,True,True,False,False,False,False,False,Garden,Small,Light,True,False,361,True
+Screwdriver,Tool,Wood,Blue,False,True,True,False,False,False,False,False,Office,Small,Light,False,False,207,True
+Drill,Tool,Fabric,Beige,False,True,True,False,False,False,False,False,Living Room,Medium,Medium,False,False,369,True
+Saw,Tool,Plastic,Silver,False,True,True,False,False,False,False,False,Garage,Medium,Medium,False,False,359,True
+Wrench,Tool,Metal,Brown,False,True,True,False,False,False,False,False,Garden,Large,Heavy,False,False,267,True
+Pliers,Tool,Composite,Silver,False,True,True,False,False,False,False,False,Garage,Small,Light,False,False,147,True
+Tape Measure,Tool,Fabric,Blue,False,True,True,False,False,False,False,False,Living Room,Small,Light,False,False,142,True
+Level,Tool,Glass,Brown,False,True,True,False,False,False,False,False,Bedroom,Small,Light,True,False,482,True
+Toolbox,Tool,Fabric,Silver,False,True,True,False,False,False,True,False,Garden,Medium,Medium,False,False,105,True
+Ladder,Tool,Metal,Gray,False,True,True,False,False,False,False,False,Office,Medium,Medium,False,False,175,True
+Mirror,Decor,Fabric,Gray,False,True,True,False,False,False,False,True,Garden,Small,Light,False,True,311,True
+Vase,Decor,Plastic,Silver,False,True,True,False,False,False,False,False,Bedroom,Medium,Medium,False,True,332,True
+Painting,Decor,Composite,White,False,True,True,False,False,False,False,True,Living Room,Medium,Medium,False,True,225,True
+Clock,Decor,Plastic,Brown,False,True,True,False,False,False,False,True,Garden,Small,Light,False,True,472,True
+Lamp,Decor,Metal,Brown,False,True,True,False,False,False,False,True,Kitchen,Medium,Medium,False,True,93,True
+Curtains,Decor,Fabric,Black,False,True,True,False,False,False,False,True,Garage,Medium,Medium,False,True,21,True
+Candle,Decor,Composite,Beige,False,True,True,False,False,False,False,False,Bathroom,Large,Heavy,False,True,313,True
+Rug,Decor,Ceramic,Gray,False,True,True,False,False,False,False,False,Garden,Medium,Medium,True,True,214,True
+Wall Art,Decor,Composite,Black,False,True,True,False,False,False,False,True,Kitchen,Medium,Medium,False,True,380,True
+Throw Pillow,Decor,Fabric,Brown,False,True,True,False,False,False,False,False,Bathroom,Medium,Medium,False,True,357,True
+Trash Can,Utility,Plastic,White,False,True,True,False,False,False,False,False,Living Room,Large,Heavy,False,False,400,True
+Laundry Basket,Utility,Wood,Gray,False,True,True,False,False,False,False,False,Bathroom,Medium,Medium,False,False,406,True
+Ironing Board,Utility,Fabric,Gray,False,True,True,False,False,False,False,False,Office,Small,Light,False,False,24,True
+Fan,Appliance,Fabric,Black,True,True,True,False,False,False,False,False,Kitchen,Large,Heavy,False,False,1915,True
+Heater,Appliance,Ceramic,Beige,True,True,True,False,False,False,False,False,Living Room,Small,Light,True,False,1263,True
+Air Conditioner,Appliance,Metal,Silver,True,False,True,False,False,False,False,False,Kitchen,Small,Light,False,False,1714,True
+Umbrella,Utility,Wood,Brown,False,True,True,False,False,False,False,False,Garage,Small,Light,False,False,402,True
+Doormat,Utility,Composite,Brown,False,True,True,False,False,False,False,False,Bathroom,Small,Light,False,False,212,True
+Shoe Rack,Utility,Glass,White,False,True,True,False,False,False,False,False,Garden,Small,Light,True,False,85,True
+Coat Hanger,Utility,Metal,Brown,False,True,True,False,False,False,False,False,Kitchen,Small,Light,False,False,51,True
+Clock Radio,Appliance,Metal,Blue,True,False,True,False,False,False,False,False,Living Room,Small,Light,False,False,994,True
+Water Dispenser,Appliance,Ceramic,Black,True,False,True,False,False,False,False,False,Living Room,Large,Heavy,True,False,1502,True
+Cutting Board,Kitchenware,Composite,Blue,False,True,True,False,False,False,False,False,Kitchen,Medium,Medium,False,False,12,True
+Frying Pan,Kitchenware,Metal,Brown,False,True,True,False,False,False,False,False,Bedroom,Large,Heavy,False,False,251,True
+Saucepan,Kitchenware,Ceramic,Gray,False,True,True,False,False,False,False,False,Garden,Medium,Medium,True,False,118,True
+Plate,Kitchenware,Ceramic,Gray,False,True,True,False,False,False,False,False,Garage,Large,Heavy,True,False,247,True
+Bowl,Kitchenware,Metal,Blue,False,True,True,False,False,False,False,False,Bedroom,Small,Light,False,False,208,True
+Mug,Kitchenware,Plastic,Blue,False,True,True,False,False,False,False,False,Living Room,Medium,Medium,False,False,214,True
+Glass,Kitchenware,Plastic,Blue,False,True,True,False,False,False,False,False,Garden,Medium,Medium,False,False,383,True
+Knife,Kitchenware,Fabric,Gray,False,True,True,False,False,False,False,False,Office,Medium,Medium,False,False,46,True
+Spoon,Kitchenware,Glass,Silver,False,True,True,False,False,False,False,False,Garden,Small,Light,True,False,310,True
+Fork,Kitchenware,Metal,Beige,False,True,True,False,False,False,False,False,Living Room,Small,Light,False,False,403,True
+Filing Cabinet,Office,Plastic,Brown,True,True,True,False,False,False,True,False,Kitchen,Small,Light,False,False,1126,True
+Office Chair,Office,Fabric,Beige,True,True,True,False,True,False,False,False,Garage,Small,Light,False,False,915,True
+Printer,Office,Ceramic,Black,True,True,True,False,False,False,False,False,Living Room,Small,Light,True,False,1123,True
+Paper Shredder,Office,Wood,Black,True,True,True,False,False,False,False,False,Kitchen,Small,Light,False,False,991,True
+Whiteboard,Office,Plastic,Gray,True,True,True,False,False,False,False,False,Garden,Medium,Medium,False,False,468,True
+Bulletin Board,Office,Metal,Brown,True,True,True,False,False,False,False,False,Kitchen,Large,Heavy,False,False,892,True
+Laptop Stand,Office,Composite,Gray,True,True,True,False,False,False,False,False,Bedroom,Medium,Medium,False,False,634,True
+Monitor,Office,Metal,Black,True,True,True,False,False,False,False,False,Bathroom,Large,Heavy,False,False,1497,True
+Keyboard,Office,Composite,White,True,True,True,False,False,False,False,False,Bathroom,Small,Light,False,False,1751,True
+Desk Lamp,Office,Plastic,Silver,False,True,True,False,False,False,False,False,Garden,Large,Heavy,False,False,61,True
+Garden Hose,Outdoor,Composite,Gray,False,True,False,True,False,False,False,False,Garage,Small,Light,False,False,423,True
+BBQ Grill,Outdoor,Metal,Brown,False,True,False,True,False,False,False,False,Living Room,Large,Heavy,False,False,304,True
+Lawn Mower,Outdoor,Glass,Silver,False,True,False,True,False,False,False,False,Bathroom,Medium,Medium,True,False,15,True
+Patio Chair,Outdoor,Ceramic,Silver,False,True,False,True,True,False,False,False,Bathroom,Small,Light,True,False,226,True
+Picnic Table,Outdoor,Plastic,Gray,False,True,False,True,False,False,False,False,Kitchen,Large,Heavy,False,False,389,True
+Bird Feeder,Outdoor,Wood,Beige,False,True,False,True,False,False,False,False,Garage,Medium,Medium,False,False,420,True
+Wheelbarrow,Outdoor,Fabric,Brown,False,True,False,True,False,False,False,False,Garage,Large,Heavy,False,False,252,True
+Shovel,Outdoor,Plastic,Blue,False,True,False,True,False,False,False,False,Office,Small,Light,False,False,196,True
+Rake,Outdoor,Composite,Black,False,True,False,True,False,False,False,False,Bathroom,Medium,Medium,False,False,282,True
+Outdoor Umbrella,Outdoor,Composite,Silver,False,True,False,True,False,False,False,False,Bedroom,Small,Light,False,False,86,True

@@ -1,0 +1,103 @@
+Name,Continent,Country,Is_Natural,Is_Man_Made,Is_Tourist_Attraction,Famous_For,UNESCO_Site,Climate,Has_Historical_Significance,Known_For_Modernity
+Pyramids of Giza,South America,France,False,True,True,Religion,False,Alpine,True,False
+Great Wall of China,Africa,Indonesia,False,True,True,Culture,False,Cold,True,False
+Taj Mahal,South America,Thailand,False,True,True,Culture,True,Cold,True,False
+Colosseum,Asia,Japan,False,True,True,History,True,Temperate,True,False
+Statue of Liberty,Africa,Spain,False,True,True,Religion,True,Arid,True,False
+Eiffel Tower,South America,Egypt,False,True,True,Religion,True,Arid,True,False
+Machu Picchu,North America,Italy,False,True,True,Architecture,False,Arid,True,False
+Christ the Redeemer,South America,Peru,False,True,True,Architecture,True,Cold,True,False
+Petra,Europe,Turkey,False,True,True,Religion,False,Temperate,True,False
+Angkor Wat,Oceania,Russia,False,True,True,Architecture,True,Alpine,True,False
+Stonehenge,Africa,India,False,True,True,Architecture,True,Temperate,True,False
+Acropolis,Asia,Brazil,False,True,True,Religion,True,Alpine,True,False
+Mount Rushmore,North America,Russia,True,False,True,Nature,True,Tropical,True,False
+Sagrada Familia,Africa,India,False,True,True,Culture,True,Tropical,True,False
+Big Ben,North America,Brazil,False,True,True,Religion,True,Alpine,True,False
+Sydney Opera House,South America,Egypt,False,True,True,Architecture,False,Cold,True,False
+Burj Khalifa,Europe,South Africa,False,True,True,Architecture,False,Arid,True,False
+Golden Gate Bridge,South America,Mexico,False,True,True,Religion,False,Arid,True,False
+Hagia Sophia,South America,Greece,False,True,True,History,False,Alpine,True,False
+Brandenburg Gate,Africa,Peru,False,True,True,Culture,False,Tropical,True,False
+Mount Fuji,Europe,Thailand,True,False,True,Nature,True,Tropical,False,True
+Niagara Falls,North America,Thailand,True,False,True,Nature,True,Temperate,False,False
+Table Mountain,Oceania,Greece,True,False,True,Nature,True,Tropical,True,False
+Victoria Falls,Oceania,Peru,True,False,True,Nature,True,Temperate,False,False
+Moai Statues (Easter Island),Europe,Brazil,True,False,True,Nature,True,Arid,True,False
+Alhambra,South America,Thailand,False,True,True,History,True,Alpine,True,False
+Forbidden City,Oceania,USA,False,True,True,Religion,False,Temperate,True,False
+Neuschwanstein Castle,Europe,France,False,True,True,History,True,Alpine,True,False
+Louvre Museum,Oceania,Spain,False,True,True,History,False,Temperate,True,False
+CN Tower,North America,Greece,False,True,True,Religion,False,Arid,True,False
+Tower of Pisa,Africa,Japan,False,True,True,History,False,Cold,True,False
+The Shard,North America,Egypt,False,True,True,Architecture,False,Cold,True,False
+Kremlin,Europe,Russia,False,True,True,Architecture,False,Temperate,True,False
+Independence Hall,Oceania,Mexico,False,True,True,History,False,Tropical,True,False
+Palace of Versailles,North America,Japan,False,True,True,Religion,True,Alpine,True,False
+Lincoln Memorial,Africa,Italy,False,True,True,Religion,True,Temperate,True,False
+Tokyo Tower,North America,South Africa,False,True,True,Architecture,False,Cold,True,False
+Gateway Arch,Oceania,Thailand,False,True,True,History,True,Alpine,True,False
+Mont Saint-Michel,Asia,Italy,False,True,True,History,True,Arid,True,False
+Edinburgh Castle,North America,Greece,False,True,True,Culture,True,Temperate,True,False
+Blue Mosque,Asia,Japan,False,True,True,Religion,False,Temperate,True,False
+Trevi Fountain,South America,Brazil,False,True,True,Culture,True,Temperate,True,False
+Chichen Itza,South America,Mexico,False,True,True,Architecture,False,Temperate,True,False
+Banff National Park,Asia,Japan,True,False,True,Nature,True,Arid,True,False
+Grand Canyon,Europe,France,True,False,True,Nature,True,Arid,False,False
+Yellowstone National Park,Africa,Brazil,True,False,True,Nature,True,Arid,False,False
+Mount Everest,Asia,USA,True,False,True,Nature,True,Tropical,True,False
+Matterhorn,North America,China,False,True,True,History,True,Tropical,True,False
+Uluru,Asia,Indonesia,False,True,True,Culture,False,Arid,True,False
+Galápagos Islands,Oceania,India,True,False,True,Nature,True,Tropical,True,False
+Serengeti,Asia,Peru,False,True,True,Architecture,True,Alpine,True,False
+Ayutthaya,South America,Brazil,False,True,True,Culture,True,Arid,True,False
+Mount Kilimanjaro,Oceania,USA,True,False,True,Nature,True,Arid,False,False
+Lake Baikal,Africa,Russia,True,False,True,Nature,True,Alpine,True,False
+Great Barrier Reef,North America,Egypt,True,False,True,Nature,True,Cold,True,False
+Cappadocia,North America,Egypt,False,True,True,Religion,True,Arid,True,False
+Sistine Chapel,Africa,Turkey,False,True,True,Culture,False,Temperate,True,False
+The Parthenon,South America,Germany,False,True,True,Religion,True,Temperate,True,False
+Notre-Dame Cathedral,Europe,Italy,False,True,True,Architecture,True,Temperate,True,False
+Basilica di San Marco,Asia,Japan,False,True,True,Religion,False,Temperate,True,False
+Mecca,Europe,Australia,False,True,True,Religion,False,Temperate,True,False
+Jerusalem's Western Wall,Asia,USA,False,True,True,Architecture,False,Cold,True,False
+Temple of Heaven,Oceania,Brazil,False,True,True,Architecture,False,Cold,True,False
+Jeita Grotto,Europe,Brazil,False,True,True,Architecture,False,Tropical,True,False
+Baalbek,South America,South Africa,False,True,True,Religion,True,Temperate,True,False
+Himeji Castle,North America,Spain,False,True,True,History,False,Cold,True,False
+Fushimi Inari Shrine,Asia,Indonesia,False,True,True,Culture,False,Arid,True,False
+Mount Etna,North America,Egypt,True,False,True,Nature,True,Tropical,False,False
+Pamukkale,Asia,Germany,False,True,True,History,False,Tropical,True,False
+Plitvice Lakes,Oceania,Greece,True,False,True,Nature,True,Temperate,True,False
+Skellig Michael,Oceania,UK,False,True,True,Architecture,False,Arid,True,False
+Giant’s Causeway,Africa,China,False,True,True,Religion,True,Temperate,True,False
+Old Faithful Geyser,Europe,Indonesia,True,False,True,Nature,True,Temperate,False,False
+Red Square,Asia,China,False,True,True,History,True,Arid,True,False
+Wailing Wall,Europe,Australia,False,True,True,Religion,True,Alpine,True,False
+Delphi Ruins,Oceania,France,False,True,True,Architecture,False,Temperate,True,False
+Tikal,Europe,Greece,False,True,True,History,False,Arid,True,False
+Cenote Ik Kil,Asia,Egypt,False,True,True,Architecture,False,Cold,True,False
+Bayon Temple,Europe,Australia,False,True,True,Culture,True,Alpine,True,False
+Persepolis,Europe,France,False,True,True,Architecture,True,Arid,True,False
+El Castillo,Asia,Australia,False,True,True,Architecture,True,Cold,True,False
+Sigiriya Rock Fortress,North America,Peru,True,False,True,Nature,True,Cold,False,False
+Temple of Karnak,Oceania,Egypt,False,True,True,Culture,False,Cold,True,False
+Shwedagon Pagoda,Africa,USA,False,True,True,History,False,Alpine,True,False
+Bhutan's Tiger's Nest,Asia,Thailand,False,True,True,Religion,False,Temperate,True,False
+Borobudur,Europe,USA,False,True,True,Architecture,True,Tropical,True,False
+Mount Cook,Africa,Spain,True,False,True,Nature,True,Tropical,False,False
+Giza Sphinx,Oceania,Greece,False,True,True,Culture,False,Alpine,True,False
+Monte Alban,South America,Mexico,False,True,True,History,True,Cold,True,False
+Carlsbad Caverns,Europe,South Africa,True,False,True,Nature,True,Tropical,True,False
+Salar de Uyuni,Oceania,China,False,True,True,Religion,True,Tropical,True,False
+Lake Titicaca,Asia,Turkey,True,False,True,Nature,True,Temperate,False,False
+Ngorongoro Crater,North America,Thailand,True,False,True,Nature,True,Arid,False,True
+Blue Lagoon (Iceland),South America,UK,True,False,True,Nature,True,Cold,True,False
+Hallstatt Village,Africa,Peru,False,True,True,Architecture,False,Arid,True,False
+Seljalandsfoss,South America,Japan,False,True,True,Religion,False,Arid,True,False
+Cabo da Roca,North America,Peru,False,True,True,Architecture,False,Arid,True,False
+Mount Sinai,Africa,India,True,False,True,Nature,True,Arid,False,False
+Dettifoss,South America,USA,False,True,True,Religion,True,Cold,True,False
+Antelope Canyon,Asia,Peru,True,False,True,Nature,True,Arid,False,False
+Ayers Rock,North America,Australia,True,False,True,Nature,True,Alpine,True,False
+Banaue Rice Terraces,South America,France,True,False,True,Nature,True,Cold,True,False
