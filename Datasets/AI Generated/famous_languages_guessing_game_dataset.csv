@@ -1,101 +1,93 @@
 Language,Region,Writing_System,Spoken_by_Millions,ISO_Code,Is_UN_Official,Is_Tonal,Is_Right_to_Left
-English,Europe,Latin,163,ENG,True,False,False
-Mandarin Chinese,Asia,Chinese,793,MAN,False,True,False
-Hindi,Asia,Devanagari,657,HIN,False,False,False
-Spanish,Europe,Latin,1085,SPA,True,False,False
-French,Europe,Latin,395,FRE,True,False,False
-Standard Arabic,Global,Arabic,975,STA,True,False,True
-Bengali,Asia,Brahmic,405,BEN,False,False,False
-Russian,Europe,Cyrillic,1015,RUS,True,False,False
-Portuguese,Europe,Latin,382,POR,False,False,False
-Urdu,Asia,Arabic,961,URD,False,False,True
-Indonesian,Global,Latin,590,IND,False,False,False
-German,Europe,Latin,126,GER,False,False,False
-Japanese,Asia,Latin,907,JAP,False,False,False
-Swahili,Africa,Latin,379,SWA,False,False,False
-Marathi,Global,Devanagari,1040,MAR,False,False,False
-Telugu,Asia,Brahmic,13,TEL,False,False,False
-Turkish,Asia,Latin,163,TUR,False,False,False
-Tamil,Asia,Brahmic,361,TAM,False,False,False
-Western Punjabi,Global,Latin,405,WES,False,False,False
-Vietnamese,Asia,Latin,540,VIE,False,True,False
-Wu Chinese (Shanghainese),Global,Chinese,295,WU ,False,False,False
-Korean,Asia,Latin,388,KOR,False,False,False
-Hausa,Africa,Latin,254,HAU,False,False,False
-Javanese,Global,Latin,156,JAV,False,False,False
-Egyptian Arabic,Global,Arabic,386,EGY,False,False,True
-Italian,Europe,Latin,384,ITA,False,False,False
-Thai,Asia,Other,659,THA,False,True,False
-Gujarati,Global,Brahmic,467,GUJ,False,False,False
-Kannada,Asia,Brahmic,333,KAN,False,False,False
-Persian (Farsi),Global,Latin,809,PER,False,False,False
-Polish,Europe,Latin,608,POL,False,False,False
-Yoruba,Africa,Latin,845,YOR,False,False,False
-Xiang Chinese,Global,Chinese,1038,XIA,False,False,False
-Malayalam,Asia,Brahmic,585,MAL,False,False,False
-Odia (Oriya),Global,Latin,447,ODI,False,False,False
-Maithili,Global,Latin,874,MAI,False,False,False
-Burmese,Asia,Latin,514,BUR,False,False,False
-Sunda,Global,Latin,707,SUN,False,False,False
-Sudanese Arabic,Global,Latin,494,SUD,False,False,False
-Algerian Arabic,Global,Latin,1087,ALG,False,False,False
-Ukrainian,Europe,Cyrillic,15,UKR,False,False,False
-Amharic,Africa,Latin,516,AMH,False,False,False
-Igbo,Africa,Latin,577,IGB,False,False,False
-Northern Uzbek,Global,Latin,331,NOR,False,False,False
-Romanian,Global,Latin,133,ROM,False,False,False
-Tagalog (Filipino),Asia,Latin,127,TAG,False,False,False
-Dutch,Europe,Latin,129,DUT,False,False,False
-Saraiki,Global,Latin,1012,SAR,False,False,False
-Cebuano,Global,Latin,705,CEB,False,False,False
-Nepali,Asia,Devanagari,124,NEP,False,False,False
-Sinhalese,Global,Latin,881,SIN,False,False,False
-Malagasy,Global,Latin,164,MAL,False,False,False
-Azerbaijani,Global,Latin,914,AZE,False,False,False
-Serbo-Croatian,Global,Latin,25,SER,False,False,False
-Magahi,Global,Latin,181,MAG,False,False,False
-Chhattisgarhi,Global,Latin,653,CHH,False,False,False
-Zhuang,Global,Latin,741,ZHU,False,False,False
-Greek,Europe,Latin,135,GRE,False,False,False
-Hungarian,Europe,Latin,538,HUN,False,False,False
-Kurdish,Middle East,Arabic,654,KUR,False,False,True
-Kinyarwanda,Africa,Latin,924,KIN,False,False,False
-Kazakh,Asia,Cyrillic,734,KAZ,False,False,False
-Hebrew,Asia,Other,984,HEB,False,False,True
-Belarusian,Europe,Cyrillic,759,BEL,False,False,False
-Swedish,Europe,Latin,1024,SWE,False,False,False
-Haitian Creole,Americas,Latin,615,HAI,False,False,False
-Zulu,Africa,Latin,1002,ZUL,False,False,False
-Czech,Europe,Latin,642,CZE,False,False,False
-Uyghur,Asia,Latin,390,UYG,False,False,False
-Ilocano,Global,Latin,468,ILO,False,False,False
-Pashto,Asia,Arabic,350,PAS,False,False,True
-Tatar,Global,Latin,88,TAT,False,False,False
-Slovak,Europe,Latin,723,SLO,False,False,False
-Tigrinya,Asia,Latin,840,TIG,False,False,False
-Danish,Global,Latin,953,DAN,False,False,False
-Finnish,Europe,Latin,946,FIN,False,False,False
-Norwegian,Europe,Latin,665,NOR,False,False,False
-Lithuanian,Europe,Latin,826,LIT,False,False,False
-Latvian,Europe,Latin,950,LAT,False,False,False
-Estonian,Europe,Latin,952,EST,False,False,False
-Georgian,Global,Other,927,GEO,False,False,False
-Bosnian,Europe,Latin,313,BOS,False,False,False
-Albanian,Europe,Latin,291,ALB,False,False,False
-Icelandic,Europe,Latin,790,ICE,False,False,False
-Irish,Europe,Latin,860,IRI,False,False,False
-Scottish Gaelic,Europe,Latin,51,SCO,False,False,False
-Basque,Global,Latin,286,BAS,False,False,False
-Galician,Global,Latin,649,GAL,False,False,False
-Macedonian,Europe,Cyrillic,782,MAC,False,False,False
-Luxembourgish,Global,Latin,306,LUX,False,False,False
-Samoan,Oceania,Latin,819,SAM,False,False,False
-Tahitian,Oceania,Latin,749,TAH,False,False,False
-Fijian,Oceania,Latin,29,FIJ,False,False,False
-Bislama,Oceania,Latin,890,BIS,False,False,False
-Tongan,Oceania,Latin,354,TON,False,False,False
-Greenlandic,Global,Latin,310,GRE,False,False,False
-Maltese,Global,Latin,377,MAL,False,False,False
-Esperanto,Global,Latin,445,ESP,False,False,False
-Nahuatl,Americas,Latin,195,NAH,False,False,False
-Ladino,Americas,Latin,34,LAD,False,False,False
+English,Europe,Latin,1452,eng,TRUE,FALSE,FALSE
+Mandarin Chinese,Asia,Hanzi,1117,zho,TRUE,TRUE,FALSE
+Hindi,Asia,Devanagari,615,hin,FALSE,FALSE,FALSE
+Spanish,Europe/Americas,Latin,548,spa,TRUE,FALSE,FALSE
+French,Europe,Latin,300,fra,TRUE,FALSE,FALSE
+Standard Arabic,Middle East/Africa,Arabic,315,ara,TRUE,FALSE,TRUE
+Bengali,Asia,Bengali,265,ben,FALSE,FALSE,FALSE
+Russian,Europe/Asia,Cyrillic,258,rus,TRUE,FALSE,FALSE
+Portuguese,Europe/Americas,Latin,258,por,FALSE,FALSE,FALSE
+Urdu,Asia,Perso-Arabic,230,urd,FALSE,FALSE,TRUE
+Indonesian,Asia,Latin,270,ind,FALSE,FALSE,FALSE
+German,Europe,Latin,95,deu,FALSE,FALSE,FALSE
+Japanese,Asia,Kanji/Hiragana/Katakana,125,jpn,FALSE,FALSE,FALSE
+Swahili,Africa,Latin,98,swa,FALSE,FALSE,FALSE
+Marathi,Asia,Devanagari,83,mar,FALSE,FALSE,FALSE
+Telugu,Asia,Telugu,93,tel,FALSE,FALSE,FALSE
+Turkish,Europe/Asia,Latin,88,tur,FALSE,FALSE,FALSE
+Tamil,Asia,Tamil,75,tam,FALSE,FALSE,FALSE
+Punjabi,Asia,Gurmukhi,93,pan,FALSE,TRUE,FALSE
+Vietnamese,Asia,Latin,85,vie,FALSE,TRUE,FALSE
+Wu Chinese (Shanghainese),Asia,Hanzi,81,wuu,FALSE,TRUE,FALSE
+Korean,Asia,Hangul,82,kor,FALSE,FALSE,FALSE
+Hausa,Africa,Latin/Arabic,63,hau,FALSE,TRUE,FALSE
+Javanese,Asia,Latin/Javanese,82,jav,FALSE,FALSE,FALSE
+Egyptian Arabic,Middle East/Africa,Arabic,68,arz,FALSE,FALSE,TRUE
+Italian,Europe,Latin,67,ita,FALSE,FALSE,FALSE
+Thai,Asia,Thai,61,tha,FALSE,TRUE,FALSE
+Gujarati,Asia,Gujarati,56,guj,FALSE,FALSE,FALSE
+Kannada,Asia,Kannada,45,kan,FALSE,FALSE,FALSE
+Persian (Farsi),Middle East,Persian-Arabic,77,fas,FALSE,FALSE,TRUE
+Polish,Europe,Latin,40,pol,FALSE,FALSE,FALSE
+Yoruba,Africa,Latin,45,yor,FALSE,TRUE,FALSE
+Xiang Chinese,Asia,Hanzi,38,hsn,FALSE,TRUE,FALSE
+Malayalam,Asia,Malayalam,38,mal,FALSE,FALSE,FALSE
+Odia (Oriya),Asia,Odia,35,ori,FALSE,FALSE,FALSE
+Maithili,Asia,Devanagari,34,mai,FALSE,FALSE,FALSE
+Burmese,Asia,Burmese,33,mya,FALSE,TRUE,FALSE
+Sunda,Asia,Latin,34,sun,FALSE,FALSE,FALSE
+Sudanese Arabic,Africa,Arabic,40,apd,FALSE,FALSE,TRUE
+Algerian Arabic,Africa,Arabic,32,arq,FALSE,FALSE,TRUE
+Ukrainian,Europe,Ukrainian/Cyrillic,41,ukr,FALSE,FALSE,FALSE
+Amharic,Africa,Ge'ez,32,amh,FALSE,FALSE,FALSE
+Igbo,Africa,Latin,27,ibo,FALSE,TRUE,FALSE
+Northern Uzbek,Asia,Latin/Cyrillic,27,uzn,FALSE,FALSE,FALSE
+Romanian,Europe,Latin,24,ron,FALSE,FALSE,FALSE
+Tagalog (Filipino),Asia,Latin,28,tgl,FALSE,FALSE,FALSE
+Dutch,Europe,Latin,24,nld,FALSE,FALSE,FALSE
+Saraiki,Asia,Perso-Arabic,20,skr,FALSE,FALSE,TRUE
+Cebuano,Asia,Latin,19,ceb,FALSE,FALSE,FALSE
+Nepali,Asia,Devanagari,24,nep,FALSE,FALSE,FALSE
+Sinhalese,Asia,Sinhala,17,sin,FALSE,FALSE,FALSE
+Malagasy,Africa,Latin,25,mlg,FALSE,FALSE,FALSE
+Azerbaijani,Asia,Latin/Cyrillic,30,aze,FALSE,FALSE,FALSE
+Serbo-Croatian,Europe,Latin/Cyrillic,21,,FALSE,FALSE,FALSE
+Greek,Europe,Greek,13,ell,FALSE,FALSE,FALSE
+Hungarian,Europe,Latin,13,hun,FALSE,FALSE,FALSE
+Kurdish,Middle East,Latin/Arabic,30,kur,FALSE,FALSE,Variable
+Hebrew,Middle East,Hebrew,9,heb,FALSE,FALSE,TRUE
+Swedish,Europe,Latin,10,swe,FALSE,FALSE,FALSE
+Czech,Europe,Latin,11,ces,FALSE,FALSE,FALSE
+Zulu,Africa,Latin,12,zul,FALSE,TRUE,FALSE
+Danish,Europe,Latin,6,dan,FALSE,FALSE,FALSE
+Finnish,Europe,Latin,5,fin,FALSE,FALSE,FALSE
+Norwegian,Europe,Latin,5,nor,FALSE,FALSE,FALSE
+Irish,Europe,Latin,1.5,gle,FALSE,FALSE,FALSE
+Basque,Europe,Latin,0.8,eus,FALSE,FALSE,FALSE
+Uyghur,Asia,Latin/Arabic,10,uig,FALSE,FALSE,FALSE
+Ilocano,Philippines (Asia),Latin,10,ilo,FALSE,FALSE,FALSE
+Pashto,Afghanistan/Pakistan (Asia),Arabic/Perso-Arabic,50,pus,FALSE,FALSE,TRUE
+Tatar,Russia/Central Asia,Cyrillic,5,tat,FALSE,FALSE,FALSE
+Slovak,Europe,Latin,5,slk,FALSE,FALSE,FALSE
+Tigrinya,Eritrea/Ethiopia (Africa),Ge'ez,9,tir,FALSE,FALSE,FALSE
+Lithuanian,Europe,Latin,3,lit,FALSE,FALSE,FALSE
+Latvian,Europe,Latin,1.5,lav,FALSE,FALSE,FALSE
+Estonian,Europe,Latin,1.1,est,FALSE,FALSE,FALSE
+Georgian,Europe,Georgian (Mkhedruli),3.7,kat,FALSE,FALSE,FALSE
+Bosnian,Europe,Latin,2.5,bos,FALSE,FALSE,FALSE
+Albanian,Europe,Latin,7.5,sqi/alb,FALSE,FALSE,FALSE
+Icelandic,Europe,Latin,0.3,isl,FALSE,FALSE,FALSE
+Scottish Gaelic,Europe,Latin,0.06,gla,FALSE,FALSE,FALSE
+Galician,Spain (Europe),Latin,2.4,glg,FALSE,FALSE,FALSE
+Macedonian,Europe,Cyrillic,2,mkd/mac,FALSE,FALSE,FALSE
+Luxembourgish,Europe,Latin,0.4,ltz,FALSE,FALSE,FALSE
+Samoan,Oceania,Latin,0.5,smo,FALSE,FALSE,FALSE
+Tahitian,Oceania,Latin,0.12,tah,FALSE,FALSE,FALSE
+Fijian,Oceania,Latin,0.6,fij,FALSE,FALSE,FALSE
+Bislama,Oceania,Latin,0.2,bis,FALSE,FALSE,FALSE
+Tongan,Oceania,Latin,0.1,ton,FALSE,TRUE,FALSE
+Greenlandic,North America,Latin,0.06,kal,FALSE,FALSE,FALSE
+Maltese,Europe,Latin,0.5,mlt,FALSE,TRUE,FALSE
+Esperanto,Global/Constructed,Latin,2,epo,FALSE,FALSE,FALSE
+Nahuatl,Mexico,Latin,1.7,nah,FALSE,FALSE,FALSE
