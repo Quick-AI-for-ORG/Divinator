@@ -1,0 +1,200 @@
+Title,Type,Genre,Is_Animated,Platform,Origin_Country,Release_Decade,Won_Awards,Is_Ongoing
+The Godfather,Movie,Crime,FALSE,Theater,USA,1970s,TRUE,FALSE
+The Shawshank Redemption,Movie,Drama,FALSE,Theater,USA,1990s,TRUE,FALSE
+Pulp Fiction,Movie,Crime,FALSE,Theater,USA,1990s,TRUE,FALSE
+The Dark Knight,Movie,Thriller,FALSE,Theater,USA,2000s,TRUE,FALSE
+Inception,Movie,Sci-Fi,FALSE,Theater,USA,2010s,TRUE,FALSE
+Fight Club,Movie,Drama,FALSE,Theater,USA,1990s,FALSE,FALSE
+Forrest Gump,Movie,Drama,FALSE,Theater,USA,1990s,TRUE,FALSE
+The Matrix,Movie,Sci-Fi,FALSE,Theater,USA,1990s,TRUE,FALSE
+Goodfellas,Movie,Crime,FALSE,Theater,USA,1990s,TRUE,FALSE
+The Lord of the Rings: The Return of the King,Movie,Fantasy,FALSE,Theater,USA,2000s,TRUE,FALSE
+The Empire Strikes Back,Movie,Sci-Fi,FALSE,Theater,USA,1980s,TRUE,FALSE
+Interstellar,Movie,Sci-Fi,FALSE,Theater,USA,2010s,TRUE,FALSE
+The Silence of the Lambs,Movie,Thriller,FALSE,Theater,USA,1990s,TRUE,FALSE
+Saving Private Ryan,Movie,War,FALSE,Theater,USA,1990s,TRUE,FALSE
+Gladiator,Movie,Action,FALSE,Theater,USA,2000s,TRUE,FALSE
+Titanic,Movie,Romance,FALSE,Theater,USA,1990s,TRUE,FALSE
+Jurassic Park,Movie,Adventure,TRUE,Theater,USA,1990s,TRUE,FALSE
+The Lion King,Movie,Musical,TRUE,Theater,USA,1990s,TRUE,FALSE
+The Avengers,Movie,Action,FALSE,Theater,USA,2010s,TRUE,FALSE
+Avatar,Movie,Sci-Fi,TRUE,Theater,USA,2000s,TRUE,FALSE
+Schindler's List,Movie,Historical,FALSE,Theater,USA,1990s,TRUE,FALSE
+Braveheart,Movie,Historical,FALSE,Theater,USA,1990s,TRUE,FALSE
+The Departed,Movie,Crime,FALSE,Theater,USA,2000s,TRUE,FALSE
+Whiplash,Movie,Drama,FALSE,Theater,USA,2010s,TRUE,FALSE
+La La Land,Movie,Musical,FALSE,Theater,USA,2010s,TRUE,FALSE
+Django Unchained,Movie,Western,FALSE,Theater,USA,2010s,TRUE,FALSE
+Inglourious Basterds,Movie,War,FALSE,Theater,USA,2000s,TRUE,FALSE
+The Wolf of Wall Street,Movie,Drama,FALSE,Theater,USA,2010s,TRUE,FALSE
+Mad Max: Fury Road,Movie,Action,FALSE,Theater,USA,2010s,TRUE,FALSE
+The Social Network,Movie,Drama,FALSE,Theater,USA,2010s,TRUE,FALSE
+Toy Story,Movie,Adventure,TRUE,Theater,USA,1990s,TRUE,FALSE
+Toy Story 3,Movie,Adventure,TRUE,Theater,USA,2010s,TRUE,FALSE
+Up,Movie,Adventure,TRUE,Theater,USA,2000s,TRUE,FALSE
+Finding Nemo,Movie,Adventure,TRUE,Theater,USA,2000s,TRUE,FALSE
+Inside Out,Movie,Comedy,TRUE,Theater,USA,2010s,TRUE,FALSE
+Wall-E,Movie,Sci-Fi,TRUE,Theater,USA,2000s,TRUE,FALSE
+Ratatouille,Movie,Comedy,TRUE,Theater,USA,2000s,TRUE,FALSE
+Coco,Movie,Musical,TRUE,Theater,USA,2010s,TRUE,FALSE
+Soul,Movie,Fantasy,TRUE,Theater,USA,2020s,TRUE,FALSE
+"Monsters, Inc.",Movie,Comedy,TRUE,Theater,USA,2000s,TRUE,FALSE
+Frozen,Movie,Musical,TRUE,Theater,USA,2010s,TRUE,FALSE
+Moana,Movie,Adventure,TRUE,Theater,USA,2010s,TRUE,FALSE
+Zootopia,Movie,Comedy,TRUE,Theater,USA,2010s,TRUE,FALSE
+Encanto,Movie,Musical,TRUE,Theater,USA,2020s,TRUE,FALSE
+Tangled,Movie,Musical,TRUE,Theater,USA,2010s,TRUE,FALSE
+Beauty and the Beast,Movie,Musical,TRUE,Theater,USA,1990s,TRUE,FALSE
+Aladdin,Movie,Musical,TRUE,Theater,USA,1990s,TRUE,FALSE
+The Little Mermaid,Movie,Musical,TRUE,Theater,USA,1980s,TRUE,FALSE
+Snow White and the Seven Dwarfs,Movie,Musical,TRUE,Theater,USA,1930s,TRUE,FALSE
+Cinderella,Movie,Musical,TRUE,Theater,USA,1950s,TRUE,FALSE
+Sleeping Beauty,Movie,Musical,TRUE,Theater,USA,1950s,TRUE,FALSE
+Bambi,Movie,Drama,TRUE,Theater,USA,1940s,TRUE,FALSE
+Pinocchio,Movie,Fantasy,TRUE,Theater,USA,1940s,TRUE,FALSE
+Mulan,Movie,Adventure,TRUE,Theater,USA,1990s,TRUE,FALSE
+Pocahontas,Movie,Musical,TRUE,Theater,USA,1990s,TRUE,FALSE
+Hercules,Movie,Musical,TRUE,Theater,USA,1990s,TRUE,FALSE
+Lilo & Stitch,Movie,Comedy,TRUE,Theater,USA,2000s,TRUE,FALSE
+Big Hero 6,Movie,Action,TRUE,Theater,USA,2010s,TRUE,FALSE
+Frozen II,Movie,Musical,TRUE,Theater,USA,2010s,TRUE,FALSE
+Brave,Movie,Adventure,TRUE,Theater,USA,2010s,TRUE,FALSE
+The Incredibles,Movie,Action,TRUE,Theater,USA,2000s,TRUE,FALSE
+The Incredibles 2,Movie,Action,TRUE,Theater,USA,2010s,TRUE,FALSE
+Luca,Movie,Comedy,TRUE,Theater,USA,2020s,TRUE,FALSE
+Turning Red,Movie,Comedy,TRUE,Theater,USA,2020s,TRUE,FALSE
+Lightyear,Movie,Sci-Fi,TRUE,Theater,USA,2020s,TRUE,FALSE
+Shrek,Movie,Comedy,TRUE,Theater,USA,2000s,TRUE,FALSE
+Shrek 2,Movie,Comedy,TRUE,Theater,USA,2000s,TRUE,FALSE
+How to Train Your Dragon,Movie,Adventure,TRUE,Theater,USA,2010s,TRUE,FALSE
+Kung Fu Panda,Movie,Action,TRUE,Theater,USA,2000s,TRUE,FALSE
+Despicable Me,Movie,Comedy,TRUE,Theater,USA,2010s,TRUE,FALSE
+Minions,Movie,Comedy,TRUE,Theater,USA,2010s,TRUE,FALSE
+Megamind,Movie,Comedy,TRUE,Theater,USA,2010s,TRUE,FALSE
+The Croods,Movie,Adventure,TRUE,Theater,USA,2010s,TRUE,FALSE
+Trolls,Movie,Musical,TRUE,Theater,USA,2010s,TRUE,FALSE
+Sing,Movie,Musical,TRUE,Theater,USA,2010s,TRUE,FALSE
+The Lego Movie,Movie,Comedy,TRUE,Theater,USA,2010s,TRUE,FALSE
+The Lego Batman Movie,Movie,Comedy,TRUE,Theater,USA,2010s,TRUE,FALSE
+The Secret Life of Pets,Movie,Comedy,TRUE,Theater,USA,2010s,TRUE,FALSE
+Monsters vs. Aliens,Movie,Comedy,TRUE,Theater,USA,2000s,TRUE,FALSE
+Cloudy with a Chance of Meatballs,Movie,Comedy,TRUE,Theater,USA,2000s,TRUE,FALSE
+Hotel Transylvania,Movie,Comedy,TRUE,Theater,USA,2010s,TRUE,FALSE
+Hotel Transylvania 2,Movie,Comedy,TRUE,Theater,USA,2010s,TRUE,FALSE
+Rio,Movie,Musical,TRUE,Theater,USA,2010s,TRUE,FALSE
+Ice Age,Movie,Comedy,TRUE,Theater,USA,2000s,TRUE,FALSE
+The Peanuts Movie,Movie,Comedy,TRUE,Theater,USA,2010s,TRUE,FALSE
+Rango,Movie,Western,TRUE,Theater,USA,2010s,TRUE,FALSE
+Coraline,Movie,Fantasy,TRUE,Theater,USA,2000s,TRUE,FALSE
+The Iron Giant,Movie,Sci-Fi,TRUE,Theater,USA,1990s,TRUE,FALSE
+Spirited Away,Movie,Fantasy,TRUE,Theater,Japan,2000s,TRUE,FALSE
+My Neighbor Totoro,Movie,Fantasy,TRUE,Theater,Japan,1980s,TRUE,FALSE
+Howl's Moving Castle,Movie,Fantasy,TRUE,Theater,Japan,2000s,TRUE,FALSE
+Princess Mononoke,Movie,Fantasy,TRUE,Theater,Japan,1990s,TRUE,FALSE
+Akira,Movie,Sci-Fi,TRUE,Theater,Japan,1980s,TRUE,FALSE
+Your Name,Movie,Romance,TRUE,Theater,Japan,2010s,TRUE,FALSE
+Weathering With You,Movie,Romance,TRUE,Theater,Japan,2010s,TRUE,FALSE
+The Wind Rises,Movie,Drama,TRUE,Theater,Japan,2010s,TRUE,FALSE
+Ponyo,Movie,Fantasy,TRUE,Theater,Japan,2000s,TRUE,FALSE
+The Tale of the Princess Kaguya,Movie,Fantasy,TRUE,Theater,Japan,2010s,TRUE,FALSE
+Breaking Bad,TV Show,Crime,FALSE,AMC,USA,2000s,TRUE,FALSE
+Game of Thrones,TV Show,Fantasy,FALSE,HBO,USA,2010s,TRUE,FALSE
+Stranger Things,TV Show,Sci-Fi,FALSE,Netflix,USA,2010s,TRUE,TRUE
+The Office,TV Show,Comedy,FALSE,Netflix,USA,2000s,TRUE,FALSE
+Friends,TV Show,Comedy,FALSE,Network,USA,1990s,TRUE,FALSE
+The Simpsons,TV Show,Comedy,TRUE,Network,USA,1980s,TRUE,TRUE
+Rick and Morty,TV Show,Sci-Fi,TRUE,Adult Swim,USA,2010s,TRUE,TRUE
+South Park,TV Show,Comedy,TRUE,Comedy Central,USA,1990s,TRUE,TRUE
+Seinfeld,TV Show,Comedy,FALSE,Network,USA,1980s,TRUE,FALSE
+The Mandalorian,TV Show,Sci-Fi,FALSE,Disney+,USA,2020s,TRUE,TRUE
+The Crown,TV Show,Historical,FALSE,Netflix,UK,2010s,TRUE,TRUE
+The Witcher,TV Show,Fantasy,FALSE,Netflix,USA,2010s,TRUE,TRUE
+Better Call Saul,TV Show,Crime,FALSE,AMC,USA,2010s,TRUE,FALSE
+The Boys,TV Show,Action,FALSE,Amazon Prime,USA,2020s,TRUE,TRUE
+House of the Dragon,TV Show,Fantasy,FALSE,HBO,USA,2020s,TRUE,TRUE
+Westworld,TV Show,Sci-Fi,FALSE,HBO,USA,2010s,TRUE,FALSE
+Lost,TV Show,Adventure,FALSE,Network,USA,2000s,TRUE,FALSE
+Grey's Anatomy,TV Show,Drama,FALSE,Network,USA,2000s,TRUE,TRUE
+The Walking Dead,TV Show,Horror,FALSE,AMC,USA,2010s,TRUE,FALSE
+How I Met Your Mother,TV Show,Comedy,FALSE,CBS,USA,2000s,TRUE,FALSE
+Brooklyn Nine-Nine,TV Show,Comedy,TRUE,NBC,USA,2010s,TRUE,FALSE
+Parks and Recreation,TV Show,Comedy,FALSE,NBC,USA,2000s,TRUE,FALSE
+Modern Family,TV Show,Comedy,FALSE,ABC,USA,2000s,TRUE,FALSE
+The Big Bang Theory,TV Show,Comedy,FALSE,CBS,USA,2000s,TRUE,FALSE
+Dexter,TV Show,Crime,TRUE,Showtime,USA,2000s,TRUE,FALSE
+True Detective,TV Show,Crime,FALSE,HBO,USA,2010s,TRUE,FALSE
+Sherlock,TV Show,Mystery,FALSE,BBC,UK,2010s,TRUE,FALSE
+Fargo,TV Show,Crime,FALSE,FX,USA,2010s,TRUE,FALSE
+Peaky Blinders,TV Show,Crime,FALSE,BBC,UK,2010s,TRUE,FALSE
+Chernobyl,TV Show,Historical,FALSE,HBO,UK,2010s,TRUE,FALSE
+Narcos,TV Show,Crime,FALSE,Netflix,USA,2010s,TRUE,FALSE
+The Last of Us,TV Show,Action,TRUE,HBO,USA,2020s,TRUE,TRUE
+Squid Game,TV Show,Thriller,FALSE,Netflix,South Korea,2020s,TRUE,TRUE
+Dark,TV Show,Sci-Fi,FALSE,Netflix,Germany,2010s,TRUE,FALSE
+Money Heist,TV Show,Action,FALSE,Netflix,Spain,2010s,TRUE,FALSE
+You,TV Show,Thriller,FALSE,Netflix,USA,2010s,TRUE,TRUE
+Euphoria,TV Show,Drama,FALSE,HBO,USA,2010s,TRUE,TRUE
+Sex Education,TV Show,Comedy,FALSE,Netflix,UK,2010s,TRUE,FALSE
+13 Reasons Why,TV Show,Drama,FALSE,Netflix,USA,2010s,TRUE,FALSE
+Lucifer,TV Show,Fantasy,FALSE,Netflix,USA,2010s,TRUE,FALSE
+Arrow,TV Show,Action,FALSE,The CW,USA,2010s,TRUE,FALSE
+The Flash,TV Show,Action,FALSE,The CW,USA,2010s,TRUE,FALSE
+Supernatural,TV Show,Fantasy,FALSE,The CW,USA,2000s,TRUE,FALSE
+Smallville,TV Show,Action,FALSE,The CW,USA,2000s,TRUE,FALSE
+Vikings,TV Show,Historical,FALSE,History Channel,USA,2010s,TRUE,FALSE
+The Umbrella Academy,TV Show,Action,FALSE,Netflix,USA,2010s,TRUE,TRUE
+Wednesday,TV Show,Comedy,FALSE,Netflix,USA,2020s,TRUE,TRUE
+The Queen's Gambit,TV Show,Drama,FALSE,Netflix,USA,2020s,TRUE,FALSE
+Bridgerton,TV Show,Romance,FALSE,Netflix,USA,2020s,TRUE,TRUE
+Emily in Paris,TV Show,Comedy,TRUE,Netflix,USA,2020s,TRUE,TRUE
+Ozark,TV Show,Crime,TRUE,Netflix,USA,2010s,TRUE,FALSE
+Black Mirror,TV Show,Sci-Fi,FALSE,Netflix,UK,2010s,TRUE,TRUE
+Mindhunter,TV Show,Crime,FALSE,Netflix,USA,2010s,TRUE,FALSE
+BoJack Horseman,TV Show,Comedy,TRUE,Netflix,USA,2010s,TRUE,FALSE
+Big Mouth,TV Show,Comedy,TRUE,Netflix,USA,2010s,TRUE,TRUE
+Disenchantment,TV Show,Comedy,TRUE,Netflix,USA,2010s,TRUE,FALSE
+Castlevania,TV Show,Action,TRUE,Netflix,USA,2010s,TRUE,FALSE
+Arcane,TV Show,Action,TRUE,Netflix,USA,2020s,TRUE,TRUE
+Invincible,TV Show,Action,TRUE,Amazon Prime,USA,2020s,TRUE,TRUE
+What If...?,TV Show,Sci-Fi,TRUE,Disney+,USA,2020s,TRUE,TRUE
+WandaVision,TV Show,Sci-Fi,FALSE,Disney+,USA,2020s,TRUE,FALSE
+Loki,TV Show,Sci-Fi,FALSE,Disney+,USA,2020s,TRUE,TRUE
+Ms. Marvel,TV Show,Action,TRUE,Disney+,USA,2020s,TRUE,FALSE
+Hawkeye,TV Show,Action,FALSE,Disney+,USA,2020s,TRUE,FALSE
+Moon Knight,TV Show,Action,FALSE,Disney+,USA,2020s,TRUE,FALSE
+She-Hulk,TV Show,Comedy,FALSE,Disney+,USA,2020s,TRUE,FALSE
+The Falcon and the Winter Soldier,TV Show,Action,TRUE,Disney+,USA,2020s,TRUE,FALSE
+Star Wars: The Clone Wars,TV Show,Sci-Fi,FALSE,Disney+,USA,2010s,TRUE,FALSE
+Star Wars: Rebels,TV Show,Sci-Fi,TRUE,Disney+,USA,2010s,TRUE,FALSE
+Andor,TV Show,Sci-Fi,FALSE,Disney+,USA,2020s,TRUE,TRUE
+Obi-Wan Kenobi,TV Show,Sci-Fi,FALSE,Disney+,USA,2020s,TRUE,FALSE
+The Bad Batch,TV Show,Sci-Fi,FALSE,Disney+,USA,2020s,TRUE,TRUE
+The Expanse,TV Show,Sci-Fi,FALSE,Amazon Prime,USA,2010s,TRUE,FALSE
+Foundation,TV Show,Sci-Fi,FALSE,Apple TV+,USA,2020s,TRUE,TRUE
+The 100,TV Show,Sci-Fi,FALSE,The CW,USA,2010s,TRUE,FALSE
+Manifest,TV Show,Mystery,FALSE,Netflix,USA,2010s,TRUE,FALSE
+The OA,TV Show,Sci-Fi,FALSE,Netflix,USA,2010s,TRUE,FALSE
+Locke & Key,TV Show,Fantasy,FALSE,Netflix,USA,2020s,TRUE,FALSE
+Shadow and Bone,TV Show,Fantasy,TRUE,Netflix,USA,2020s,TRUE,TRUE
+A Series of Unfortunate Events,TV Show,Comedy,TRUE,Netflix,USA,2010s,TRUE,FALSE
+His Dark Materials,TV Show,Fantasy,FALSE,HBO,UK,2010s,TRUE,TRUE
+The Magicians,TV Show,Fantasy,FALSE,Syfy,USA,2010s,TRUE,FALSE
+Outlander,TV Show,Historical,FALSE,Starz,USA,2010s,TRUE,TRUE
+The Good Place,TV Show,Comedy,TRUE,NBC,USA,2010s,TRUE,FALSE
+Mr. Robot,TV Show,Thriller,FALSE,USA Network,USA,2010s,TRUE,FALSE
+Hannibal,TV Show,Thriller,FALSE,NBC,USA,2010s,TRUE,FALSE
+Legion,TV Show,Sci-Fi,FALSE,FX,USA,2010s,TRUE,FALSE
+GLOW,TV Show,Comedy,FALSE,Netflix,USA,2010s,TRUE,FALSE
+Russian Doll,TV Show,Comedy,TRUE,Netflix,USA,2020s,TRUE,TRUE
+Dead to Me,TV Show,Comedy,FALSE,Netflix,USA,2010s,TRUE,FALSE
+Upload,TV Show,Sci-Fi,FALSE,Amazon Prime,USA,2020s,TRUE,TRUE
+The Marvelous Mrs. Maisel,TV Show,Comedy,FALSE,Amazon Prime,USA,2010s,TRUE,TRUE
+Fleabag,TV Show,Comedy,FALSE,Amazon Prime,UK,2010s,TRUE,FALSE
+Ted Lasso,TV Show,Comedy,FALSE,Apple TV+,USA,2020s,TRUE,TRUE
+Mythic Quest,TV Show,Comedy,FALSE,Apple TV+,USA,2020s,TRUE,TRUE
+Severance,TV Show,Sci-Fi,FALSE,Apple TV+,USA,2020s,TRUE,TRUE
+The Morning Show,TV Show,Drama,FALSE,Apple TV+,USA,2020s,TRUE,TRUE
+Shrinking,TV Show,Comedy,TRUE,Apple TV+,USA,2020s,TRUE,TRUE
+Only Murders in the Building,TV Show,Comedy,FALSE,Hulu,USA,2020s,TRUE,TRUE
+Abbott Elementary,TV Show,Comedy,FALSE,ABC,USA,2020s,TRUE,TRUE
+The Bear,TV Show,Comedy,FALSE,Hulu,USA,2020s,TRUE,TRUE

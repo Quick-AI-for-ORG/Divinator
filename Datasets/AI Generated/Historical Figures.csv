@@ -1,0 +1,95 @@
+Name,Field,Era,Country_of_Origin,Continent,Birth_Century,Is_Female,Is_Political_Leader,Is_Revolutionary,Is_Awarded,Profession,Known_For,Personality_Trait,Had_Major_Impact,Faced_Controversy,Was_Imprisoned
+Albert Einstein,Science,20th Century,Germany,Europe,19th,False,False,False,True,Physicist,Theory of Relativity,Intelligent,True,True,False
+Isaac Newton,Science,17th Century,England,Europe,17th,False,False,False,True,Mathematician,Laws of Motion,Visionary,True,True,False
+Marie Curie,Science,20th Century,Poland,Europe,19th,True,False,True,True,Physicist,Radioactivity,Compassionate,True,True,False
+Galileo Galilei,Science,17th Century,Italy,Europe,16th,False,False,True,False,Astronomer,Telescopic observations,Brave,True,True,True
+Leonardo da Vinci,Art,Renaissance,Italy,Europe,15th,False,False,False,True,Artist,Mona Lisa,Visionary,True,True,False
+Nikola Tesla,Technology,20th Century,Croatia,Europe,19th,False,False,True,False,Engineer,Alternating Current,Innovative,True,True,False
+Thomas Edison,Technology,19th Century,USA,North America,19th,False,False,True,True,Inventor,Light bulb,Innovative,True,True,False
+Stephen Hawking,Science,20th Century,UK,Europe,20th,False,False,True,True,Physicist,Black Holes,Innovative,True,True,False
+Aristotle,Philosophy,Ancient,Greece,Europe,4th,False,False,False,True,Philosopher,Logic,Charismatic,True,True,False
+Plato,Philosophy,Ancient,Greece,Europe,5th,False,False,True,True,Philosopher,Theory of Forms,Intelligent,True,True,True
+Socrates,Philosophy,Ancient,Greece,Europe,5th,False,False,True,True,Philosopher,Socratic Method,Resilient,True,True,True
+Joan of Arc,Military,Medieval,France,Europe,15th,True,True,True,True,Military Leader,Siege of Orléans,Compassionate,True,True,True
+Napoleon Bonaparte,Military,Napoleonic,France,Europe,18th,False,True,True,True,Emperor,Napoleonic Code,Innovative,True,True,True
+George Washington,Politics,18th Century,USA,North America,18th,False,True,True,True,Statesperson,American Revolution,Resilient,True,True,False
+Abraham Lincoln,Politics,19th Century,USA,North America,19th,False,True,True,True,Politician,Emancipation Proclamation,Intelligent,True,True,True
+Martin Luther King Jr.,Activism,20th Century,USA,North America,20th,False,True,True,True,Activist,Civil Rights Movement,Compassionate,True,True,True
+Mahatma Gandhi,Activism,20th Century,India,Asia,19th,False,True,True,True,Lawyer,Indian Independence Movement,Innovative,True,True,True
+Nelson Mandela,Politics,20th Century,South Africa,Africa,20th,False,True,True,True,Lawyer,End of Apartheid,Controversial,True,True,True
+Winston Churchill,Politics,20th Century,UK,Europe,19th,False,True,True,True,Politician,World War II Leadership,Innovative,True,True,True
+Franklin D. Roosevelt,Politics,20th Century,USA,North America,19th,False,True,True,True,Politician,New Deal,Innovative,True,True,False
+Theodore Roosevelt,Politics,20th Century,USA,North America,19th,False,True,True,True,Politician,Conservation,Charismatic,True,True,True
+John F. Kennedy,Politics,20th Century,USA,North America,20th,False,True,True,True,Politician,Cuban Missile Crisis,Brave,True,True,False
+Barack Obama,Politics,21st Century,USA,North America,20th,False,True,True,True,Politician,Affordable Care Act,Charismatic,True,True,False
+Vladimir Lenin,Politics,20th Century,Russia,Europe,19th,False,True,True,True,Politician,Bolshevik Revolution,Charismatic,True,True,True
+Joseph Stalin,Politics,20th Century,Georgia,Asia,19th,False,True,True,True,Politician,Leader of the Soviet Union,Compassionate,True,True,True
+Adolf Hitler,Politics,20th Century,Austria,Europe,19th,False,True,True,True,Politician,World War II,Intelligent,True,True,True
+Benito Mussolini,Politics,20th Century,Italy,Europe,19th,False,True,True,True,Politician,Fascist Dictator of Italy,Charismatic,True,True,True
+Alexander the Great,Military,Ancient,Greece,Europe,4th,False,True,True,True,Military Leader,Conquests,Charismatic,True,True,False
+Julius Caesar,Military,Ancient,Rome,Europe,1st,False,True,True,True,Military Leader,Roman Conquests,Brave,True,True,True
+Cleopatra,Royalty,Ancient,Egypt,Africa,1st,True,True,False,True,Ruler,Last Pharaoh of Egypt,Controversial,True,False,False
+Queen Elizabeth I,Royalty,Renaissance,England,Europe,16th,True,True,False,True,Monarch,Defeat of the Spanish Armada,Brave,True,True,False
+Queen Victoria,Royalty,19th Century,UK,Europe,19th,True,True,False,False,Monarch,Victorian Era,Brave,True,True,False
+Catherine the Great,Royalty,18th Century,Russia,Europe,18th,True,True,False,False,Monarch,Expansion of Russia,Resilient,True,False,False
+Charlemagne,Royalty,Medieval,France,Europe,8th,False,True,False,True,Monarch,Holy Roman Emperor,Visionary,True,False,False
+Genghis Khan,Military,Medieval,Mongolia,Asia,12th,False,True,True,True,Military Leader,Mongol Empire,Charismatic,True,True,False
+Attila the Hun,Military,Ancient,Hungary,Europe,5th,False,True,True,False,Military Leader,Hunnic Empire,Intelligent,True,True,False
+Saladin,Military,Medieval,Iraq,Asia,12th,False,True,True,True,Military Leader,Defense of the Holy Land,Innovative,True,True,True
+Sun Tzu,Military,Ancient,China,Asia,6th,False,False,False,False,Military Strategist,The Art of War,Innovative,True,False,False
+Karl Marx,Philosophy,19th Century,Germany,Europe,19th,False,False,True,True,Philosopher,Das Kapital,Controversial,True,True,False
+Sigmund Freud,Science,20th Century,Austria,Europe,19th,False,False,False,True,Psychologist,Psychoanalysis,Charismatic,True,False,False
+William Shakespeare,Literature,Renaissance,England,Europe,16th,False,False,False,True,Writer,Hamlet,Controversial,True,True,False
+Charles Darwin,Science,19th Century,UK,Europe,19th,False,False,False,True,Naturalist,Theory of Evolution,Innovative,True,False,False
+Ludwig van Beethoven,Music,Classical,Germany,Europe,18th,False,False,True,True,Composer,Symphony No. 5,Charismatic,True,True,False
+Wolfgang Amadeus Mozart,Music,Classical,Austria,Europe,18th,False,False,True,True,Composer,The Magic Flute,Innovative,True,True,False
+Johann Sebastian Bach,Music,Baroque,Germany,Europe,17th,False,False,True,True,Composer,Brandenburg Concertos,Charismatic,True,False,False
+Vincent van Gogh,Art,Post-Impressionism,Netherlands,Europe,19th,False,False,True,True,Artist,Starry Night,Brave,True,True,False
+Pablo Picasso,Art,Modern,Spain,Europe,19th,False,False,False,True,Artist,Guernica,Charismatic,True,False,False
+Michelangelo,Art,Renaissance,Italy,Europe,15th,False,False,True,False,Artist,David,Brave,True,False,True
+Rembrandt,Art,Baroque,Netherlands,Europe,17th,False,False,False,True,Artist,The Night Watch,Controversial,True,False,False
+Frida Kahlo,Art,Surrealism,Mexico,North America,20th,True,False,False,False,Artist,The Two Fridas,Innovative,True,False,False
+Florence Nightingale,Medicine,19th Century,UK,Europe,19th,True,False,False,True,Nurse,Modern Nursing,Intelligent,True,False,False
+Rosa Parks,Activism,20th Century,USA,North America,20th,True,False,True,True,Activist,Montgomery Bus Boycott,Compassionate,True,True,True
+Harriet Tubman,Activism,19th Century,USA,North America,19th,True,False,True,True,Activist,Underground Railroad,Controversial,True,False,False
+Susan B. Anthony,Activism,19th Century,USA,North America,19th,True,False,True,True,Activist,Women's Suffrage,Charismatic,True,False,False
+Amelia Earhart,Exploration,20th Century,USA,North America,19th,True,False,False,False,Aviator,First woman to fly solo across the Atlantic,Resilient,True,False,False
+Mother Teresa,Philanthropy,20th Century,Albania,Europe,20th,True,False,False,True,Philanthropist,Work with the poor,Visionary,True,True,False
+Indira Gandhi,Politics,20th Century,India,Asia,20th,True,False,True,True,Politician,Prime Minister of India,Resilient,True,False,True
+Angela Merkel,Politics,21st Century,Germany,Europe,20th,True,False,True,True,Politician,Chancellor of Germany,Controversial,True,False,False
+Malala Yousafzai,Activism,21st Century,Pakistan,Asia,21st,True,False,False,True,Activist,Girls' Education,Compassionate,True,True,False
+Ada Lovelace,Science,19th Century,UK,Europe,19th,True,False,True,False,Mathematician,First Computer Programmer,Compassionate,True,False,True
+Alan Turing,Science,20th Century,UK,Europe,20th,False,False,False,True,Mathematician,Father of AI,Resilient,True,True,False
+Grace Hopper,Technology,20th Century,USA,North America,20th,True,True,False,True,Computer Scientist,COBOL,Compassionate,True,False,False
+Jane Austen,Literature,19th Century,UK,Europe,18th,True,False,False,True,Writer,Pride and Prejudice,Controversial,True,False,False
+Emily Dickinson,Literature,19th Century,USA,North America,19th,True,False,False,True,Poet,Unique poetic style,Innovative,True,False,False
+Anne Frank,Literature,20th Century,Germany,Europe,20th,True,False,False,True,Writer,The Diary of a Young Girl,Compassionate,True,False,False
+Alexander Graham Bell,Technology,19th Century,Scotland,Europe,19th,False,False,False,False,Inventor,Telephone,Innovative,True,True,False
+Steve Jobs,Technology,21st Century,USA,North America,20th,False,False,False,True,Entrepreneur,Apple,Visionary,True,False,False
+Bill Gates,Technology,21st Century,USA,North America,20th,False,False,False,True,Entrepreneur,Microsoft,Intelligent,True,True,False
+Mark Zuckerberg,Technology,21st Century,USA,North America,20th,False,True,False,False,Entrepreneur,Facebook,Intelligent,True,True,False
+Elon Musk,Technology,21st Century,South Africa,Africa,20th,False,True,False,True,Entrepreneur,Tesla,Brave,True,False,False
+Neil Armstrong,Exploration,20th Century,USA,North America,20th,False,False,False,True,Astronaut,First man on the Moon,Resilient,True,False,False
+Yuri Gagarin,Exploration,20th Century,Russia,Europe,20th,False,False,False,False,Cosmonaut,First human in outer space,Compassionate,True,False,False
+Niels Bohr,Physics,20th Century,Denmark,Europe,19th,False,False,False,False,Physicist,Atomic Structure,Compassionate,True,False,False
+Max Planck,Physics,20th Century,Germany,Europe,19th,False,False,False,False,Physicist,Quantum Theory,Charismatic,True,False,False
+Enrico Fermi,Physics,20th Century,Italy,Europe,20th,False,False,False,False,Physicist,Nuclear Reactor,Controversial,True,False,False
+Erwin Schrödinger,Physics,20th Century,Austria,Europe,19th,False,False,False,True,Physicist,Quantum Mechanics,Controversial,True,False,False
+Rosalind Franklin,Science,20th Century,UK,Europe,20th,True,False,False,True,Chemist,DNA Structure,Brave,True,True,False
+Rachel Carson,Science,20th Century,USA,North America,20th,True,False,False,False,Biologist,Silent Spring,Charismatic,True,False,False
+Jane Goodall,Science,20th Century,UK,Africa,20th,True,False,False,True,Primatologist,Chimpanzee Behavior,Intelligent,True,False,False
+Hippocrates,Medicine,Ancient,Greece,Europe,5th,False,False,False,True,Physician,Father of Medicine,Innovative,True,False,False
+Avicenna,Philosophy,Medieval,Persia,Asia,10th,False,False,False,False,Physician,The Canon of Medicine,Innovative,True,False,False
+Ibn Battuta,Exploration,Medieval,Morocco,Africa,14th,False,False,False,True,Explorer,Travels,Innovative,True,False,False
+Ibn Sina,Philosophy,Medieval,Persia,Asia,10th,False,False,False,False,Physician,The Canon of Medicine,Resilient,True,True,False
+Hypatia,Science,Ancient,Egypt,Africa,4th,True,False,False,False,Mathematician,Astronomy,Charismatic,True,True,False
+Maimonides,Philosophy,Medieval,Spain,Europe,12th,False,False,True,True,Philosopher,Jewish Law,Controversial,True,False,True
+Rumi,Poetry,Medieval,Persia,Asia,13th,False,False,False,False,Poet,Spiritual Poetry,Innovative,True,False,False
+Oscar Wilde,Literature,19th Century,Ireland,Europe,19th,False,False,False,True,Writer,The Picture of Dorian Gray,Charismatic,True,False,False
+Emily Brontë,Literature,19th Century,UK,Europe,19th,True,False,False,False,Writer,Wuthering Heights,Compassionate,True,True,False
+Simone de Beauvoir,Philosophy,20th Century,France,Europe,20th,True,True,False,True,Writer,The Second Sex,Compassionate,True,True,False
+Che Guevara,Revolutionary,20th Century,Argentina,South America,20th,False,False,False,False,Revolutionary,Cuban Revolution,Compassionate,True,True,False
+Fidel Castro,Politics,20th Century,Cuba,North America,20th,False,True,True,True,Politician,Cuban Revolution,Charismatic,True,False,False
+Toussaint Louverture,Revolutionary,18th Century,Haiti,North America,18th,False,False,False,True,Revolutionary,Haitian Revolution,Controversial,True,True,False
+Simon Bolivar,Revolutionary,19th Century,Venezuela,South America,18th,False,False,False,True,Military Leader,South American Independence,Brave,True,True,False
+Desmond Tutu,Activism,20th Century,South Africa,Africa,20th,False,True,False,False,Religious Leader,Anti-Apartheid Activism,Visionary,True,False,False
