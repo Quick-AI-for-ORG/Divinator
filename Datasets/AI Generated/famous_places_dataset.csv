@@ -1,0 +1,52 @@
+Name,Type,Continent,Country,Is_Capital,Famous_For,Population_Millions,Language,Climate,Known_For_Modernity
+France,Country,Europe,France,FALSE,Tourism/Culture,67.75,French,Temperate,TRUE
+Japan,Country,Asia,Japan,FALSE,Technology/Culture,125.7,Japanese,Temperate,TRUE
+Brazil,Country,South America,Brazil,FALSE,Rainforests/Carnival,214.3,Portuguese,Tropical,FALSE
+Egypt,Country,Africa,Egypt,FALSE,Ancient Civilization/Culture/Tourism,104.3,Arabic,Arid,FALSE
+Canada,Country,North America,Canada,FALSE,Nature/Hockey/Tourism,38.25,English/French,Cold,TRUE
+India,Country,Asia,India,FALSE,Culture/History,1393.4,Hindi/English,Varied,FALSE
+Italy,Country,Europe,Italy,FALSE,Art/Food,59.55,Italian,Mediterranean,TRUE
+Australia,Country,Oceania,Australia,FALSE,Nature/Tourism,25.69,English,Varied,TRUE
+South Africa,Country,Africa,South Africa,FALSE,Wildlife/Landscapes,60.14,11 official languages,Varied,FALSE
+Mexico,Country,North America,Mexico,FALSE,History/Food/Tourism,130.26,Spanish,Varied,FALSE
+Germany,Country,Europe,Germany,FALSE,Engineering/History,83.24,German,Temperate,TRUE
+China,Country,Asia,China,FALSE,Ancient Civilization,1412.6,Mandarin,Varied,TRUE
+United Kingdom,Country,Europe,United Kingdom,FALSE,History/Culture,67.33,English,Temperate,TRUE
+United States,Country,North America,United States,FALSE,"Technology,Hollywood",332.4,English,Varied,TRUE
+Russia,Country,Europe/Asia,Russia,FALSE,Size/History/Culture,144.1,Russian,Cold,TRUE
+Paris,City,Europe,France,TRUE,Art/History,2.16,French,Temperate,TRUE
+Tokyo,City,Asia,Japan,TRUE,Technology,13.96,Japanese,Temperate,TRUE
+Rio de Janeiro,City,South America,Brazil,FALSE,Beaches/Carnival,6.75,Portuguese,Tropical,FALSE
+Cairo,City,Africa,Egypt,TRUE,Pyramids/Nile River/Tourism,9.54,Arabic,Arid,FALSE
+Toronto,City,North America,Canada,FALSE,Diversity,2.93,English/French,Cold,TRUE
+New Delhi,City,Asia,India,TRUE,History/Architecture/Culture,21.75,Hindi/English,Arid/Tropical,FALSE
+Rome,City,Europe,Italy,TRUE,Ancient History/Architecture/Tourism/Culture,2.87,Italian,Mediterranean,FALSE
+Sydney,City,Oceania,Australia,FALSE,Opera House/Tourism/Architecture,5.31,English,Temperate,TRUE
+Cape Town,City,Africa,South Africa,FALSE,Table Mountain/Tourism,4.62,English/Afrikaans,Mediterranean,FALSE
+Mexico City,City,North America,Mexico,TRUE,Aztec Ruins/History/Culture/Food,9.21,Spanish,Temperate,FALSE
+Berlin,City,Europe,Germany,TRUE,History/Art/Culture,3.67,German,Temperate,TRUE
+Beijing,City,Asia,China,TRUE,Forbidden City/Great Wall/History/Culture,21.54,Mandarin,Continental,FALSE
+London,City,Europe,United Kingdom,TRUE,History/Culture,9,English,Temperate,TRUE
+New York City,City,North America,United States,FALSE,Skyscrapers/Culture,8.8,English,Temperate,TRUE
+Moscow,City,Europe,Russia,TRUE,Kremlin/History/Red Squre,12.64,Russian,Continental,FALSE
+Dubai,City,Asia,UAE,FALSE,Modern Architecture/Burj Khalifa/Tourism,3.43,Arabic,Desert,TRUE
+Istanbul,City,Europe/Asia,Turkey,FALSE,History/Culture/Tourism,15.46,Turkish,Mediterranean,FALSE
+Bangkok,City,Asia,Thailand,TRUE,Temples/Food/Culture,10.54,Thai,Tropical,FALSE
+Lagos,City,Africa,Nigeria,FALSE,Culture/Economy/Music,15.39,English,Tropical,FALSE
+Barcelona,City,Europe,Spain,FALSE,Architecture/Beach,5.58,Spanish/Catalan,Mediterranean,FALSE
+Athens,City,Europe,Greece,TRUE,Ancient History/Culture/Tourism,3.15,Greek,Mediterranean,FALSE
+Lisbon,City,Europe,Portugal,TRUE,History/Culture/Tourism,2.87,Portuguese,Mediterranean,FALSE
+Seoul,City,Asia,South Korea,TRUE,Technology/Culture,9.78,Korean,Temperate,TRUE
+Los Angeles,City,North America,United States,FALSE,Entertainment/Hollywood,3.97,English,Mediterranean,TRUE
+Buenos Aires,City,South America,Argentina,TRUE,Tango/Culture/Food/Architecture,3.08,Spanish,Temperate,FALSE
+San Francisco,City,North America,United States,FALSE,Golden Gate Bridge/Culture/Tourism,0.87,English,Mediterranean,TRUE
+Jakarta,City,Asia,Indonesia,TRUE,Culture/Food/Tourism,10.56,Indonesian,Tropical,TRUE
+Tehran,City,Asia,Iran,TRUE,History/Culture,9.14,Persian,Semi-arid,FALSE
+Baghdad,City,Asia,Iraq,TRUE,Ancient History/Culture,7.14,Arabic,Desert,FALSE
+Nairobi,City,Africa,Kenya,TRUE,Safari/Culture/Tourism,4.4,Swahili/English,Temperate,TRUE
+Vatican City,Country,Europe,Vatican City,TRUE,Religion,0.0008,Italian/Latin,Mediterranean,FALSE
+Thailand,Country,Asia,Thailand,FALSE,Beaches/Temples/Culture/Food,69.8,Thai,Tropical,FALSE
+Argentina,Country,South America,Argentina,FALSE,Tango/Culture/Food,45.38,Spanish,Temperate,FALSE
+South Korea,Country,Asia,South Korea,FALSE,Technology/Culture,51.74,Korean,Temperate,TRUE
+Portugal,Country,Europe,Portugal,FALSE,History/Culture/Tourism,10.31,Portuguese,Mediterranean,FALSE
+Greece,Country,Europe,Greece,FALSE,History/Culture/Tourism,10.42,Greek,Mediterranean,FALSE
