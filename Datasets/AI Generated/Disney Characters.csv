@@ -1,0 +1,101 @@
+Name,Movie,Gender,Is_Princess,Is_Animal,Is_Human,Is_Magical,Is_Villain,Is_Sidekick,Age_Group,Species,Hair_Color,Eye_Color,Skin_Tone,Height_Category,Body_Type
+Mickey Mouse,Classic Disney,Male,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Adult,Mouse,Black,Black,Light,Small,Thin
+Minnie Mouse,Classic Disney,Female,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Adult,Mouse,Black,Black,Light,Small,Petite
+Donald Duck,Classic Disney,Male,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Adult,Duck,White,Blue,White,Small,Plump
+Goofy,Classic Disney,Male,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Adult,Dog,Brown,Black,Tan,Tall,Lanky
+Pluto,Classic Disney,Male,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Adult,Dog,Yellow,Black,Tan,Medium,Muscular
+Daisy Duck,Classic Disney,Female,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Adult,Duck,White,Purple,White,Small,Curvy
+Cinderella,Cinderella,Female,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Blonde,Blue,Fair,Medium,Slim
+Snow White,Snow White and the Seven Dwarfs,Female,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Black,Brown,Fair,Small,Petite
+Aurora,Sleeping Beauty,Female,TRUE,FALSE,TRUE,TRUE,FALSE,FALSE,Adult,Human,Blonde,Blue/Violet,Fair,Tall,Slender
+Ariel,The Little Mermaid,Female,TRUE,FALSE,FALSE,TRUE,FALSE,FALSE,Adult,Mermaid,Red,Blue/Green,Fair,Medium,Slender
+Belle,Beauty and the Beast,Female,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Brown,Hazel,Fair,Medium,Slim
+Jasmine,Aladdin,Female,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Black,Brown,Medium Dark,Medium,Slender
+Pocahontas,Pocahontas,Female,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Black,Brown,Medium Dark,Medium,Athletic
+Mulan,Mulan,Female,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Black,Brown,Medium,Medium,Athletic
+Tiana,The Princess and the Frog,Female,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Black,Brown,Dark,Medium,Slim
+Rapunzel,Tangled,Female,TRUE,FALSE,TRUE,TRUE,FALSE,FALSE,Adult,Human,Blonde,Green,Fair,Tall,Slender
+Merida,Brave,Female,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,Teen,Human,Red,Blue,Fair,Medium,Athletic
+Elsa,Frozen,Female,TRUE,FALSE,TRUE,TRUE,FALSE,FALSE,Adult,Human,Blonde,Blue,Fair,Tall,Slender
+Anna,Frozen,Female,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Reddish-Blonde,Blue,Fair,Medium,Slim
+Moana,Moana,Female,TRUE,FALSE,TRUE,TRUE,FALSE,FALSE,Adult,Human,Black,Brown,Medium Tan,Medium,Athletic
+Simba,The Lion King,Male,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Adult,Lion,Golden,Yellow,Yellow (Fur),Large,Muscular
+Mufasa,The Lion King,Male,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Adult,Lion,Golden-Brown,Green,Yellow (Fur),Large,Muscular
+Scar,The Lion King,Male,FALSE,TRUE,FALSE,FALSE,TRUE,FALSE,Adult,Lion,Black,Green,Brown (Fur),Medium,Lean
+Nala,The Lion King,Female,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Adult,Lion,Golden,Green,Yellow (Fur),Medium,Agile
+Timon,The Lion King,Male,FALSE,TRUE,FALSE,FALSE,FALSE,TRUE,Adult,Meerkat,Brown,Brown,Brown (Fur),Small,Wiry
+Pumbaa,The Lion King,Male,FALSE,TRUE,FALSE,FALSE,FALSE,TRUE,Adult,Warthog,Brown,Brown,Red,Medium,Plump
+Bambi,Bambi,Male,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Child,Deer,Brown,Brown,Brown (Fur),Small,Delicate
+Thumper,Bambi,Male,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Adult,Rabbit,Brown,Brown,Grey (Fur),Small,Energetic
+Dumbo,Dumbo,Male,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Child,Elephant,Gray,Blue,Grey,Small,Plump
+Peter Pan,Peter Pan,Male,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,Child,Human,Brown,Green,Fair,Small,Lean
+Tinker Bell,Peter Pan,Female,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,Adult,Fairy,Blonde,Blue,Fair,Tiny,Delicate
+Captain Hook,Peter Pan,Male,FALSE,FALSE,TRUE,FALSE,TRUE,FALSE,Adult,Human,Black,Brown,Fair,Tall,Stocky
+Wendy Darling,Peter Pan,Female,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Child,Human,Brown,Blue,Fair,Small,Slim
+Aladdin,Aladdin,Male,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Black,Brown,Medium Tan,Medium,Lean
+Genie,Aladdin,Male,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,Adult,Genie,Blue,Blue,Blue,Variable,Ethereal
+Jafar,Aladdin,Male,FALSE,FALSE,TRUE,TRUE,TRUE,FALSE,Adult,Human,Black,Brown,Tan,Tall,Lean
+Hercules,Hercules,Male,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,Adult,Demigod,Auburn,Blue,Fair,Tall,Muscular
+Megara,Hercules,Female,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Auburn,Violet,Fair,Medium,Slender
+Hades,Hercules,Male,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,Adult,God,Blue (flames),Red,Pale Blue,Tall,Lean
+Tarzan,Tarzan,Male,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Brown,Hazel,Tan,Tall,Muscular
+Jane,Tarzan,Female,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Brown,Brown,Fair,Medium,Slim
+Quasimodo,The Hunchback of Notre Dame,Male,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Red,Blue,Fair,Short,Hunched
+Esmeralda,The Hunchback of Notre Dame,Female,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Black,Green,Olive,Medium,Lithe
+Beast,Beauty and the Beast,Male,FALSE,TRUE,TRUE,TRUE,FALSE,FALSE,Adult,Human,Brown,Blue,Fair/Beastly,Tall,Muscular/Furry
+Gaston,Beauty and the Beast,Male,FALSE,FALSE,TRUE,FALSE,TRUE,FALSE,Adult,Human,Black,Blue,Fair,Tall,Muscular
+Sebastian,The Little Mermaid,Male,FALSE,TRUE,FALSE,FALSE,FALSE,TRUE,Adult,Crab,Red,Black,Red,Small,Hard-shelled
+Flounder,The Little Mermaid,Male,FALSE,TRUE,FALSE,FALSE,FALSE,TRUE,Child,Fish,Yellow/Blue,Black,Yellow/Blue,Small,Flat
+Ursula,The Little Mermaid,Female,FALSE,TRUE,FALSE,TRUE,TRUE,FALSE,Adult,Octopus,White,White,Purple,Large,Plump/Tentacled
+Stitch,Lilo & Stitch,Male,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Adult,Alien,Blue,Black,Blue,Small,Stocky
+Lilo,Lilo & Stitch,Female,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Child,Human,Black,Brown,Medium Tan,Small,Plump
+Lightning McQueen,Cars,Male,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Adult,Car,Red,Blue,Red,Small,Sleek
+Mater,Cars,Male,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,Adult,Car,Brown,Blue,Brown,Medium,Rusty
+Sully,"Monsters, Inc",Male,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Adult,Monster,Blue,Purple,Blue,Tall,Furry
+Mike Wazowski,"Monsters, Inc",Male,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Adult,Monster,Green,Large Green,Green,Small,Round
+Boo,"Monsters, Inc",Female,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Child,Human,Black,Brown,Fair,Small,Petite
+Nemo,Finding Nemo,Male,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Child,Fish,Orange/White,Black,Orange/White,Small,Flat
+Dory,Finding Nemo,Female,FALSE,TRUE,FALSE,FALSE,FALSE,TRUE,Adult,Fish,Blue,Black,Blue,Small,Flat
+Marlin,Finding Nemo,Male,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Adult,Fish,Orange/White,Black,Orange/White,Small,Flat
+Crush,Finding Nemo,Male,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Adult,Turtle,Green,Black,Green,Large,Shelled
+Woody,Toy Story,Male,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Adult,Toy,Brown,Brown,Fair,Medium,Ragdoll
+Buzz Lightyear,Toy Story,Male,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Adult,Toy,Purple,Blue,Fair,Medium,Plastic
+Jessie,Toy Story,Female,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Adult,Toy,Red,Green,Fair,Medium,Ragdoll
+Bo Peep,Toy Story,Female,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Adult,Toy,Blonde,Blue,Fair,Medium,Porcelain
+Lotso,Toy Story,Male,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,Adult,Toy,Pink,Brown,Pink,Medium,Plush
+Forky,Toy Story,Male,FALSE,FALSE,TRUE,FALSE,FALSE,TRUE,Child,Toy,None,Googly,White,Small,Sporky
+Remy,Ratatouille,Male,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Adult,Rat,Gray,Black,Blue (Fur),Small,Wiry
+Linguini,Ratatouille,Male,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Red,Blue,Fair,Medium,Lanky
+Colette,Ratatouille,Female,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Brown,Brown,Fair,Medium,Lean
+Anton Ego,Ratatouille,Male,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Gray,Brown,Fair,Medium,Thin
+Wall-E,WALL-E,Male,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Unknown,Robot,None,Black,Metal,Small,Boxy
+EVE,WALL-E,Female,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Unknown,Robot,None,Blue,White,Small,Sleek
+Carl Fredricksen,Up,Male,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,White,Brown,Fair,Short,Stocky
+Russell,Up,Male,FALSE,FALSE,TRUE,FALSE,FALSE,TRUE,Child,Human,Black,Brown,Medium Tan,Small,Plump
+Dug,Up,Male,FALSE,FALSE,TRUE,FALSE,FALSE,TRUE,Adult,Dog,Golden,Brown,Brown (Fur),Medium,Plump
+Joy,Inside Out,Female,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Emotion,Yellow,Blue,Yellow,Small,Energetic
+Sadness,Inside Out,Female,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Emotion,Blue,Blue,Blue,Small,Round
+Anger,Inside Out,Male,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Emotion,Red,Yellow,Red,Small,Squat
+Fear,Inside Out,Male,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Emotion,Purple,Purple,Purple,Small,Wiry
+Disgust,Inside Out,Female,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Emotion,Green,Green,Green,Small,Slim
+Riley,Inside Out,Female,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Child,Human,Blonde,Blue,Fair,Small,Slim
+Miguel Rivera,Coco,Male,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Child,Human,Black,Brown,Medium Tan,Small,Slim
+Héctor,Coco,Male,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Black,Brown,Medium Tan,Medium,Thin
+Ernesto de la Cruz,Coco,Male,FALSE,FALSE,TRUE,FALSE,TRUE,FALSE,Adult,Human,Black,Brown,Medium Tan,Medium,Stocky
+Joe Gardner,Soul,Male,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Black,Brown,Dark,Medium,Slim
+22,Soul,Non-Binary,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,None,Blue,Ethereal,Small,Orb-like
+Luca,Luca,Male,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,Child,Sea monster,Brown/Green,Brown,Green/Blue,Small,Scaly
+Alberto,Luca,Male,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,Child,Sea monster,Brown/Green,Brown,Green/Blue,Small,Scaly
+Giulia,Luca,Female,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Child,Human,Red,Brown,Fair,Small,Energetic
+Bruno,Encanto,Male,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,Adult,Human,Black,Green,Medium Tan,Medium,Slender
+Mirabel,Encanto,Female,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Black,Brown,Medium Tan,Medium,Petite
+Luisa,Encanto,Female,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,Adult,Human,Dark Brown,Brown,Medium Tan,Tall,Muscular
+Isabela,Encanto,Female,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,Adult,Human,Dark Brown,Brown,Medium Tan,Tall,Graceful
+Antonio,Encanto,Male,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,Child,Human,Black,Brown,Medium Tan,Small,Slim
+Abuela Alma,Encanto,Female,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Grey,Brown,Medium Tan,Short,Stocky
+Baymax,Big Hero 6,Male,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Adult,Robot,None,Black,White,Large,Inflatable
+Hiro Hamada,Big Hero 6,Male,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Black,Brown,Light Tan,Small,Slim
+Wasabi,Big Hero 6,Male,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Black,Brown,Dark,Tall,Lean
+Honey Lemon,Big Hero 6,Female,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Blonde,Blue,Fair,Medium,Slim
+Fred,Big Hero 6,Male,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,Adult,Human,Blonde,Brown,Fair,Tall,Lanky
+Olaf,Frozen,Male,FALSE,FALSE,FALSE,TRUE,FALSE,TRUE,Adult,Snowman,None,Black,White,Small,Round
