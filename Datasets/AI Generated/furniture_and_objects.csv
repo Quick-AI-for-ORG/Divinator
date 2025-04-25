@@ -1,0 +1,86 @@
+Name,Category,Material,Color_Common,Is_Electronic,Is_Movable,Used_Indoors,Used_Outdoors,Can_Sit_On,Can_Lie_On,Can_Store_Items,Is_Hangable,Typical_Location,Size_Category,Weight_Category,Is_Fragile,Is_Decorative,Price_Estimate,Is_Common
+Chair,Furniture,Wood/Metal,Brown/Black,FALSE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,Living Room,Medium,Medium,FALSE,FALSE,100,TRUE
+Table,Furniture,Wood,Brown,FALSE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Dining Room,Large,Heavy,FALSE,FALSE,350,TRUE
+Bed,Furniture,Wood/Metal,Brown/White,FALSE,TRUE,TRUE,FALSE,TRUE,TRUE,FALSE,FALSE,Bedroom,Large,Heavy,FALSE,FALSE,800,TRUE
+Sofa,Furniture,Fabric,Beige/Gray,FALSE,TRUE,TRUE,FALSE,TRUE,TRUE,FALSE,FALSE,Living Room,Large,Heavy,FALSE,FALSE,700,TRUE
+Desk,Furniture,Wood,Brown,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,FALSE,Office,Medium,Heavy,FALSE,FALSE,250,TRUE
+Stool,Furniture,Wood/Metal,Brown/Black,FALSE,TRUE,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,Kitchen,Small,Light,FALSE,FALSE,50,TRUE
+Bench,Furniture,Wood,Brown,FALSE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,Garden,Medium,Medium,FALSE,FALSE,150,TRUE
+Dresser,Furniture,Wood,Brown,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,FALSE,Bedroom,Large,Heavy,FALSE,FALSE,300,TRUE
+Wardrobe,Furniture,Wood,Brown,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,FALSE,Bedroom,Large,Heavy,FALSE,FALSE,500,TRUE
+Bookshelf,Furniture,Wood,Brown,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,FALSE,Living Room,Medium,Heavy,FALSE,FALSE,200,TRUE
+Coffee Table,Furniture,Wood/Glass,Brown,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,FALSE,Living Room,Medium,Medium,TRUE,FALSE,150,TRUE
+Nightstand,Furniture,Wood,Brown,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,FALSE,Bedroom,Small,Medium,FALSE,FALSE,80,TRUE
+TV Stand,Furniture,Wood,Brown,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,FALSE,Living Room,Medium,Medium,FALSE,FALSE,150,TRUE
+Cabinet,Furniture,Wood,Brown,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,TRUE,Kitchen,Medium,Heavy,FALSE,FALSE,200,TRUE
+Recliner,Furniture,Fabric,Brown/Beige,FALSE,TRUE,TRUE,FALSE,TRUE,TRUE,FALSE,FALSE,Living Room,Large,Heavy,FALSE,FALSE,400,TRUE
+Toaster,Appliance,Metal,Silver/Black,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Kitchen,Small,Light,FALSE,FALSE,40,TRUE
+Microwave,Appliance,Metal,White/Black,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Kitchen,Medium,Medium,FALSE,FALSE,100,TRUE
+Refrigerator,Appliance,Metal,White/Silver,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,FALSE,Kitchen,Large,Heavy,FALSE,FALSE,1000,TRUE
+Oven,Appliance,Metal,White/Black,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Kitchen,Large,Heavy,FALSE,FALSE,700,TRUE
+Washing Machine,Appliance,Metal,White,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Laundry Room,Large,Heavy,FALSE,FALSE,500,TRUE
+Dryer,Appliance,Metal,White,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Laundry Room,Large,Heavy,FALSE,FALSE,500,TRUE
+Blender,Appliance,Plastic/Metal,Black/Silver,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Kitchen,Small,Light,TRUE,FALSE,50,TRUE
+Coffee Maker,Appliance,Plastic/Metal,Black/Silver,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Kitchen,Small,Light,FALSE,FALSE,80,TRUE
+Electric Kettle,Appliance,Plastic/Metal,Silver/Black,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Kitchen,Small,Light,FALSE,FALSE,30,TRUE
+Vacuum Cleaner,Appliance,Plastic/Metal,Black/Silver,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Storage,Medium,Medium,FALSE,FALSE,150,TRUE
+Hammer,Tool,Metal/Wood,Black/Brown,FALSE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Garage,Small,Light,FALSE,FALSE,15,TRUE
+Screwdriver,Tool,Metal/Plastic,Red/Black,FALSE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Garage,Small,Light,FALSE,FALSE,10,TRUE
+Drill,Tool,Plastic/Metal,Black/Yellow,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Garage,Small,Medium,FALSE,FALSE,80,TRUE
+Saw,Tool,Metal/Plastic,Silver/Black,FALSE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Garage,Medium,Medium,FALSE,FALSE,25,TRUE
+Wrench,Tool,Metal,Silver,FALSE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Garage,Small,Light,FALSE,FALSE,12,TRUE
+Pliers,Tool,Metal,Silver/Black,FALSE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Garage,Small,Light,FALSE,FALSE,15,TRUE
+Tape Measure,Tool,Metal/Plastic,Yellow/Black,FALSE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Garage,Small,Light,FALSE,FALSE,10,TRUE
+Level,Tool,Metal/Plastic,Yellow/Silver,FALSE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Garage,Medium,Light,FALSE,FALSE,20,TRUE
+Toolbox,Tool,Plastic/Metal,Red/Black,FALSE,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Garage,Medium,Medium,FALSE,FALSE,40,TRUE
+Ladder,Tool,Metal/Wood,Silver/Brown,FALSE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Garage,Large,Medium,FALSE,FALSE,100,TRUE
+Mirror,Decor,Glass/Wood,Silver/Brown,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,Bathroom,Medium,Medium,TRUE,TRUE,50,TRUE
+Vase,Decor,Glass/Ceramic,Clear/Various,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Living Room,Small,Light,TRUE,TRUE,30,TRUE
+Painting,Decor,Canvas,Various,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,Living Room,Medium,Light,FALSE,TRUE,100,TRUE
+Clock,Decor,Plastic/Glass,Various,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,Living Room,Small,Light,TRUE,TRUE,25,TRUE
+Lamp,Decor,Metal/Fabric,Various,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Living Room,Medium,Light,TRUE,TRUE,60,TRUE
+Curtains,Decor,Fabric,Various,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,Living Room,Medium,Light,FALSE,TRUE,50,TRUE
+Candle,Decor,Wax,Various,FALSE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Living Room,Small,Light,TRUE,TRUE,15,TRUE
+Rug,Decor,Fabric,Various,FALSE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Living Room,Large,Medium,FALSE,TRUE,100,TRUE
+Wall Art,Decor,Various,Various,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,Living Room,Medium,Light,FALSE,TRUE,75,TRUE
+Throw Pillow,Decor,Fabric,Various,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Living Room,Small,Light,FALSE,TRUE,20,TRUE
+Trash Can,Utility,Plastic/Metal,Black/Silver,FALSE,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Kitchen,Medium,Light,FALSE,FALSE,30,TRUE
+Laundry Basket,Utility,Plastic,White,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,FALSE,Bathroom,Medium,Light,FALSE,FALSE,15,TRUE
+Ironing Board,Utility,Metal/Fabric,Silver/Various,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Laundry Room,Medium,Light,FALSE,FALSE,40,TRUE
+Fan,Appliance,Plastic/Metal,White/Black,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Bedroom,Medium,Medium,FALSE,FALSE,50,TRUE
+Heater,Appliance,Metal/Plastic,Black/White,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Living Room,Medium,Medium,FALSE,FALSE,80,TRUE
+Air Conditioner,Appliance,Metal/Plastic,White,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Living Room,Large,Heavy,FALSE,FALSE,400,TRUE
+Umbrella,Utility,Fabric/Metal,Various,FALSE,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Entryway,Medium,Light,FALSE,FALSE,20,TRUE
+Doormat,Utility,Fabric/Rubber,Brown/Black,FALSE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Entryway,Small,Light,FALSE,FALSE,15,TRUE
+Shoe Rack,Utility,Metal/Wood,Black/Brown,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,FALSE,Entryway,Medium,Light,FALSE,FALSE,40,TRUE
+Coat Hanger,Utility,Metal/Wood,Silver/Brown,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,TRUE,Entryway,Small,Light,FALSE,FALSE,10,TRUE
+Clock Radio,Appliance,Plastic,Black,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Bedroom,Small,Light,FALSE,FALSE,30,FALSE
+Water Dispenser,Appliance,Plastic/Metal,White/Blue,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Kitchen,Medium,Medium,FALSE,FALSE,100,TRUE
+Cutting Board,Kitchenware,Wood/Plastic,Brown/Various,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Kitchen,Small,Light,FALSE,FALSE,20,TRUE
+Frying Pan,Kitchenware,Metal,Black,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Kitchen,Medium,Medium,FALSE,FALSE,25,TRUE
+Saucepan,Kitchenware,Metal,Silver,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Kitchen,Medium,Medium,FALSE,FALSE,30,TRUE
+Plate,Kitchenware,Ceramic,White/Various,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Kitchen,Small,Light,TRUE,FALSE,5,TRUE
+Bowl,Kitchenware,Ceramic,White/Various,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Kitchen,Small,Light,TRUE,FALSE,5,TRUE
+Mug,Kitchenware,Ceramic,Various,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Kitchen,Small,Light,TRUE,FALSE,8,TRUE
+Glass,Kitchenware,Glass,Clear,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Kitchen,Small,Light,TRUE,FALSE,3,TRUE
+Knife,Kitchenware,Metal,Silver,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Kitchen,Small,Light,FALSE,FALSE,15,TRUE
+Spoon,Kitchenware,Metal,Silver,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Kitchen,Small,Light,FALSE,FALSE,3,TRUE
+Fork,Kitchenware,Metal,Silver,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Kitchen,Small,Light,FALSE,FALSE,3,TRUE
+Filing Cabinet,Office,Metal,Black/Gray,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,FALSE,Office,Medium,Heavy,FALSE,FALSE,120,TRUE
+Office Chair,Office,Fabric/Plastic,Black,FALSE,TRUE,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,Office,Medium,Medium,FALSE,FALSE,100,TRUE
+Printer,Office,Plastic,Black/White,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Office,Medium,Medium,FALSE,FALSE,200,TRUE
+Paper Shredder,Office,Plastic/Metal,Black,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Office,Small,Medium,FALSE,FALSE,80,TRUE
+Whiteboard,Office,Metal/Plastic,White,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,Office,Medium,Medium,FALSE,FALSE,50,TRUE
+Bulletin Board,Office,Cork/Wood,Brown,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,Office,Medium,Light,FALSE,FALSE,30,TRUE
+Laptop Stand,Office,Metal/Plastic,Silver/Black,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Office,Small,Light,FALSE,FALSE,25,TRUE
+Monitor,Office,Plastic/Glass,Black,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Office,Medium,Medium,TRUE,FALSE,200,TRUE
+Keyboard,Office,Plastic,Black,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Office,Small,Light,FALSE,FALSE,50,TRUE
+Desk Lamp,Office,Metal/Plastic,Black/Silver,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Office,Small,Light,FALSE,FALSE,30,TRUE
+Garden Hose,Outdoor,Rubber,Green,FALSE,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Garden,Medium,Medium,FALSE,FALSE,25,TRUE
+BBQ Grill,Outdoor,Metal,Black/Silver,FALSE,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Garden,Large,Heavy,FALSE,FALSE,300,TRUE
+Lawn Mower,Outdoor,Metal/Plastic,Green/Black,TRUE,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Garden,Large,Heavy,FALSE,FALSE,250,TRUE
+Patio Chair,Outdoor,Metal/Plastic,Various,FALSE,TRUE,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,Garden,Medium,Medium,FALSE,FALSE,40,TRUE
+Picnic Table,Outdoor,Wood,Brown,FALSE,TRUE,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,Garden,Large,Heavy,FALSE,FALSE,200,TRUE
+Bird Feeder,Outdoor,Wood/Plastic,Brown/Various,FALSE,TRUE,FALSE,TRUE,FALSE,FALSE,TRUE,FALSE,Garden,Small,Light,TRUE,FALSE,25,TRUE
+Wheelbarrow,Outdoor,Metal/Plastic,Green/Black,FALSE,TRUE,FALSE,TRUE,FALSE,FALSE,TRUE,FALSE,Garden,Large,Medium,FALSE,FALSE,70,TRUE
+Shovel,Outdoor,Metal/Wood,Silver/Brown,FALSE,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,Garden,Medium,Medium,FALSE,FALSE,20,TRUE
