@@ -4,7 +4,7 @@ import re
 from collections import defaultdict
 from sentence_transformers import SentenceTransformer, util
 
-class AkinatorEnhanced:
+class Divinator:
     def __init__(self, csv_path, random_chance=0.25, use_embeddings=False, debug_mode=False):
         self.csv_path = csv_path
         self.df = pd.read_csv(csv_path)
@@ -238,7 +238,7 @@ class AkinatorEnhanced:
             print("Great! Thanks for playing!")
 
 if __name__ == "__main__":
-    game = AkinatorEnhanced('./Video Game Character_cleaned.csv', use_embeddings=True, debug_mode=True)
+    game = Divinator('./Video Game Character_cleaned.csv', use_embeddings=True, debug_mode=True)
     mode = input("Choose mode: (1) Classic Akinator, (2) Reverse Akinator): ").strip()
     if mode == '1':
         game.run()
