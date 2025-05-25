@@ -8,29 +8,13 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="category-styles.css">
     <link rel="stylesheet" href="game-styles.css">
+    <script src="game-script.js" defer></script>
+    <script src="animations.js" defer></script>
 </head>
 
 <body>
     <div class="container">
         <div id="game-screen" class="game-screen active">
-            <div class="crystal-ball-container">
-                <div class="crystal-ball large">
-                    <div class="crystal-ball-inner"></div>
-                    <div class="crystal-ball-shine"></div>
-                    <div class="crystal-ball-content">
-                        <div id="question-container">
-                            <p id="current-question">Does your character have magical powers?</p>
-                        </div>
-                        <div id="answers-container">
-                            <button class="answer-btn" data-answer="yes">Yes</button>
-                            <button class="answer-btn" data-answer="no">No</button>
-                            <button class="answer-btn" data-answer="maybe">Maybe</button>
-                        </div>
-                    </div>
-                </div>
-                <div class="smoke-effect"></div>
-            </div>
-
             <div class="game-info">
                 <h1>Divinator</h1>
                 <div class="question-counter">
@@ -41,6 +25,28 @@
                         <!-- Category badges will be added here dynamically -->
                     </div>
                 </div>
+            </div>
+
+            <div class="crystal-ball-container">
+                <div class="crystal-ball large">
+                    <div class="crystal-ball-inner"></div>
+                    <div class="crystal-ball-shine"></div>
+                    <div class="crystal-ball-content">
+                        <div id="question-container">
+                            <p id="current-question">Does your character have magical powers?</p>
+                        </div>
+                        <div id="answers-container" class="answers-container">
+                            <button class="answer-btn" data-answer="yes">Yes</button>
+                            <button class="answer-btn" data-answer="no">No</button>
+                            <button class="answer-btn" data-answer="maybe">Maybe</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="smoke-effect"></div>
+            </div>
+
+            <div class="question-box">
+                <p id="current-question">Does your character have magical powers?</p>
             </div>
 
             <div class="game-controls">
@@ -71,7 +77,6 @@
             </div>
         </div>
     </div>
-    <script src="game-script.js"></script>
 </body>
 
 </html>

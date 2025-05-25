@@ -30,6 +30,44 @@ document.addEventListener("DOMContentLoaded", function () {
   questionNumberEl.textContent = currentQuestionNumber;
   questionTotalEl.textContent = totalQuestions;
 
+  // Crystal ball enhancement
+  const crystalBall = document.querySelector(".crystal-ball");
+  const crystalInner = document.createElement("div");
+  crystalInner.className = "crystal-inner";
+  crystalBall.appendChild(crystalInner);
+
+  // Add mist effect inside the crystal ball
+  const mistEffect = document.createElement("div");
+  mistEffect.className = "mist-effect";
+  crystalInner.appendChild(mistEffect);
+
+  // Create sparkles for the crystal ball
+  for (let i = 0; i < 15; i++) {
+    const sparkle = document.createElement("div");
+    sparkle.className = "sparkle";
+    sparkle.style.left = `${Math.random() * 100}%`;
+    sparkle.style.top = `${Math.random() * 100}%`;
+    sparkle.style.animationDelay = `${Math.random() * 5}s`;
+    sparkle.style.animationDuration = `${2 + Math.random() * 3}s`;
+    crystalBall.appendChild(sparkle);
+  }
+
+  // Make crystal ball interactive
+  crystalBall.addEventListener("click", function () {
+    this.classList.add("crystal-ball-active");
+    setTimeout(() => {
+      this.classList.remove("crystal-ball-active");
+    }, 1000);
+  });
+
+  crystalBall.addEventListener("mouseover", function () {
+    this.classList.add("crystal-ball-hover");
+  });
+
+  crystalBall.addEventListener("mouseout", function () {
+    this.classList.remove("crystal-ball-hover");
+  });
+
   // Map from category id to friendly name
   const categoryLabels = {
     disney: "Disney",
@@ -126,12 +164,24 @@ document.addEventListener("DOMContentLoaded", function () {
     const questionIndex = (currentQuestionNumber - 1) % questions.length;
     currentQuestionEl.textContent = questions[questionIndex];
 
-    // Add subtle animation to crystal ball
-    const crystalBall = document.querySelector(".crystal-ball");
+    // Enhanced crystal ball animation
     crystalBall.classList.add("pulse");
+    crystalInner.classList.add("glow");
+
+    // Add a temporary question visual inside the crystal
+    const questionVisual = document.createElement("div");
+    questionVisual.className = "question-visual";
+    questionVisual.textContent = "?";
+    crystalInner.appendChild(questionVisual);
+
     setTimeout(() => {
       crystalBall.classList.remove("pulse");
-    }, 1000);
+      crystalInner.classList.remove("glow");
+      questionVisual.classList.add("fade-out");
+      setTimeout(() => {
+        questionVisual.remove();
+      }, 500);
+    }, 1500);
   }
 
   // Process answer and go to next question
@@ -142,6 +192,31 @@ document.addEventListener("DOMContentLoaded", function () {
       answer: answer,
     });
 
+    // Visual feedback in crystal ball based on answer
+    const answerVisual = document.createElement("div");
+    answerVisual.className = `answer-visual ${answer}`;
+
+    if (answer === "yes") {
+      answerVisual.textContent = "✓";
+      crystalInner.classList.add("yes-glow");
+    } else if (answer === "no") {
+      answerVisual.textContent = "✗";
+      crystalInner.classList.add("no-glow");
+    } else {
+      answerVisual.textContent = "?";
+      crystalInner.classList.add("maybe-glow");
+    }
+
+    crystalInner.appendChild(answerVisual);
+
+    setTimeout(() => {
+      crystalInner.classList.remove("yes-glow", "no-glow", "maybe-glow");
+      answerVisual.classList.add("fade-out");
+      setTimeout(() => {
+        answerVisual.remove();
+      }, 500);
+    }, 1000);
+
     // Update question number
     currentQuestionNumber++;
 
@@ -149,7 +224,9 @@ document.addEventListener("DOMContentLoaded", function () {
     if (currentQuestionNumber > totalQuestions) {
       showResult();
     } else {
-      getNextQuestion();
+      setTimeout(() => {
+        getNextQuestion();
+      }, 1500); // Delay next question to allow for animation
     }
   }
 
@@ -161,6 +238,24 @@ document.addEventListener("DOMContentLoaded", function () {
       95,
       Math.round((definiteAnswers / answers.length) * 100)
     );
+
+    // Special crystal ball reveal animation
+    crystalBall.classList.add("reveal-character");
+    crystalInner.classList.add("super-glow");
+
+    // Create floating particles for dramatic effect
+    for (let i = 0; i < 30; i++) {
+      const particle = document.createElement("div");
+      particle.className = "reveal-particle";
+      particle.style.left = `${Math.random() * 100}%`;
+      particle.style.top = `${Math.random() * 100}%`;
+      particle.style.animationDelay = `${Math.random() * 1}s`;
+      crystalBall.appendChild(particle);
+
+      setTimeout(() => {
+        particle.remove();
+      }, 3000);
+    }
 
     // Mock character selection (in a real app, this would be based on the answers)
     let character;
@@ -184,8 +279,12 @@ document.addEventListener("DOMContentLoaded", function () {
     confidenceLevelEl.style.width = `${confidence}%`;
     confidencePercentageEl.textContent = `${confidence}%`;
 
-    // Show result container
-    resultContainer.classList.remove("hidden");
+    // Show result container after animation
+    setTimeout(() => {
+      crystalBall.classList.remove("reveal-character");
+      crystalInner.classList.remove("super-glow");
+      resultContainer.classList.remove("hidden");
+    }, 2500);
   }
 
   // Reset the game
@@ -194,7 +293,34 @@ document.addEventListener("DOMContentLoaded", function () {
     answers = [];
     shuffleArray(questions);
     resultContainer.classList.add("hidden");
-    getNextQuestion();
+
+    // Reset animation classes
+    crystalBall.classList.remove(
+      "reveal-character",
+      "pulse",
+      "crystal-ball-active"
+    );
+    crystalInner.classList.remove(
+      "glow",
+      "super-glow",
+      "yes-glow",
+      "no-glow",
+      "maybe-glow"
+    );
+
+    // Clear any remaining particles/visuals
+    document
+      .querySelectorAll(".reveal-particle, .question-visual, .answer-visual")
+      .forEach((el) => {
+        el.remove();
+      });
+
+    // Add reset animation
+    crystalBall.classList.add("reset-animation");
+    setTimeout(() => {
+      crystalBall.classList.remove("reset-animation");
+      getNextQuestion();
+    }, 1000);
   }
 
   // Event listeners for answer buttons
