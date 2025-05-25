@@ -5,6 +5,7 @@ from collections import defaultdict
 
 class AkinatorEnhanced:
     def __init__(self, csv_path, random_chance=0.25):
+        
         self.csv_path = csv_path
         self.df = pd.read_csv(csv_path)
         self.original_df = self.df.copy()
@@ -12,7 +13,7 @@ class AkinatorEnhanced:
         self.probabilities = np.full(len(self.df), 1/len(self.df))
         self.asked_traits = []
         self.answer_log = []
-        self.update_strength = 0.2
+        self.update_strength = 0.3
         self.random_chance = random_chance
         
         # Initialize trait categories
@@ -106,7 +107,7 @@ class AkinatorEnhanced:
             # Create a dictionary for the new character
             new_character = {'name': correct_name}
             answered_traits = dict(self.answer_log)
-
+            print(answered_traits)
             for trait in self.traits:
                 if trait in answered_traits:
                     answer = answered_traits[trait]
