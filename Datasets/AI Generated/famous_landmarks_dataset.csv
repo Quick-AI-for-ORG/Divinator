@@ -25,20 +25,20 @@ Table Mountain,Africa,South Africa,TRUE,FALSE,TRUE,Nature,TRUE,,FALSE,FALSE
 Victoria Falls,Africa,Zimbabwe/Zambia,TRUE,FALSE,TRUE,Nature,TRUE,Subtropical,FALSE,FALSE
 Moai Statues (Easter Island),Oceania,Chile,FALSE,TRUE,TRUE,Culture,TRUE,Subtropical,TRUE,FALSE
 Alhambra,Europe,Spain,FALSE,TRUE,TRUE,Architecture,TRUE,Mediterranean,TRUE,FALSE
-Forbidden City,Asia,China,FALSE,TRUE,TRUE,History,TRUE,Continental,TRUE,FALSE
+Forbidden City,Asia,China,FALSE,TRUE,TRUE,History/Architecture,TRUE,Continental,TRUE,FALSE
 Neuschwanstein Castle,Europe,Germany,FALSE,TRUE,TRUE,Architecture,FALSE,Alpine,TRUE,FALSE
-Louvre Museum,Europe,France,FALSE,TRUE,TRUE,Culture,FALSE,Temperate,TRUE,FALSE
+Louvre Museum,Europe,France,FALSE,TRUE,TRUE,Culture/Art,FALSE,Temperate,TRUE,FALSE
 CN Tower,North America,Canada,FALSE,TRUE,TRUE,Architecture,FALSE,Continental,FALSE,TRUE
 Tower of Pisa,Europe,Italy,FALSE,TRUE,TRUE,Architecture,TRUE,Mediterranean,TRUE,FALSE
 The Shard,Europe,UK,FALSE,TRUE,TRUE,Architecture,FALSE,Temperate,FALSE,TRUE
-Kremlin,Europe,Russia,FALSE,TRUE,TRUE,History,TRUE,Continental,TRUE,FALSE
+Kremlin,Europe,Russia,FALSE,TRUE,TRUE,History/Architecture,TRUE,Continental,TRUE,FALSE
 Independence Hall,North America,USA,FALSE,TRUE,TRUE,History,TRUE,Continental,TRUE,FALSE
-Palace of Versailles,Europe,France,FALSE,TRUE,TRUE,History,TRUE,Temperate,TRUE,FALSE
+Palace of Versailles,Europe,France,FALSE,TRUE,TRUE,History/Architecture,TRUE,Temperate,TRUE,FALSE
 Lincoln Memorial,North America,USA,FALSE,TRUE,TRUE,History,FALSE,Continental,TRUE,FALSE
 Tokyo Tower,Asia,Japan,FALSE,TRUE,TRUE,Architecture,FALSE,Temperate,FALSE,TRUE
-Gateway Arch,North America,USA,FALSE,TRUE,TRUE,Architecture,FALSE,Continental,FALSE,TRUE
-Mont Saint-Michel,Europe,France,FALSE,TRUE,TRUE,Architecture,TRUE,Temperate,TRUE,FALSE
-Edinburgh Castle,Europe,UK,FALSE,TRUE,TRUE,History,FALSE,Temperate,TRUE,FALSE
+Gateway Arch,North America,USA,FALSE,TRUE,TRUE,Architecture,FALSE,Continental,TRUE,TRUE
+Mont Saint-Michel,Europe,France,TRUE,TRUE,TRUE,Architecture,TRUE,Temperate,TRUE,FALSE
+Edinburgh Castle,Europe,UK,FALSE,TRUE,TRUE,History/Architecture,TRUE,Temperate,TRUE,FALSE
 Blue Mosque,Asia,Turkey,FALSE,TRUE,TRUE,Religion,FALSE,Mediterranean,TRUE,FALSE
 Trevi Fountain,Europe,Italy,FALSE,TRUE,TRUE,Architecture,FALSE,Mediterranean,TRUE,FALSE
 Chichen Itza,North America,Mexico,FALSE,TRUE,TRUE,History,TRUE,Tropical,TRUE,FALSE
@@ -54,48 +54,44 @@ Ayutthaya,Asia,Thailand,FALSE,TRUE,TRUE,History,TRUE,Tropical,TRUE,FALSE
 Mount Kilimanjaro,Africa,Tanzania,TRUE,FALSE,TRUE,Nature,FALSE,Varied,FALSE,FALSE
 Lake Baikal,Asia,Russia,TRUE,FALSE,TRUE,Nature,TRUE,Continental,FALSE,FALSE
 Great Barrier Reef,Oceania,Australia,TRUE,FALSE,TRUE,Nature,TRUE,Tropical,FALSE,FALSE
-Cappadocia,Asia,Turkey,TRUE,TRUE,TRUE,Nature/History,FALSE,Continental,TRUE,FALSE
-Sistine Chapel,Europe,Vatican City,FALSE,TRUE,TRUE,Art,TRUE,Mediterranean,TRUE,FALSE
+Cappadocia,Asia,Turkey,TRUE,TRUE,TRUE,Nature/History,TRUE,Continental,TRUE,FALSE
+Sistine Chapel,Europe,Vatican City,FALSE,TRUE,TRUE,Art/Religion,TRUE,Mediterranean,TRUE,FALSE
 The Parthenon,Europe,Greece,FALSE,TRUE,TRUE,History,TRUE,Mediterranean,TRUE,FALSE
-Notre-Dame Cathedral,Europe,France,FALSE,TRUE,TRUE,Religion,FALSE,Temperate,TRUE,FALSE
+Notre-Dame Cathedral,Europe,France,FALSE,TRUE,TRUE,Religion,TRUE,Temperate,TRUE,FALSE
 Basilica di San Marco,Europe,Italy,FALSE,TRUE,TRUE,Religion,TRUE,Mediterranean,TRUE,FALSE
-Mecca,Asia,Saudi Arabia,FALSE,TRUE,TRUE,Religion,FALSE,Arid,TRUE,FALSE
-Jerusalem's Western Wall,Asia,Israel,FALSE,TRUE,TRUE,Religion,FALSE,Mediterranean,TRUE,FALSE
 Temple of Heaven,Asia,China,FALSE,TRUE,TRUE,Religion,TRUE,Continental,TRUE,FALSE
 Jeita Grotto,Asia,Lebanon,TRUE,FALSE,TRUE,Nature,FALSE,Mediterranean,TRUE,FALSE
 Baalbek,Asia,Lebanon,FALSE,TRUE,TRUE,History,TRUE,Mediterranean,TRUE,FALSE
 Himeji Castle,Asia,Japan,FALSE,TRUE,TRUE,Architecture,TRUE,Temperate,TRUE,FALSE
 Fushimi Inari Shrine,Asia,Japan,FALSE,TRUE,TRUE,Religion,FALSE,Temperate,TRUE,FALSE
-Mount Etna,Europe,Italy,TRUE,FALSE,TRUE,Nature,FALSE,Mediterranean,FALSE,FALSE
+Mount Etna,Europe,Italy,TRUE,FALSE,TRUE,Nature,TRUE,Mediterranean,FALSE,FALSE
 Pamukkale,Asia,Turkey,TRUE,FALSE,TRUE,Nature,TRUE,Mediterranean,TRUE,FALSE
 Plitvice Lakes,Europe,Croatia,TRUE,FALSE,TRUE,Nature,TRUE,Continental,FALSE,FALSE
 Skellig Michael,Europe,Ireland,TRUE,TRUE,TRUE,Nature/History,TRUE,Maritime,TRUE,FALSE
-Giant's Causeway,Europe,UK,TRUE,FALSE,TRUE,Nature,TRUE,Maritime,FALSE,FALSE
+Giant's Causeway,Europe,Northern Ireland,TRUE,FALSE,TRUE,Nature,TRUE,Maritime,FALSE,FALSE
 Old Faithful Geyser,North America,USA,TRUE,FALSE,TRUE,Nature,FALSE,Continental,FALSE,FALSE
-Red Square,Europe,Russia,FALSE,TRUE,TRUE,History,FALSE,Continental,TRUE,FALSE
-Wailing Wall,Asia,Israel,FALSE,TRUE,TRUE,Religion,FALSE,Mediterranean,TRUE,FALSE
+Red Square,Europe,Russia,FALSE,TRUE,TRUE,History,TRUE,Continental,TRUE,FALSE
 Delphi Ruins,Europe,Greece,FALSE,TRUE,TRUE,History,TRUE,Mediterranean,TRUE,FALSE
-Tikal,North America,Guatemala,FALSE,TRUE,TRUE,History,TRUE,Tropical,TRUE,FALSE
+Tikal,North America,Guatemala,TRUE,TRUE,TRUE,History,TRUE,Tropical,TRUE,FALSE
 Cenote Ik Kil,North America,Mexico,TRUE,FALSE,TRUE,Nature,FALSE,Tropical,TRUE,FALSE
 Bayon Temple,Asia,Cambodia,FALSE,TRUE,TRUE,Religion,TRUE,Tropical,TRUE,FALSE
 Persepolis,Asia,Iran,FALSE,TRUE,TRUE,History,TRUE,Arid,TRUE,FALSE
-El Castillo,North America,Mexico,FALSE,TRUE,TRUE,History,TRUE,Tropical,TRUE,FALSE
 Sigiriya Rock Fortress,Asia,Sri Lanka,TRUE,TRUE,TRUE,History,TRUE,Tropical,TRUE,FALSE
 Temple of Karnak,Africa,Egypt,FALSE,TRUE,TRUE,History,TRUE,Arid,TRUE,FALSE
-Shwedagon Pagoda,Asia,Myanmar,FALSE,TRUE,TRUE,Religion,FALSE,Tropical,TRUE,FALSE
-Bhutan's Tiger's Nest,Asia,Bhutan,FALSE,TRUE,TRUE,Religion,FALSE,Alpine,TRUE,FALSE
+Shwedagon Pagoda,Asia,Myanmar,FALSE,TRUE,TRUE,Religion,TRUE,Tropical,TRUE,FALSE
+Bhutan's Tiger's Nest,Asia,Bhutan,TRUE,TRUE,TRUE,Religion,FALSE,Alpine,TRUE,FALSE
 Borobudur,Asia,Indonesia,FALSE,TRUE,TRUE,Religion,TRUE,Tropical,TRUE,FALSE
-Mount Cook,Oceania,New Zealand,TRUE,FALSE,TRUE,Nature,FALSE,Alpine,FALSE,FALSE
+Mount Cook,Oceania,New Zealand,TRUE,FALSE,TRUE,Nature,TRUE,Alpine,FALSE,FALSE
 Giza Sphinx,Africa,Egypt,FALSE,TRUE,TRUE,History,TRUE,Arid,TRUE,FALSE
 Monte Alban,North America,Mexico,FALSE,TRUE,TRUE,History,TRUE,Subtropical,TRUE,FALSE
 Carlsbad Caverns,North America,USA,TRUE,FALSE,TRUE,Nature,TRUE,Arid,FALSE,FALSE
 Salar de Uyuni,South America,Bolivia,TRUE,FALSE,TRUE,Nature,FALSE,Alpine,FALSE,FALSE
-Lake Titicaca,South America,Peru/Bolivia,TRUE,FALSE,TRUE,Nature,FALSE,Alpine,TRUE,FALSE
+Lake Titicaca,South America,Peru/Bolivia,TRUE,FALSE,TRUE,Nature,TRUE,Alpine,TRUE,FALSE
 Ngorongoro Crater,Africa,Tanzania,TRUE,FALSE,TRUE,Nature,TRUE,Tropical,FALSE,FALSE
 Blue Lagoon (Iceland),Europe,Iceland,TRUE,TRUE,TRUE,Nature,FALSE,Subarctic,FALSE,TRUE
-Hallstatt Village,Europe,Austria,FALSE,TRUE,TRUE,Culture,TRUE,Alpine,TRUE,FALSE
+Hallstatt Village,Europe,Austria,TRUE,TRUE,TRUE,Culture,TRUE,Alpine,TRUE,FALSE
 Seljalandsfoss,Europe,Iceland,TRUE,FALSE,TRUE,Nature,FALSE,Subarctic,FALSE,FALSE
 Cabo da Roca,Europe,Portugal,TRUE,FALSE,TRUE,Nature,FALSE,Mediterranean,TRUE,FALSE
-Mount Sinai,Asia,Egypt,TRUE,FALSE,TRUE,Religion,FALSE,Arid,TRUE,FALSE
-Dettifoss,Europe,Iceland,TRUE,FALSE,TRUE,Nature,FALSE,Subarctic,FALSE,FALSE
+Mount Sinai,Asia,Egypt,TRUE,FALSE,TRUE,Religion/History,FALSE,Arid,TRUE,FALSE
+Dettifoss,Europe,Iceland,TRUE,FALSE,TRUE,Nature,TRUE,Subarctic,FALSE,FALSE
 Antelope Canyon,North America,USA,TRUE,FALSE,TRUE,Nature,FALSE,Arid,FALSE,FALSE

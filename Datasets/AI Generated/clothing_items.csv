@@ -1,0 +1,87 @@
+Name,Category,Material,Color_Common,Gender_Targeted,Is_Formal,Is_Sporty,Worn_on_Upper_Body,Worn_on_Lower_Body,Worn_on_Feet,Season_Suitable,Has_Pockets,Has_Buttons_or_Zippers,Is_Traditional,Is_Accessory
+T-shirt,Top,Cotton,White,Unisex,FALSE,FALSE,TRUE,FALSE,FALSE,Summer,FALSE,FALSE,FALSE,FALSE
+Tank Top,Top,Cotton,White,Unisex,FALSE,TRUE,TRUE,FALSE,FALSE,Summer,FALSE,FALSE,FALSE,FALSE
+Blouse,Top,Cotton,White,Female,FALSE,FALSE,TRUE,FALSE,FALSE,All-season,FALSE,TRUE,FALSE,FALSE
+Dress Shirt,Top,Cotton,White,Male,TRUE,FALSE,TRUE,FALSE,FALSE,All-season,FALSE,TRUE,FALSE,FALSE
+Sweater,Top,Wool,Gray,Unisex,FALSE,FALSE,TRUE,FALSE,FALSE,Winter,FALSE,FALSE,FALSE,FALSE
+Hoodie,Top,Cotton,Gray,Unisex,FALSE,TRUE,TRUE,FALSE,FALSE,Fall/Winter,TRUE,FALSE,FALSE,FALSE
+Cardigan,Top,Wool,Black,Unisex,FALSE,FALSE,TRUE,FALSE,FALSE,Fall/Winter,TRUE,TRUE,FALSE,FALSE
+Crop Top,Top,Cotton,Black,Female,FALSE,FALSE,TRUE,FALSE,FALSE,Summer,FALSE,FALSE,FALSE,FALSE
+Polo Shirt,Top,Cotton,Blue,Male,FALSE,FALSE,TRUE,FALSE,FALSE,Summer,TRUE,TRUE,FALSE,FALSE
+Tunic,Top,Cotton,Black,Female,FALSE,FALSE,TRUE,FALSE,FALSE,All-season,FALSE,FALSE,FALSE,FALSE
+Jeans,Bottom,Denim,Blue,Unisex,FALSE,FALSE,FALSE,TRUE,FALSE,All-season,TRUE,TRUE,FALSE,FALSE
+Chinos,Bottom,Cotton,Beige,Male,FALSE,FALSE,FALSE,TRUE,FALSE,All-season,TRUE,TRUE,FALSE,FALSE
+Shorts,Bottom,Cotton,Blue,Unisex,FALSE,TRUE,FALSE,TRUE,FALSE,Summer,TRUE,TRUE,FALSE,FALSE
+Skirt,Bottom,Cotton,Black,Female,FALSE,FALSE,FALSE,TRUE,FALSE,All-season,FALSE,TRUE,FALSE,FALSE
+Leggings,Bottom,Spandex,Black,Female,FALSE,TRUE,FALSE,TRUE,FALSE,All-season,FALSE,FALSE,FALSE,FALSE
+Joggers,Bottom,Cotton,Gray,Unisex,FALSE,TRUE,FALSE,TRUE,FALSE,All-season,TRUE,FALSE,FALSE,FALSE
+Dress Pants,Bottom,Polyester,Black,Unisex,TRUE,FALSE,FALSE,TRUE,FALSE,All-season,TRUE,TRUE,FALSE,FALSE
+Cargo Pants,Bottom,Cotton,Green,Unisex,FALSE,FALSE,FALSE,TRUE,FALSE,All-season,TRUE,TRUE,FALSE,FALSE
+Overalls,Bottom,Denim,Blue,Unisex,FALSE,FALSE,TRUE,TRUE,FALSE,All-season,TRUE,TRUE,FALSE,FALSE
+Capris,Bottom,Cotton,Black,Female,FALSE,FALSE,FALSE,TRUE,FALSE,Summer,TRUE,TRUE,FALSE,FALSE
+Jacket,Outerwear,Leather,Black,Unisex,FALSE,FALSE,TRUE,FALSE,FALSE,Fall/Winter,TRUE,TRUE,FALSE,FALSE
+Blazer,Outerwear,Polyester,Black,Unisex,TRUE,FALSE,TRUE,FALSE,FALSE,All-season,TRUE,TRUE,FALSE,FALSE
+Coat,Outerwear,Wool,Black,Unisex,TRUE,FALSE,TRUE,FALSE,FALSE,Winter,TRUE,TRUE,FALSE,FALSE
+Trench Coat,Outerwear,Cotton,Beige,Unisex,TRUE,FALSE,TRUE,FALSE,FALSE,Fall/Spring,TRUE,TRUE,FALSE,FALSE
+Raincoat,Outerwear,Nylon,Yellow,Unisex,FALSE,FALSE,TRUE,FALSE,FALSE,All-season,TRUE,TRUE,FALSE,FALSE
+Parka,Outerwear,Nylon,Green,Unisex,FALSE,FALSE,TRUE,FALSE,FALSE,Winter,TRUE,TRUE,FALSE,FALSE
+Windbreaker,Outerwear,Nylon,Red,Unisex,FALSE,TRUE,TRUE,FALSE,FALSE,Spring/Fall,TRUE,TRUE,FALSE,FALSE
+Poncho,Outerwear,Wool,Multicolor,Unisex,FALSE,FALSE,TRUE,FALSE,FALSE,Fall/Winter,FALSE,FALSE,TRUE,FALSE
+Fleece,Outerwear,Polyester,Blue,Unisex,FALSE,TRUE,TRUE,FALSE,FALSE,Winter,TRUE,TRUE,FALSE,FALSE
+Down Jacket,Outerwear,Nylon,Black,Unisex,FALSE,FALSE,TRUE,FALSE,FALSE,Winter,TRUE,TRUE,FALSE,FALSE
+Sneakers,Footwear,Canvas,White,Unisex,FALSE,TRUE,FALSE,FALSE,TRUE,All-season,FALSE,FALSE,FALSE,FALSE
+Sandals,Footwear,Leather,Brown,Unisex,FALSE,FALSE,FALSE,FALSE,TRUE,Summer,FALSE,FALSE,FALSE,FALSE
+Boots,Footwear,Leather,Black,Unisex,FALSE,FALSE,FALSE,FALSE,TRUE,Winter,FALSE,TRUE,FALSE,FALSE
+Flip Flops,Footwear,Rubber,Black,Unisex,FALSE,FALSE,FALSE,FALSE,TRUE,Summer,FALSE,FALSE,FALSE,FALSE
+Loafers,Footwear,Leather,Brown,Male,TRUE,FALSE,FALSE,FALSE,TRUE,All-season,FALSE,FALSE,FALSE,FALSE
+Heels,Footwear,Leather,Black,Female,TRUE,FALSE,FALSE,FALSE,TRUE,All-season,FALSE,FALSE,FALSE,FALSE
+Running Shoes,Footwear,Mesh,Multicolor,Unisex,FALSE,TRUE,FALSE,FALSE,TRUE,All-season,FALSE,FALSE,FALSE,FALSE
+Slippers,Footwear,Fabric,Blue,Unisex,FALSE,FALSE,FALSE,FALSE,TRUE,All-season,FALSE,FALSE,FALSE,FALSE
+Oxford Shoes,Footwear,Leather,Brown,Male,TRUE,FALSE,FALSE,FALSE,TRUE,All-season,FALSE,TRUE,FALSE,FALSE
+Clogs,Footwear,Wood/Leather,Brown,Unisex,FALSE,FALSE,FALSE,FALSE,TRUE,All-season,FALSE,FALSE,TRUE,FALSE
+Hat,Accessory,Cotton,Black,Unisex,FALSE,FALSE,FALSE,FALSE,FALSE,All-season,FALSE,FALSE,FALSE,TRUE
+Cap,Accessory,Cotton,Blue,Unisex,FALSE,TRUE,FALSE,FALSE,FALSE,Summer,FALSE,FALSE,FALSE,TRUE
+Scarf,Accessory,Wool,Red,Unisex,FALSE,FALSE,FALSE,FALSE,FALSE,Winter,FALSE,FALSE,FALSE,TRUE
+Gloves,Accessory,Leather,Black,Unisex,FALSE,FALSE,FALSE,FALSE,FALSE,Winter,FALSE,FALSE,FALSE,TRUE
+Belt,Accessory,Leather,Brown,Unisex,TRUE,FALSE,FALSE,FALSE,FALSE,All-season,FALSE,FALSE,FALSE,TRUE
+Necktie,Accessory,Silk,Blue,Male,TRUE,FALSE,FALSE,FALSE,FALSE,All-season,FALSE,FALSE,FALSE,TRUE
+Bow Tie,Accessory,Silk,Black,Male,TRUE,FALSE,FALSE,FALSE,FALSE,All-season,FALSE,FALSE,FALSE,TRUE
+Sunglasses,Accessory,Plastic,Black,Unisex,FALSE,FALSE,FALSE,FALSE,FALSE,Summer,FALSE,FALSE,FALSE,TRUE
+Watch,Accessory,Metal,Silver,Unisex,TRUE,FALSE,FALSE,FALSE,FALSE,All-season,FALSE,FALSE,FALSE,TRUE
+Bracelet,Accessory,Metal,Gold,Unisex,FALSE,FALSE,FALSE,FALSE,FALSE,All-season,FALSE,FALSE,FALSE,TRUE
+Kimono,Full-body,Silk,Red,Unisex,TRUE,FALSE,TRUE,TRUE,FALSE,All-season,FALSE,FALSE,TRUE,FALSE
+Saree,Full-body,Silk,Red,Female,TRUE,FALSE,TRUE,TRUE,FALSE,All-season,FALSE,FALSE,TRUE,FALSE
+Hanbok,Full-body,Silk,Multicolor,Female,TRUE,FALSE,TRUE,TRUE,FALSE,All-season,FALSE,TRUE,TRUE,FALSE
+Dirndl,Full-body,Cotton,Multicolor,Female,TRUE,FALSE,TRUE,TRUE,FALSE,All-season,TRUE,TRUE,TRUE,FALSE
+Dashiki,Top,Cotton,Multicolor,Unisex,FALSE,FALSE,TRUE,FALSE,FALSE,All-season,TRUE,FALSE,TRUE,FALSE
+Kilt,Bottom,Wool,Plaid,Male,TRUE,FALSE,FALSE,TRUE,FALSE,All-season,TRUE,FALSE,TRUE,FALSE
+Kurta,Top,Cotton,White,Male,FALSE,FALSE,TRUE,FALSE,FALSE,All-season,TRUE,TRUE,TRUE,FALSE
+Abaya,Full-body,Polyester,Black,Female,FALSE,FALSE,TRUE,TRUE,FALSE,All-season,TRUE,TRUE,TRUE,FALSE
+Sherwani,Top,Silk,Gold,Male,TRUE,FALSE,TRUE,FALSE,FALSE,All-season,TRUE,TRUE,TRUE,FALSE
+Cheongsam,Full-body,Silk,Red,Female,TRUE,FALSE,TRUE,TRUE,FALSE,All-season,FALSE,TRUE,TRUE,FALSE
+Swimsuit,Full-body,Nylon,Blue,Female,FALSE,TRUE,TRUE,TRUE,FALSE,Summer,FALSE,FALSE,FALSE,FALSE
+Bikini,Top,Nylon,Red,Female,FALSE,TRUE,TRUE,TRUE,FALSE,Summer,FALSE,FALSE,FALSE,FALSE
+Leotard,Full-body,Spandex,Black,Female,FALSE,TRUE,TRUE,TRUE,FALSE,All-season,FALSE,FALSE,FALSE,FALSE
+Jumpsuit,Full-body,Cotton,Black,Female,FALSE,FALSE,TRUE,TRUE,FALSE,All-season,TRUE,TRUE,FALSE,FALSE
+Lab Coat,Outerwear,Cotton,White,Unisex,FALSE,FALSE,TRUE,FALSE,FALSE,All-season,TRUE,TRUE,FALSE,FALSE
+Coveralls,Outerwear,Cotton,Blue,Unisex,FALSE,FALSE,TRUE,TRUE,FALSE,All-season,TRUE,TRUE,FALSE,FALSE
+Toga,Full-body,Cotton,White,Unisex,TRUE,FALSE,TRUE,TRUE,FALSE,All-season,FALSE,FALSE,TRUE,FALSE
+Tuxedo,Outerwear,Wool,Black,Male,TRUE,FALSE,TRUE,TRUE,FALSE,All-season,TRUE,TRUE,FALSE,FALSE
+Wedding Dress,Full-body,Satin,White,Female,TRUE,FALSE,TRUE,TRUE,FALSE,All-season,FALSE,TRUE,FALSE,FALSE
+Bra,Top,Cotton,White,Female,FALSE,FALSE,TRUE,FALSE,FALSE,All-season,FALSE,FALSE,FALSE,FALSE
+Briefs,Bottom,Cotton,White,Male,FALSE,FALSE,FALSE,TRUE,FALSE,All-season,FALSE,FALSE,FALSE,FALSE
+Boxers,Bottom,Cotton,Blue,Male,FALSE,FALSE,FALSE,TRUE,FALSE,All-season,FALSE,FALSE,FALSE,FALSE
+Thermals,Full-body,Cotton,White,Unisex,FALSE,FALSE,TRUE,TRUE,FALSE,Winter,FALSE,FALSE,FALSE,FALSE
+Undershirt,Top,Cotton,White,Male,FALSE,FALSE,TRUE,FALSE,FALSE,All-season,FALSE,FALSE,FALSE,FALSE
+Corset,Top,Cotton,Black,Female,TRUE,FALSE,TRUE,FALSE,FALSE,All-season,FALSE,TRUE,FALSE,FALSE
+Slip,Full-body,Satin,Beige,Female,FALSE,FALSE,TRUE,TRUE,FALSE,All-season,FALSE,FALSE,FALSE,FALSE
+Nightgown,Full-body,Cotton,Blue,Female,FALSE,FALSE,TRUE,TRUE,FALSE,All-season,FALSE,FALSE,FALSE,FALSE
+Pajamas,Full-body,Cotton,Blue,Unisex,FALSE,FALSE,TRUE,TRUE,FALSE,All-season,TRUE,TRUE,FALSE,FALSE
+Tracksuit,Outerwear,Polyester,Blue,Unisex,FALSE,TRUE,TRUE,TRUE,FALSE,All-season,TRUE,TRUE,FALSE,FALSE
+Sport Bra,Top,Spandex,Black,Female,FALSE,TRUE,TRUE,FALSE,FALSE,All-season,FALSE,FALSE,FALSE,FALSE
+Cycling Shorts,Bottom,Spandex,Black,Unisex,FALSE,TRUE,FALSE,TRUE,FALSE,Summer,FALSE,FALSE,FALSE,FALSE
+Compression Shirt,Top,Spandex,Black,Unisex,FALSE,TRUE,TRUE,FALSE,FALSE,All-season,FALSE,FALSE,FALSE,FALSE
+Base Layer,Top,Polyester,Black,Unisex,FALSE,TRUE,TRUE,FALSE,FALSE,Winter,FALSE,FALSE,FALSE,FALSE
+Wetsuit,Full-body,Neoprene,Black,Unisex,FALSE,TRUE,TRUE,TRUE,FALSE,All-season,FALSE,TRUE,FALSE,FALSE
+Ski Jacket,Outerwear,Nylon,Blue,Unisex,FALSE,TRUE,TRUE,FALSE,FALSE,Winter,TRUE,TRUE,FALSE,FALSE
+Hiking Boots,Footwear,Leather,Brown,Unisex,FALSE,TRUE,FALSE,FALSE,TRUE,All-season,FALSE,FALSE,FALSE,FALSE
