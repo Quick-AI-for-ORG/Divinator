@@ -238,7 +238,7 @@ class Divinator:
             print("Great! Thanks for playing!")
 
 if __name__ == "__main__":
-    game = Divinator('./Video Game Character_cleaned.csv', use_embeddings=True, debug_mode=True)
+    game = Divinator('./Disney Character_cleaned.csv', use_embeddings=True, debug_mode=True)
     mode = input("Choose mode: (1) Classic Akinator, (2) Reverse Akinator : ").strip()
     if mode == '1':
         game.run()
