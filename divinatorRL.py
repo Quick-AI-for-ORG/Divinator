@@ -7,7 +7,7 @@ from stable_baselines3 import PPO
 
 
 class Divinator:
-    def __init__(self, csv_path, rl_model_path=None, random_chance=0.25, use_embeddings=False, debug_mode=False):
+    def __init__(self, csv_path, rl_model_path=None, random_chance=0.25, use_embeddings=True, debug_mode=False):
         self.csv_path = csv_path
         self.df = pd.read_csv(csv_path)
         self.original_df = self.df.copy()
@@ -297,7 +297,7 @@ class Divinator:
 if __name__ == "__main__":
     pack = "./Anime Character_cleaned.csv"
     rl_model_path = f"ppo_divinator_{pack[2:-4]}"
-    game = Divinator(pack, rl_model_path=None, use_embeddings=True, debug_mode=True)
+    game = Divinator(pack, rl_model_path=rl_model_path, use_embeddings=True, debug_mode=True)
     mode = input("Choose mode: (1) Classic Akinator, (2) Reverse Akinator : ").strip()
     if mode == '1':
         game.run()
