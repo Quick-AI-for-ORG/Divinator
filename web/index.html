@@ -114,75 +114,74 @@
                             <div class="confidence-fill"></div>
                             <span class="confidence-text">65%</span>
                         </div>
-                        <!-- Reverse Mode Game Screen -->
-                        <div id="reverse-game-screen" class="game-screen">
-                            <div class="game-header">
-                                <div class="category-badge"></div>
-                                <button class="restart-button">Restart</button>
-                            </div>se Mode Game Screen -->
-                            <div id="reverse-game-screen" class="game-screen">
-                                <div class="reverse-game-container">
-                                    <h3>I'm thinking of a character. Ask me yes/no questions!</h3>
-                                    <div class="question-input-container"></button>
-                                        <input type="text" id="question-input" placeholder="Ask a question...">
-                                        <button id="ask-button">Ask</button>
-                                    </div>="reverse-game-container">
-                                    <h3>I'm thinking of a character. Ask me yes/no questions!</h3>
-                                    <div class="conversation-log">tainer">
-                                        <!-- Questions and answers will be added here -->r="Ask a question...">
-                                    </div>utton id="ask-button">Ask</button>
-                                </div>
-                                <div class="guess-container">
-                                    <button id="make-guess-btn">Make a Guess</button>
-                                    <div id="guess-input-container" class="hidden">->
-                                        <input type="text" id="guess-input" placeholder="Who do you think it is?">
-                                        <button id="submit-guess-btn">Submit</button>
-                                    </div>="guess-container">
-                                </div>utton id="make-guess-btn">Make a Guess</button>
-                            </div>
-                            <div id="guess-input-container" class="hidden">
-                            </div> <input type="text" id="guess-input" placeholder="Who do you think it is?">
-                            <button id="submit-guess-btn">Submit</button>
-                            <!-- Result Screen -->
-                            <div id="result-screen" class="game-screen">
-                                <div class="result-container">
-                                    <img src="img/placeholder.png" alt="Character" class="result-img">
-                                    <h2>I think it's <span class="final-guess">Character Name</span>!</h2>
-                                    <div class="confidence-display">
-                                        <div class="confidence-big-bar">
-                                            <div class="confidence-big-fill"></div>
-                                        </div>img/placeholder.png" alt="Character" class="result-img">
-                                        <span class="confidence-big-text">88% Confident</span>/span>!</h2>
-                                    </div>lass="confidence-display">
-                                    <div class="confidence-big-bar">
-                                        <div class="result-buttons">ce-big-fill"></div>
-                                        <button id="correct-guess">Yes, that's right!</button>
-                                        <button id="wrong-guess">No, that's wrong</button>pan>
-                                    </div>
-                                </div>
-                                <div class="result-buttons">
-                                    <div class="correction-container hidden">hat's right!</button>
-                                        <h3>Who were you thinking of?</h3>hat's wrong</button>
-                                        <input type="text" id="correction-input" placeholder="Enter character name">
-                                        <button id="submit-correction">Submit</button>
-                                    </div>
-                                </div>iv class="correction-container hidden">
-                                <h3>Who were you thinking of?</h3>
-                                <!-- Loading Screen -->xt" id="correction-input" placeholder="Enter character name">
-                                <div id="loading-screen" class="game-screen"></button>
-                                    <div class="spinner"></div>
-                                    <p>Loading the magic...</p>
-                                </div>
-                            </div>-- Loading Screen -->
-                            <div id="loading-screen" class="game-screen">
-                                <script src="js/api.js"></script>v>
-                                <script src="js/game.js"></script>>
-                                <script src="js/ui.js"></script>
-</body>iv>
+                    </div>
+                </div>
+            </div>
+        </div>
 
-</html>ript src="js/api.js"></script>
-<script src="js/game.js"></script>
-<script src="js/ui.js"></script>
+        <!-- Reverse Mode Game Screen -->
+        <div id="reverse-game-screen" class="game-screen">
+            <div class="game-header">
+                <div class="category-badge"></div>
+                <button class="restart-button">Restart</button>
+            </div>
+
+            <div class="reverse-game-container">
+                <h3>I'm thinking of a character. Ask me yes/no questions!</h3>
+
+                <div class="conversation-log">
+                    <!-- Questions and answers will be added here -->
+                </div>
+
+                <div class="question-input-container">
+                    <input type="text" id="question-input" placeholder="Ask a question...">
+                    <button id="ask-button">Ask</button>
+                </div>
+
+                <div class="guess-container">
+                    <button id="make-guess-btn">Make a Guess</button>
+                    <div id="guess-input-container" class="hidden">
+                        <input type="text" id="guess-input" placeholder="Who do you think it is?">
+                        <button id="submit-guess-btn">Submit</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="game-screen">
+            <div class="result-container">
+                <img src="img/placeholder.png" alt="Character" class="result-img">
+                <h2>I think it's <span class="final-guess">Character Name</span>!</h2>
+                <div class="confidence-display">
+                    <div class="confidence-big-bar">
+                        <div class="confidence-big-fill"></div>
+                    </div>
+                    <span class="confidence-big-text">88% Confident</span>
+                </div>
+                <div class="result-buttons">
+                    <button id="correct-guess">Yes, that's right!</button>
+                    <button id="wrong-guess">No, that's wrong</button>
+                </div>
+
+                <div class="correction-container hidden">
+                    <h3>Who were you thinking of?</h3>
+                    <input type="text" id="correction-input" placeholder="Enter character name">
+                    <button id="submit-correction">Submit</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Loading Screen -->
+        <div id="loading-screen" class="game-screen">
+            <div class="spinner"></div>
+            <p>Loading the magic...</p>
+        </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/ui.js"></script>
 </body>
 
 </html>
