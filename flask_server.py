@@ -2,11 +2,15 @@ from flask import Flask, request, jsonify
 from divinatorRL import Divinator # Assuming your Divinator class is in divinatorRL.py
 import numpy as np
 import os
+from flask_cors import CORS # Import CORS
+
 
 app = Flask(__name__)
+CORS(app) # Enable CORS for all origins, or specify origins
 
 # Global variables for single-user state management
 # These must be declared global in functions where they are MODIFIED.
+IP = "192.168.1.169"
 pack = None
 mode = None
 agent = None
@@ -17,11 +21,19 @@ trait = None # Stores the current trait asked in classic mode
 def start():
     # Declare globals to MODIFY them within this function
     global pack, mode, agent, chosen_character 
-
     data = request.json
     pack = data.get("pack")
     mode = data.get("mode")
-
+    available_packs = {"disney":"./Disney Character_cleaned.csv",
+                       "anime":"./Anime Character_cleaned.csv",
+                       "comic_books":"./Comic Book Character_cleaned.csv",
+                       "harry_potter":"./Harry Potter Character_cleaned.csv",
+                       "star_wars":"./Star Wars Character_cleaned.csv",
+                       "video_game":"./Video Game Character_cleaned_more.csv"
+                       }
+    
+    pack = available_packs[pack]
+    
     if not pack or mode not in ['classic', 'reverse']:
         return jsonify({"error": "Missing or invalid 'pack' or 'mode'"}), 400
 
@@ -42,7 +54,7 @@ def start():
     
     try:
         # Instantiate the Divinator agent
-        agent = Divinator(pack_full_path, rl_model_path=model_to_load, use_embeddings=True, debug_mode=True)
+        agent = Divinator(pack_full_path, rl_model_path=None, use_embeddings=True, debug_mode=True)
     except Exception as e:
         # Catch potential errors during Divinator initialization (e.g., missing model files for PPO)
         return jsonify({"error": f"Failed to initialize Divinator: {str(e)}"}), 500
@@ -55,8 +67,9 @@ def start():
     elif mode == 'classic':
         # If switching from reverse to classic, clear the chosen_character
         chosen_character = None 
-
-    return jsonify({"message": f"{mode} mode started with {pack}. Agent initialized."})
+    message = f"{mode} mode started with {pack}. Agent initialized."
+    print(message)
+    return jsonify({"message": message})
 
 @app.route("/question", methods=["GET"])
 def get_question():
@@ -173,11 +186,11 @@ def identify_trait_or_guess():
         value = chosen_character.get(trait_identified)
         if value is not None:
             if value >= 0.7:
-                response_text = f"{trait_identified}? Yes."
+                response_text = "Yes."
             elif value <= 0.3:
-                response_text = f"{trait_identified}? No."
+                response_text = "No."
             else:
-                response_text = f"{trait_identified}? Maybe."
+                response_text = "Maybe."
 
             if agent.debug_mode:
                 print(f"[DEBUG] Matched trait: {trait_identified}")
@@ -197,4 +210,4 @@ def identify_trait_or_guess():
     return jsonify({"response": response_text})
 
 if __name__ == "__main__":
-    app.run(debug=True) # Run in debug mode for development (restarts on code changes)
+    app.run(debug=True,host=IP) # Run in debug mode for development (restarts on code changes)
