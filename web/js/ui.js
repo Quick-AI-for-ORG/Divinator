@@ -272,6 +272,38 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
+  // Update reverse game UI
+  function updateReverseGameUI() {
+    // Update category badge
+    categoryBadges.forEach((badge) => {
+      badge.textContent = getCategoryDisplayName(selectedCategory);
+    });
+
+    // Clear any existing conversation if this is a fresh start
+    if (divinatorGame.reverseConversation.length === 0) {
+      conversationLog.innerHTML = '';
+      
+      // Add welcome message
+      const welcomeDiv = document.createElement("div");
+      welcomeDiv.classList.add("ai-response");
+      welcomeDiv.innerHTML = `🎭 I've picked a character from <strong>${getCategoryDisplayName(selectedCategory)}</strong>! Ask me yes/no questions to figure out who it is.`;
+      conversationLog.appendChild(welcomeDiv);
+      conversationLog.scrollTop = conversationLog.scrollHeight;
+    }
+
+    // Enable input if game is active
+    if (questionInput) {
+      questionInput.disabled = false;
+      questionInput.focus();
+    }
+    if (askButton) {
+      askButton.disabled = false;
+    }
+    if (makeGuessBtn) {
+      makeGuessBtn.disabled = false;
+    }
+  }
+
   // Show final guess confirmation
   function showFinalGuessConfirmation(character, confidence) {
     questionElement.innerHTML = `I'm thinking of... <strong>${character}</strong>?`;
