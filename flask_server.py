@@ -181,7 +181,7 @@ def identify_trait_or_guess():
     # If it's not a guess, it's a question about a trait
     trait_identified, score = agent.identify_trait_from_question(query)
     response_text = ""
-    if trait_identified:
+    if trait_identified and score > 0.5 :
         # Get the value for the identified trait from the chosen character's data
         value = chosen_character.get(trait_identified)
         if value is not None:
