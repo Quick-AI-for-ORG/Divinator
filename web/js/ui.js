@@ -41,7 +41,6 @@ document.addEventListener("DOMContentLoaded", () => {
   // Game elements
   const questionElement = document.querySelector(".question");
   const traitElement = document.querySelector(".trait");
-  const topGuessImage = document.querySelector(".guess-img");
   const topGuessName = document.querySelector(".guess-name");
   const confidenceBarFill = document.querySelector(".confidence-fill");
   const confidenceBarText = document.querySelector(".confidence-text");
@@ -265,8 +264,6 @@ document.addEventListener("DOMContentLoaded", () => {
         topGuess.confidence * 100
       )}%`;
 
-      // Set placeholder image (in a real app, you'd use actual character images)
-      topGuessImage.src = getCharacterImageUrl(topGuess.name, selectedCategory);
     }
   }
 
