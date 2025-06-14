@@ -5,11 +5,544 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Divinator - Reading Your Mind</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="category-styles.css">
-    <link rel="stylesheet" href="game-styles.css">
-    <script src="game-script.js" defer></script>
-    <script src="animations.js" defer></script>
+    <style>
+        :root {
+            --primary-color: #7b1fa2;
+            --secondary-color: #4a1d96;
+            --accent-color: #ffcc00;
+            --text-color: #ffffff;
+            --background-color: #1a0838;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Trebuchet MS', sans-serif;
+            background: linear-gradient(135deg, #1a0838 0%, #2b0a56 50%, #1a0838 100%);
+            background-size: 400% 400%;
+            animation: gradientBackground 15s ease infinite;
+            color: var(--text-color);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        @keyframes gradientBackground {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .container {
+            max-width: 800px;
+            padding: 20px;
+            width: 100%;
+            position: relative;
+            z-index: 2;
+        }
+
+        .game-screen {
+            text-align: center;
+            padding: 40px;
+            border-radius: 20px;
+            background: rgba(25, 5, 60, 0.8);
+            border: 2px solid rgba(123, 31, 162, 0.3);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 30px rgba(138, 43, 226, 0.5);
+            animation: floatIn 0.8s ease forwards;
+        }
+
+        @keyframes floatIn {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .game-info h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 0 0 20px var(--primary-color);
+            animation: titlePulse 2s infinite;
+            letter-spacing: 2px;
+        }
+
+        @keyframes titlePulse {
+
+            0%,
+            100% {
+                text-shadow: 0 0 10px #9d4edd, 0 0 20px #9d4edd;
+            }
+
+            50% {
+                text-shadow: 0 0 15px #b07aff, 0 0 30px #b07aff;
+            }
+        }
+
+        .question-counter {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            color: var(--accent-color);
+            background-color: rgba(157, 78, 221, 0.3);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: bold;
+            display: inline-block;
+            box-shadow: 0 0 10px rgba(157, 78, 221, 0.5);
+        }
+
+        #question-number,
+        #question-total {
+            color: #ffcc00;
+            font-size: 1.2em;
+        }
+
+        .crystal-ball-container {
+            position: relative;
+            margin: 30px auto;
+            width: 280px;
+            height: 280px;
+            perspective: 1000px;
+        }
+
+        .crystal-ball {
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 30% 30%, rgba(186, 104, 200, 0.8), rgba(123, 31, 162, 0.9), rgba(76, 29, 149, 1));
+            border-radius: 50%;
+            position: relative;
+            box-shadow:
+                0 0 50px rgba(123, 31, 162, 0.6),
+                inset 0 0 50px rgba(255, 255, 255, 0.1);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .crystal-ball::before {
+            content: '';
+            position: absolute;
+            top: 20%;
+            left: 25%;
+            width: 30%;
+            height: 30%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.8), transparent);
+            border-radius: 50%;
+            animation: shine 4s ease-in-out infinite;
+        }
+
+        @keyframes shine {
+
+            0%,
+            100% {
+                opacity: 0.5;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 0.8;
+                transform: scale(1.1);
+            }
+        }
+
+        .crystal-ball-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 80%;
+            text-align: center;
+            z-index: 3;
+        }
+
+        #current-question {
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            font-weight: 500;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+            transition: transform 0.3s ease;
+        }
+
+        #current-question.bounce {
+            animation: questionBounce 0.5s ease;
+        }
+
+        @keyframes questionBounce {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        #answers-container {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .answer-btn {
+            padding: 12px 24px;
+            font-size: 1.1rem;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: bold;
+            color: white;
+        }
+
+        .answer-btn[data-answer="yes"] {
+            background: linear-gradient(135deg, #4CAF50, #2E7D32);
+            box-shadow: 0 5px 15px rgba(46, 125, 50, 0.4);
+        }
+
+        .answer-btn[data-answer="no"] {
+            background: linear-gradient(135deg, #F44336, #C62828);
+            box-shadow: 0 5px 15px rgba(198, 40, 40, 0.4);
+        }
+
+        .answer-btn[data-answer="maybe"] {
+            background: linear-gradient(135deg, #FF9800, #EF6C00);
+            box-shadow: 0 5px 15px rgba(239, 108, 0, 0.4);
+        }
+
+        .answer-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .answer-btn:active {
+            transform: translateY(1px);
+        }
+
+        .game-controls {
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .btn {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .btn-danger {
+            background: #f44336;
+            color: white;
+        }
+
+        .btn-success {
+            background: #4caf50;
+            color: white;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .result-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.5s ease;
+        }
+
+        .result-container:not(.hidden) {
+            opacity: 1;
+            pointer-events: all;
+            animation: resultAppear 0.8s ease forwards;
+        }
+
+        @keyframes resultAppear {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .result-content {
+            background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            max-width: 500px;
+            width: 90%;
+            box-shadow: 0 0 30px rgba(123, 31, 162, 0.8);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .result-content::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(157, 78, 221, 0.1) 0%, rgba(157, 78, 221, 0) 70%);
+            animation: resultGlow 3s infinite;
+        }
+
+        @keyframes resultGlow {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .result-content h2 {
+            color: var(--accent-color);
+            font-size: 2rem;
+            margin-bottom: 20px;
+            text-shadow: 0 0 10px rgba(255, 204, 0, 0.5);
+            position: relative;
+            z-index: 1;
+        }
+
+        .character-result {
+            margin: 30px 0;
+            position: relative;
+            z-index: 1;
+        }
+
+        .character-image {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 3px solid var(--primary-color);
+        }
+
+        .character-placeholder {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #4a1d96 0%, #7209b7 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .character-placeholder::before {
+            content: '✨';
+        }
+
+        #character-name {
+            color: #ffffff;
+            font-size: 2rem;
+            margin-top: 20px;
+            text-shadow: 0 0 10px rgba(157, 78, 221, 0.8);
+            animation: nameReveal 1s ease-out;
+        }
+
+        @keyframes nameReveal {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .confidence-meter {
+            margin: 30px 0;
+            position: relative;
+            z-index: 1;
+        }
+
+        .confidence-bar {
+            height: 20px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .confidence-level {
+            height: 100%;
+            background: linear-gradient(90deg, #4caf50, #8bc34a);
+            border-radius: 10px;
+            transition: width 1.5s cubic-bezier(0.23, 1, 0.32, 1);
+            animation: fillBar 1.5s ease-out;
+            box-shadow: 0 0 10px rgba(76, 175, 80, 0.5);
+        }
+
+        @keyframes fillBar {
+            from {
+                width: 0%;
+            }
+        }
+
+        .confidence-meter p {
+            color: #ffffff;
+            font-size: 1.1rem;
+        }
+
+        #confidence-percentage {
+            font-weight: bold;
+            color: #8bc34a;
+        }
+
+        .result-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .floating-element {
+            position: absolute;
+            font-size: 24px;
+            opacity: 0.3;
+            animation: floatAround 15s linear infinite;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        @keyframes floatAround {
+            0% {
+                opacity: 0;
+                transform: translateY(100vh) rotate(0deg);
+            }
+
+            10% {
+                opacity: 0.5;
+            }
+
+            90% {
+                opacity: 0.5;
+            }
+
+            100% {
+                opacity: 0;
+                transform: translateY(-100px) rotate(360deg);
+            }
+        }
+
+        .confetti {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            animation: confetti-fall 3s linear forwards;
+            z-index: 1000;
+        }
+
+        @keyframes confetti-fall {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 1;
+            }
+
+            100% {
+                transform: translateY(100vh) rotate(720deg);
+                opacity: 0;
+            }
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .game-info h1 {
+                font-size: 2rem;
+            }
+
+            .crystal-ball-container {
+                width: 220px;
+                height: 220px;
+            }
+
+            #current-question {
+                font-size: 1rem;
+            }
+
+            .game-controls {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .result-content {
+                padding: 20px;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -18,65 +551,200 @@
             <div class="game-info">
                 <h1>Divinator</h1>
                 <div class="question-counter">
-                    <span id="question-number">1</span> of <span id="question-total">20</span> Questions
-                </div>
-                <div class="category-info">
-                    <div id="category-badges" class="category-badges small">
-                        <!-- Category badges will be added here dynamically -->
-                    </div>
+                    Question <span id="question-number">1</span> of <span id="question-total">20</span>
                 </div>
             </div>
 
             <div class="crystal-ball-container">
                 <div class="crystal-ball large">
-                    <div class="crystal-ball-inner"></div>
-                    <div class="crystal-ball-shine"></div>
                     <div class="crystal-ball-content">
                         <div id="question-container">
-                            <p id="current-question">Does your character have magical powers?</p>
+                            <p id="current-question">Think of a character and I'll try to guess who it is!</p>
                         </div>
-                        <div id="answers-container" class="answers-container">
+                        <div id="answers-container">
                             <button class="answer-btn" data-answer="yes">Yes</button>
                             <button class="answer-btn" data-answer="no">No</button>
-                            <button class="answer-btn" data-answer="maybe">Maybe</button>
+                            <button class="answer-btn" data-answer="maybe">Maybe / Not Sure</button>
                         </div>
                     </div>
                 </div>
-                <div class="smoke-effect"></div>
-            </div>
-
-            <div class="question-box">
-                <p id="current-question">Does your character have magical powers?</p>
             </div>
 
             <div class="game-controls">
-                <button id="restart-button" class="btn btn-secondary">Restart</button>
-                <button id="give-up-button" class="btn btn-danger">Give Up</button>
+                <button class="btn btn-secondary" id="restart-button">Start Over</button>
+                <button class="btn btn-danger" id="give-up-button">Give Up</button>
             </div>
+        </div>
 
-            <div id="result-container" class="result-container hidden">
-                <div class="result-content">
-                    <h2>I'm thinking of...</h2>
-                    <div class="character-result">
-                        <div class="character-image">
-                            <div class="character-placeholder"></div>
-                        </div>
-                        <h3 id="character-name">Character Name</h3>
+        <div id="result-container" class="result-container hidden">
+            <div class="result-content">
+                <h2>I Believe Your Character Is...</h2>
+                <div class="character-result">
+                    <div class="character-image">
+                        <div class="character-placeholder"></div>
                     </div>
-                    <div class="confidence-meter">
-                        <div class="confidence-bar">
-                            <div id="confidence-level" class="confidence-level" style="width: 75%"></div>
-                        </div>
-                        <p>Confidence: <span id="confidence-percentage">75%</span></p>
+                    <h3 id="character-name">Mickey Mouse</h3>
+                </div>
+                <div class="confidence-meter">
+                    <div class="confidence-bar">
+                        <div class="confidence-level" id="confidence-level" style="width: 85%;"></div>
                     </div>
-                    <div class="result-buttons">
-                        <button id="correct-button" class="btn btn-success">That's right!</button>
-                        <button id="wrong-button" class="btn btn-danger">That's wrong</button>
-                    </div>
+                    <p>I'm <span id="confidence-percentage">85%</span> confident!</p>
+                </div>
+                <div class="result-buttons">
+                    <button class="btn btn-success" id="correct-button">Correct!</button>
+                    <button class="btn btn-danger" id="wrong-button">Wrong!</button>
                 </div>
             </div>
         </div>
     </div>
+
+    <script>
+        // Standalone game logic
+        document.addEventListener('DOMContentLoaded', () => {
+            let questionCount = 1;
+            const maxQuestions = 20;
+
+            const questions = [
+                "Does your character have magical powers?",
+                "Is your character human?",
+                "Is your character female?",
+                "Is your character from a movie?",
+                "Is your character a villain?",
+                "Does your character fly?",
+                "Is your character a princess?",
+                "Does your character have a sidekick?",
+                "Is your character related to royalty?",
+                "Does your character have a love interest?",
+                "Is your character an animal?",
+                "Is your character young?",
+                "Does your character use weapons?",
+                "Is your character muscular?",
+                "Does your character have special abilities?",
+                "Is your character from Disney?",
+                "Is your character tall?",
+                "Does your character wear a cape?",
+                "Is your character from a video game?",
+                "Does your character have superpowers?"
+            ];
+
+            const characters = [
+                "Mickey Mouse", "Cinderella", "Snow White", "Belle", "Ariel",
+                "Simba", "Buzz Lightyear", "Woody", "Elsa", "Anna",
+                "Superman", "Batman", "Wonder Woman", "Spider-Man", "Iron Man",
+                "Mario", "Luigi", "Princess Peach", "Link", "Zelda"
+            ];
+
+            const questionElement = document.getElementById('current-question');
+            const answerButtons = document.querySelectorAll('.answer-btn');
+            const questionNumberEl = document.getElementById('question-number');
+            const resultContainer = document.getElementById('result-container');
+            const characterNameEl = document.getElementById('character-name');
+            const confidenceLevelEl = document.getElementById('confidence-level');
+            const confidencePercentageEl = document.getElementById('confidence-percentage');
+
+            // Create floating elements
+            createFloatingElements();
+
+            function createFloatingElements() {
+                const elements = ['✨', '🔮', '🪄', '⭐', '🌟', '💫', '🌙', '⚡'];
+
+                for (let i = 0; i < 20; i++) {
+                    const element = document.createElement('div');
+                    element.className = 'floating-element';
+                    element.textContent = elements[Math.floor(Math.random() * elements.length)];
+                    element.style.left = `${Math.random() * 100}%`;
+                    element.style.animationDuration = `${5 + Math.random() * 10}s`;
+                    element.style.animationDelay = `${Math.random() * 5}s`;
+                    document.body.appendChild(element);
+                }
+            }
+
+            function nextQuestion() {
+                if (questionCount >= maxQuestions) {
+                    showResult();
+                    return;
+                }
+
+                questionCount++;
+                questionNumberEl.textContent = questionCount;
+
+                const questionIndex = (questionCount - 1) % questions.length;
+                questionElement.textContent = questions[questionIndex];
+                questionElement.classList.add('bounce');
+                setTimeout(() => {
+                    questionElement.classList.remove('bounce');
+                }, 500);
+            }
+
+            function showResult() {
+                const randomCharacter = characters[Math.floor(Math.random() * characters.length)];
+                const confidence = Math.floor(Math.random() * 30) + 70; // 70-99%
+
+                characterNameEl.textContent = randomCharacter;
+                confidenceLevelEl.style.width = `${confidence}%`;
+                confidencePercentageEl.textContent = `${confidence}%`;
+
+                resultContainer.classList.remove('hidden');
+            }
+
+            function resetGame() {
+                questionCount = 1;
+                questionNumberEl.textContent = questionCount;
+                questionElement.textContent = "Think of a character and I'll try to guess who it is!";
+                resultContainer.classList.add('hidden');
+            }
+
+            function launchConfetti() {
+                const colors = ['#f44336', '#e91e63', '#9c27b0', '#673ab7', '#3f51b5', '#2196f3', '#03a9f4', '#00bcd4', '#009688', '#4CAF50', '#8BC34A', '#CDDC39', '#FFEB3B', '#FFC107', '#FF9800', '#FF5722'];
+
+                for (let i = 0; i < 100; i++) {
+                    const confetti = document.createElement('div');
+                    confetti.className = 'confetti';
+                    confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                    confetti.style.left = `${Math.random() * 100}%`;
+                    confetti.style.transform = `rotate(${Math.random() * 360}deg)`;
+
+                    const size = Math.random() * 10 + 5;
+                    confetti.style.width = `${size}px`;
+                    confetti.style.height = `${size}px`;
+                    confetti.style.animationDuration = `${Math.random() * 3 + 2}s`;
+
+                    document.body.appendChild(confetti);
+
+                    setTimeout(() => {
+                        confetti.remove();
+                    }, 5000);
+                }
+            }
+
+            // Event listeners
+            answerButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    nextQuestion();
+                });
+            });
+
+            document.getElementById('restart-button').addEventListener('click', resetGame);
+            document.getElementById('give-up-button').addEventListener('click', showResult);
+            document.getElementById('correct-button').addEventListener('click', () => {
+                launchConfetti();
+                setTimeout(resetGame, 2000);
+            });
+            document.getElementById('wrong-button').addEventListener('click', resetGame);
+
+            // Add hover effects
+            document.querySelectorAll('button').forEach(button => {
+                button.addEventListener('mouseover', () => {
+                    button.style.boxShadow = '0 0 20px rgba(157, 78, 221, 0.8)';
+                });
+
+                button.addEventListener('mouseout', () => {
+                    button.style.boxShadow = '';
+                });
+            });
+        });
+    </script>
 </body>
 
 </html>
