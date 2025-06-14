@@ -4,747 +4,374 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Divinator - Reading Your Mind</title>
-    <style>
-        :root {
-            --primary-color: #7b1fa2;
-            --secondary-color: #4a1d96;
-            --accent-color: #ffcc00;
-            --text-color: #ffffff;
-            --background-color: #1a0838;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Trebuchet MS', sans-serif;
-            background: linear-gradient(135deg, #1a0838 0%, #2b0a56 50%, #1a0838 100%);
-            background-size: 400% 400%;
-            animation: gradientBackground 15s ease infinite;
-            color: var(--text-color);
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            position: relative;
-            overflow: hidden;
-        }
-
-        @keyframes gradientBackground {
-            0% {
-                background-position: 0% 50%;
-            }
-
-            50% {
-                background-position: 100% 50%;
-            }
-
-            100% {
-                background-position: 0% 50%;
-            }
-        }
-
-        .container {
-            max-width: 800px;
-            padding: 20px;
-            width: 100%;
-            position: relative;
-            z-index: 2;
-        }
-
-        .game-screen {
-            text-align: center;
-            padding: 40px;
-            border-radius: 20px;
-            background: rgba(25, 5, 60, 0.8);
-            border: 2px solid rgba(123, 31, 162, 0.3);
-            backdrop-filter: blur(10px);
-            box-shadow: 0 0 30px rgba(138, 43, 226, 0.5);
-            animation: floatIn 0.8s ease forwards;
-        }
-
-        @keyframes floatIn {
-            from {
-                opacity: 0;
-                transform: translateY(50px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .game-info h1 {
-            font-size: 3rem;
-            margin-bottom: 20px;
-            text-shadow: 0 0 20px var(--primary-color);
-            animation: titlePulse 2s infinite;
-            letter-spacing: 2px;
-        }
-
-        @keyframes titlePulse {
-
-            0%,
-            100% {
-                text-shadow: 0 0 10px #9d4edd, 0 0 20px #9d4edd;
-            }
-
-            50% {
-                text-shadow: 0 0 15px #b07aff, 0 0 30px #b07aff;
-            }
-        }
-
-        .question-counter {
-            font-size: 1.2rem;
-            margin-bottom: 20px;
-            color: var(--accent-color);
-            background-color: rgba(157, 78, 221, 0.3);
-            padding: 8px 16px;
-            border-radius: 20px;
-            font-weight: bold;
-            display: inline-block;
-            box-shadow: 0 0 10px rgba(157, 78, 221, 0.5);
-        }
-
-        #question-number,
-        #question-total {
-            color: #ffcc00;
-            font-size: 1.2em;
-        }
-
-        .crystal-ball-container {
-            position: relative;
-            margin: 30px auto;
-            width: 280px;
-            height: 280px;
-            perspective: 1000px;
-        }
-
-        .crystal-ball {
-            width: 100%;
-            height: 100%;
-            background: radial-gradient(circle at 30% 30%, rgba(186, 104, 200, 0.8), rgba(123, 31, 162, 0.9), rgba(76, 29, 149, 1));
-            border-radius: 50%;
-            position: relative;
-            box-shadow:
-                0 0 50px rgba(123, 31, 162, 0.6),
-                inset 0 0 50px rgba(255, 255, 255, 0.1);
-            animation: float 3s ease-in-out infinite;
-        }
-
-        @keyframes float {
-
-            0%,
-            100% {
-                transform: translateY(0);
-            }
-
-            50% {
-                transform: translateY(-10px);
-            }
-        }
-
-        .crystal-ball::before {
-            content: '';
-            position: absolute;
-            top: 20%;
-            left: 25%;
-            width: 30%;
-            height: 30%;
-            background: radial-gradient(circle, rgba(255, 255, 255, 0.8), transparent);
-            border-radius: 50%;
-            animation: shine 4s ease-in-out infinite;
-        }
-
-        @keyframes shine {
-
-            0%,
-            100% {
-                opacity: 0.5;
-                transform: scale(1);
-            }
-
-            50% {
-                opacity: 0.8;
-                transform: scale(1.1);
-            }
-        }
-
-        .crystal-ball-content {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            width: 80%;
-            text-align: center;
-            z-index: 3;
-        }
-
-        #current-question {
-            font-size: 1.3rem;
-            margin-bottom: 20px;
-            padding: 15px;
-            background: rgba(255, 255, 255, 0.1);
-            border-radius: 15px;
-            font-weight: 500;
-            text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
-            transition: transform 0.3s ease;
-        }
-
-        #current-question.bounce {
-            animation: questionBounce 0.5s ease;
-        }
-
-        @keyframes questionBounce {
-
-            0%,
-            100% {
-                transform: scale(1);
-            }
-
-            50% {
-                transform: scale(1.05);
-            }
-        }
-
-        #answers-container {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-            margin-top: 20px;
-        }
-
-        .answer-btn {
-            padding: 12px 24px;
-            font-size: 1.1rem;
-            border: none;
-            border-radius: 25px;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            font-weight: bold;
-            color: white;
-        }
-
-        .answer-btn[data-answer="yes"] {
-            background: linear-gradient(135deg, #4CAF50, #2E7D32);
-            box-shadow: 0 5px 15px rgba(46, 125, 50, 0.4);
-        }
-
-        .answer-btn[data-answer="no"] {
-            background: linear-gradient(135deg, #F44336, #C62828);
-            box-shadow: 0 5px 15px rgba(198, 40, 40, 0.4);
-        }
-
-        .answer-btn[data-answer="maybe"] {
-            background: linear-gradient(135deg, #FF9800, #EF6C00);
-            box-shadow: 0 5px 15px rgba(239, 108, 0, 0.4);
-        }
-
-        .answer-btn:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
-        }
-
-        .answer-btn:active {
-            transform: translateY(1px);
-        }
-
-        .game-controls {
-            margin-top: 30px;
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-        }
-
-        .btn {
-            padding: 12px 24px;
-            border: none;
-            border-radius: 20px;
-            cursor: pointer;
-            font-weight: bold;
-            transition: all 0.3s ease;
-        }
-
-        .btn-secondary {
-            background: var(--primary-color);
-            color: white;
-        }
-
-        .btn-danger {
-            background: #f44336;
-            color: white;
-        }
-
-        .btn-success {
-            background: #4caf50;
-            color: white;
-        }
-
-        .btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
-        }
-
-        .result-container {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.8);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            z-index: 1000;
-            opacity: 0;
-            pointer-events: none;
-            transition: opacity 0.5s ease;
-        }
-
-        .result-container:not(.hidden) {
-            opacity: 1;
-            pointer-events: all;
-            animation: resultAppear 0.8s ease forwards;
-        }
-
-        @keyframes resultAppear {
-            from {
-                opacity: 0;
-                transform: scale(0.9);
-            }
-
-            to {
-                opacity: 1;
-                transform: scale(1);
-            }
-        }
-
-        .result-content {
-            background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
-            border-radius: 20px;
-            padding: 40px;
-            text-align: center;
-            max-width: 500px;
-            width: 90%;
-            box-shadow: 0 0 30px rgba(123, 31, 162, 0.8);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .result-content::before {
-            content: '';
-            position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: radial-gradient(circle, rgba(157, 78, 221, 0.1) 0%, rgba(157, 78, 221, 0) 70%);
-            animation: resultGlow 3s infinite;
-        }
-
-        @keyframes resultGlow {
-            0% {
-                transform: rotate(0deg);
-            }
-
-            100% {
-                transform: rotate(360deg);
-            }
-        }
-
-        .result-content h2 {
-            color: var(--accent-color);
-            font-size: 2rem;
-            margin-bottom: 20px;
-            text-shadow: 0 0 10px rgba(255, 204, 0, 0.5);
-            position: relative;
-            z-index: 1;
-        }
-
-        .character-result {
-            margin: 30px 0;
-            position: relative;
-            z-index: 1;
-        }
-
-        .character-image {
-            width: 120px;
-            height: 120px;
-            margin: 0 auto 20px;
-            border-radius: 50%;
-            overflow: hidden;
-            border: 3px solid var(--primary-color);
-        }
-
-        .character-placeholder {
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(135deg, #4a1d96 0%, #7209b7 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 3rem;
-            animation: float 3s ease-in-out infinite;
-        }
-
-        .character-placeholder::before {
-            content: '✨';
-        }
-
-        #character-name {
-            color: #ffffff;
-            font-size: 2rem;
-            margin-top: 20px;
-            text-shadow: 0 0 10px rgba(157, 78, 221, 0.8);
-            animation: nameReveal 1s ease-out;
-        }
-
-        @keyframes nameReveal {
-            from {
-                opacity: 0;
-                transform: translateY(20px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .confidence-meter {
-            margin: 30px 0;
-            position: relative;
-            z-index: 1;
-        }
-
-        .confidence-bar {
-            height: 20px;
-            background: rgba(255, 255, 255, 0.2);
-            border-radius: 10px;
-            overflow: hidden;
-            margin-bottom: 10px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
-        }
-
-        .confidence-level {
-            height: 100%;
-            background: linear-gradient(90deg, #4caf50, #8bc34a);
-            border-radius: 10px;
-            transition: width 1.5s cubic-bezier(0.23, 1, 0.32, 1);
-            animation: fillBar 1.5s ease-out;
-            box-shadow: 0 0 10px rgba(76, 175, 80, 0.5);
-        }
-
-        @keyframes fillBar {
-            from {
-                width: 0%;
-            }
-        }
-
-        .confidence-meter p {
-            color: #ffffff;
-            font-size: 1.1rem;
-        }
-
-        #confidence-percentage {
-            font-weight: bold;
-            color: #8bc34a;
-        }
-
-        .result-buttons {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            margin-top: 30px;
-            position: relative;
-            z-index: 1;
-        }
-
-        .floating-element {
-            position: absolute;
-            font-size: 24px;
-            opacity: 0.3;
-            animation: floatAround 15s linear infinite;
-            z-index: 1;
-            pointer-events: none;
-        }
-
-        @keyframes floatAround {
-            0% {
-                opacity: 0;
-                transform: translateY(100vh) rotate(0deg);
-            }
-
-            10% {
-                opacity: 0.5;
-            }
-
-            90% {
-                opacity: 0.5;
-            }
-
-            100% {
-                opacity: 0;
-                transform: translateY(-100px) rotate(360deg);
-            }
-        }
-
-        .confetti {
-            position: absolute;
-            width: 10px;
-            height: 10px;
-            animation: confetti-fall 3s linear forwards;
-            z-index: 1000;
-        }
-
-        @keyframes confetti-fall {
-            0% {
-                transform: translateY(0) rotate(0deg);
-                opacity: 1;
-            }
-
-            100% {
-                transform: translateY(100vh) rotate(720deg);
-                opacity: 0;
-            }
-        }
-
-        .hidden {
-            display: none;
-        }
-
-        /* Responsive design */
-        @media (max-width: 768px) {
-            .game-info h1 {
-                font-size: 2rem;
-            }
-
-            .crystal-ball-container {
-                width: 220px;
-                height: 220px;
-            }
-
-            #current-question {
-                font-size: 1rem;
-            }
-
-            .game-controls {
-                flex-direction: column;
-                align-items: center;
-            }
-
-            .result-content {
-                padding: 20px;
-            }
-        }
-    </style>
+    <title>Divinator - Mind Reading Game</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="crystal-effects.css">
+    <link rel="stylesheet" href="game-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
 
 <body>
-    <div class="container">
-        <div id="game-screen" class="game-screen active">
-            <div class="game-info">
-                <h1>Divinator</h1>
-                <div class="question-counter">
-                    Question <span id="question-number">1</span> of <span id="question-total">20</span>
-                </div>
+    <!-- Category Selection Screen -->
+    <div id="category-screen" class="screen active">
+        <div class="container">
+            <div class="header-section">
+                <h1 class="main-title">
+                    <i class="fas fa-crystal-ball"></i>
+                    Divinator
+                </h1>
+                <p class="subtitle">Choose a character category to begin the mind-reading experience</p>
             </div>
 
-            <div class="crystal-ball-container">
-                <div class="crystal-ball large">
-                    <div class="crystal-ball-content">
-                        <div id="question-container">
-                            <p id="current-question">Think of a character and I'll try to guess who it is!</p>
-                        </div>
-                        <div id="answers-container">
-                            <button class="answer-btn" data-answer="yes">Yes</button>
-                            <button class="answer-btn" data-answer="no">No</button>
-                            <button class="answer-btn" data-answer="maybe">Maybe / Not Sure</button>
-                        </div>
+            <div class="category-grid">
+                <div class="category-card" data-category="disney">
+                    <div class="card-icon">
+                        <i class="fas fa-magic"></i>
                     </div>
+                    <h3>Disney</h3>
+                    <p>Classic Disney characters from beloved movies</p>
+                    <div class="card-glow"></div>
                 </div>
-            </div>
 
-            <div class="game-controls">
-                <button class="btn btn-secondary" id="restart-button">Start Over</button>
-                <button class="btn btn-danger" id="give-up-button">Give Up</button>
-            </div>
-        </div>
+                <div class="category-card" data-category="videogame">
+                    <div class="card-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Video Games</h3>
+                    <p>Iconic characters from popular video games</p>
+                    <div class="card-glow"></div>
+                </div>
 
-        <div id="result-container" class="result-container hidden">
-            <div class="result-content">
-                <h2>I Believe Your Character Is...</h2>
-                <div class="character-result">
-                    <div class="character-image">
-                        <div class="character-placeholder"></div>
+                <div class="category-card" data-category="starwars">
+                    <div class="card-icon">
+                        <i class="fas fa-jedi"></i>
                     </div>
-                    <h3 id="character-name">Mickey Mouse</h3>
+                    <h3>Star Wars</h3>
+                    <p>Heroes and villains from a galaxy far, far away</p>
+                    <div class="card-glow"></div>
                 </div>
-                <div class="confidence-meter">
-                    <div class="confidence-bar">
-                        <div class="confidence-level" id="confidence-level" style="width: 85%;"></div>
+
+                <div class="category-card" data-category="hp">
+                    <div class="card-icon">
+                        <i class="fas fa-hat-wizard"></i>
                     </div>
-                    <p>I'm <span id="confidence-percentage">85%</span> confident!</p>
+                    <h3>Harry Potter</h3>
+                    <p>Wizards, witches, and magical creatures</p>
+                    <div class="card-glow"></div>
                 </div>
-                <div class="result-buttons">
-                    <button class="btn btn-success" id="correct-button">Correct!</button>
-                    <button class="btn btn-danger" id="wrong-button">Wrong!</button>
+
+                <div class="category-card" data-category="comics">
+                    <div class="card-icon">
+                        <i class="fas fa-mask"></i>
+                    </div>
+                    <h3>Comic Books</h3>
+                    <p>Superheroes and comic book legends</p>
+                    <div class="card-glow"></div>
+                </div>
+
+                <div class="category-card" data-category="anime">
+                    <div class="card-icon">
+                        <i class="fas fa-torii-gate"></i>
+                    </div>
+                    <h3>Anime</h3>
+                    <p>Characters from popular anime series</p>
+                    <div class="card-glow"></div>
                 </div>
             </div>
         </div>
     </div>
 
-    <script>
-        // Standalone game logic
-        document.addEventListener('DOMContentLoaded', () => {
-            let questionCount = 1;
-            const maxQuestions = 20;
+    <!-- Mode Selection Screen -->
+    <div id="mode-screen" class="screen">
+        <div class="container">
+            <div class="header-section">
+                <button id="back-to-category" class="back-button">
+                    <i class="fas fa-arrow-left"></i>
+                    Back to Categories
+                </button>
+                <h1 class="main-title">Choose Game Mode</h1>
+                <p class="subtitle">Select how you want to play the mind-reading game</p>
+            </div>
 
-            const questions = [
-                "Does your character have magical powers?",
-                "Is your character human?",
-                "Is your character female?",
-                "Is your character from a movie?",
-                "Is your character a villain?",
-                "Does your character fly?",
-                "Is your character a princess?",
-                "Does your character have a sidekick?",
-                "Is your character related to royalty?",
-                "Does your character have a love interest?",
-                "Is your character an animal?",
-                "Is your character young?",
-                "Does your character use weapons?",
-                "Is your character muscular?",
-                "Does your character have special abilities?",
-                "Is your character from Disney?",
-                "Is your character tall?",
-                "Does your character wear a cape?",
-                "Is your character from a video game?",
-                "Does your character have superpowers?"
-            ];
+            <div class="mode-selection">
+                <div class="mode-card" data-mode="classic">
+                    <div class="mode-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Classic Mode</h3>
+                    <p>I'll ask you questions and try to guess your character</p>
+                    <div class="mode-features">
+                        <span class="feature-tag"><i class="fas fa-question-circle"></i> Answer Questions</span>
+                        <span class="feature-tag"><i class="fas fa-lightbulb"></i> AI Guesses</span>
+                    </div>
+                    <div class="card-glow"></div>
+                </div>
 
-            const characters = [
-                "Mickey Mouse", "Cinderella", "Snow White", "Belle", "Ariel",
-                "Simba", "Buzz Lightyear", "Woody", "Elsa", "Anna",
-                "Superman", "Batman", "Wonder Woman", "Spider-Man", "Iron Man",
-                "Mario", "Luigi", "Princess Peach", "Link", "Zelda"
-            ];
+                <div class="mode-card" data-mode="reverse">
+                    <div class="mode-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Reverse Mode</h3>
+                    <p>You ask questions and try to guess my character</p>
+                    <div class="mode-features">
+                        <span class="feature-tag"><i class="fas fa-comments"></i> Ask Questions</span>
+                        <span class="feature-tag"><i class="fas fa-trophy"></i> Make Guesses</span>
+                    </div>
+                    <div class="card-glow"></div>
+                </div>
+            </div>
+        </div>
+    </div>
 
-            const questionElement = document.getElementById('current-question');
-            const answerButtons = document.querySelectorAll('.answer-btn');
-            const questionNumberEl = document.getElementById('question-number');
-            const resultContainer = document.getElementById('result-container');
-            const characterNameEl = document.getElementById('character-name');
-            const confidenceLevelEl = document.getElementById('confidence-level');
-            const confidencePercentageEl = document.getElementById('confidence-percentage');
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="screen">
+        <div class="container">
+            <div class="loading-content">
+                <div class="crystal-ball-loader">
+                    <div class="crystal-inner-loader">
+                        <div class="loading-sparkles"></div>
+                    </div>
+                </div>
+                <h2>Preparing the Crystal Ball...</h2>
+                <p>Loading character database and initializing AI</p>
+                <div class="loading-bar">
+                    <div class="loading-progress"></div>
+                </div>
+            </div>
+        </div>
+    </div>
 
-            // Create floating elements
-            createFloatingElements();
+    <!-- Classic Game Screen -->
+    <div id="classic-game-screen" class="screen">
+        <div class="container">
+            <div class="game-header">
+                <div class="game-info">
+                    <span class="category-badge">Disney</span>
+                    <div class="question-counter">
+                        Question <span id="question-number">1</span> of 20
+                    </div>
+                </div>
+                <button class="restart-button">
+                    <i class="fas fa-redo"></i>
+                    New Game
+                </button>
+            </div>
 
-            function createFloatingElements() {
-                const elements = ['✨', '🔮', '🪄', '⭐', '🌟', '💫', '🌙', '⚡'];
+            <div class="game-content">
+                <div class="crystal-section">
+                    <div class="crystal-ball">
+                        <div class="crystal-inner">
+                            <div class="mist-effect"></div>
+                        </div>
+                        <div class="crystal-base"></div>
+                    </div>
 
-                for (let i = 0; i < 20; i++) {
-                    const element = document.createElement('div');
-                    element.className = 'floating-element';
-                    element.textContent = elements[Math.floor(Math.random() * elements.length)];
-                    element.style.left = `${Math.random() * 100}%`;
-                    element.style.animationDuration = `${5 + Math.random() * 10}s`;
-                    element.style.animationDelay = `${Math.random() * 5}s`;
-                    document.body.appendChild(element);
-                }
-            }
+                    <div class="current-guess">
+                        <h3>My Current Guess</h3>
+                        <div class="guess-card">
+                            <div class="guess-info">
+                                <span class="guess-name">Mickey Mouse</span>
+                                <div class="confidence-bar">
+                                    <div class="confidence-fill" style="width: 45%"></div>
+                                    <span class="confidence-text">45%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
-            function nextQuestion() {
-                if (questionCount >= maxQuestions) {
-                    showResult();
-                    return;
-                }
+                <div class="question-section">
+                    <div class="thinking" style="display: none;">
+                        <div class="thinking-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <p>Let me think...</p>
+                    </div>
 
-                questionCount++;
-                questionNumberEl.textContent = questionCount;
+                    <div class="question-card">
+                        <div class="question-icon">
+                            <i class="fas fa-question-circle"></i>
+                        </div>
+                        <h2 class="question">Does your character have magical powers?</h2>
+                        <p class="trait">Checking: <span>magical powers</span></p>
+                    </div>
 
-                const questionIndex = (questionCount - 1) % questions.length;
-                questionElement.textContent = questions[questionIndex];
-                questionElement.classList.add('bounce');
-                setTimeout(() => {
-                    questionElement.classList.remove('bounce');
-                }, 500);
-            }
+                    <div class="answers">
+                        <button class="answer-btn yes-btn" data-answer="yes">
+                            <i class="fas fa-check"></i>
+                            Yes
+                        </button>
+                        <button class="answer-btn maybe-btn" data-answer="maybe">
+                            <i class="fas fa-question"></i>
+                            Maybe
+                        </button>
+                        <button class="answer-btn no-btn" data-answer="no">
+                            <i class="fas fa-times"></i>
+                            No
+                        </button>
+                    </div>
+                </div>
+            </div>
 
-            function showResult() {
-                const randomCharacter = characters[Math.floor(Math.random() * characters.length)];
-                const confidence = Math.floor(Math.random() * 30) + 70; // 70-99%
+            <div class="progress-section">
+                <div class="progress-bar-container">
+                    <div class="progress-bar" style="width: 20%"></div>
+                </div>
+                <p class="progress-text">Narrowing down possibilities...</p>
+            </div>
+        </div>
+    </div>
 
-                characterNameEl.textContent = randomCharacter;
-                confidenceLevelEl.style.width = `${confidence}%`;
-                confidencePercentageEl.textContent = `${confidence}%`;
+    <!-- Reverse Game Screen -->
+    <div id="reverse-game-screen" class="screen">
+        <div class="container">
+            <div class="game-header">
+                <div class="game-info">
+                    <span class="category-badge">Disney</span>
+                    <div class="mode-indicator">
+                        <i class="fas fa-search"></i>
+                        Reverse Mode
+                    </div>
+                </div>
+                <button class="restart-button">
+                    <i class="fas fa-redo"></i>
+                    New Game
+                </button>
+            </div>
 
-                resultContainer.classList.remove('hidden');
-            }
+            <div class="reverse-game-content">
+                <div class="conversation-panel">
+                    <div class="panel-header">
+                        <h3><i class="fas fa-comments"></i> Conversation</h3>
+                        <p>Ask me yes/no questions to figure out my character!</p>
+                    </div>
 
-            function resetGame() {
-                questionCount = 1;
-                questionNumberEl.textContent = questionCount;
-                questionElement.textContent = "Think of a character and I'll try to guess who it is!";
-                resultContainer.classList.add('hidden');
-            }
+                    <div class="conversation-log">
+                        <div class="conversation-welcome">
+                            <div class="ai-avatar">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="welcome-message">
+                                <p>I've picked a character from the <strong>Disney</strong> category. Try to guess who
+                                    it is by asking yes/no questions!</p>
+                            </div>
+                        </div>
+                    </div>
 
-            function launchConfetti() {
-                const colors = ['#f44336', '#e91e63', '#9c27b0', '#673ab7', '#3f51b5', '#2196f3', '#03a9f4', '#00bcd4', '#009688', '#4CAF50', '#8BC34A', '#CDDC39', '#FFEB3B', '#FFC107', '#FF9800', '#FF5722'];
+                    <div class="input-section">
+                        <div class="question-input-group">
+                            <input type="text" id="question-input" placeholder="Ask a yes/no question..."
+                                maxlength="200">
+                            <button id="ask-button">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
 
-                for (let i = 0; i < 100; i++) {
-                    const confetti = document.createElement('div');
-                    confetti.className = 'confetti';
-                    confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
-                    confetti.style.left = `${Math.random() * 100}%`;
-                    confetti.style.transform = `rotate(${Math.random() * 360}deg)`;
+                        <div class="action-buttons">
+                            <button id="make-guess-btn" class="guess-toggle-btn">
+                                <i class="fas fa-lightbulb"></i>
+                                Make a Guess
+                            </button>
+                        </div>
 
-                    const size = Math.random() * 10 + 5;
-                    confetti.style.width = `${size}px`;
-                    confetti.style.height = `${size}px`;
-                    confetti.style.animationDuration = `${Math.random() * 3 + 2}s`;
+                        <div id="guess-input-container" class="guess-input-section hidden">
+                            <div class="guess-input-group">
+                                <input type="text" id="guess-input" placeholder="Who do you think it is?">
+                                <button id="submit-guess-btn">
+                                    <i class="fas fa-check"></i>
+                                    Guess
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
-                    document.body.appendChild(confetti);
+                <div class="mystery-character-panel">
+                    <div class="mystery-character">
+                        <div class="character-silhouette">
+                            <i class="fas fa-user-secret"></i>
+                        </div>
+                        <h3>Mystery Character</h3>
+                        <p>Can you guess who I am?</p>
 
-                    setTimeout(() => {
-                        confetti.remove();
-                    }, 5000);
-                }
-            }
+                        <div class="hint-cards">
+                            <div class="hint-card">
+                                <i class="fas fa-star"></i>
+                                <span>From Disney</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
-            // Event listeners
-            answerButtons.forEach(button => {
-                button.addEventListener('click', () => {
-                    nextQuestion();
-                });
-            });
+    <!-- Result Screen -->
+    <div id="result-screen" class="screen">
+        <div class="container">
+            <div class="result-content">
+                <div class="result-header">
+                    <div class="result-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h1>I Think It's...</h1>
+                </div>
 
-            document.getElementById('restart-button').addEventListener('click', resetGame);
-            document.getElementById('give-up-button').addEventListener('click', showResult);
-            document.getElementById('correct-button').addEventListener('click', () => {
-                launchConfetti();
-                setTimeout(resetGame, 2000);
-            });
-            document.getElementById('wrong-button').addEventListener('click', resetGame);
+                <div class="final-guess-card">
+                    <div class="character-reveal">
+                        <img src="img/placeholder-character.png" alt="Character" class="result-img">
+                        <h2 class="final-guess">Mickey Mouse</h2>
+                    </div>
 
-            // Add hover effects
-            document.querySelectorAll('button').forEach(button => {
-                button.addEventListener('mouseover', () => {
-                    button.style.boxShadow = '0 0 20px rgba(157, 78, 221, 0.8)';
-                });
+                    <div class="confidence-display">
+                        <div class="confidence-circle">
+                            <div class="confidence-big-fill" style="width: 85%"></div>
+                            <span class="confidence-big-text">85% Confident</span>
+                        </div>
+                    </div>
+                </div>
 
-                button.addEventListener('mouseout', () => {
-                    button.style.boxShadow = '';
-                });
-            });
-        });
-    </script>
+                <div class="result-question">
+                    <h3>Was I correct?</h3>
+                    <p>Your feedback helps me learn and improve!</p>
+
+                    <div class="result-buttons">
+                        <button id="correct-guess" class="result-btn correct-btn">
+                            <i class="fas fa-check-circle"></i>
+                            Yes, Correct!
+                        </button>
+                        <button id="wrong-guess" class="result-btn wrong-btn">
+                            <i class="fas fa-times-circle"></i>
+                            No, Wrong
+                        </button>
+                    </div>
+                </div>
+
+                <div class="correction-container hidden">
+                    <div class="correction-form">
+                        <h4>Help me learn!</h4>
+                        <p>What character were you thinking of?</p>
+                        <div class="correction-input-group">
+                            <input type="text" id="correction-input" placeholder="Enter the correct character name">
+                            <button id="submit-correction">
+                                <i class="fas fa-paper-plane"></i>
+                                Submit
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/game.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="animations.js"></script>
 </body>
 
 </html>

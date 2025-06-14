@@ -93,6 +93,18 @@ class DivinatorGame {
         return resultData;
       }
 
+      // Check if we have high confidence guess - don't get next question
+      if (resultData.current_guess && resultData.confidence >= 0.9) {
+        this.guesses = [
+          {
+            name: resultData.current_guess,
+            confidence: resultData.confidence,
+          },
+        ];
+        this._notifyStateChange("high_confidence");
+        return resultData;
+      }
+
       await this.getNextQuestion();
       return resultData;
     } catch (error) {

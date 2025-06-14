@@ -41,7 +41,6 @@ document.addEventListener("DOMContentLoaded", () => {
   // Game elements
   const questionElement = document.querySelector(".question");
   const traitElement = document.querySelector(".trait");
-  const topGuessImage = document.querySelector(".guess-img");
   const topGuessName = document.querySelector(".guess-name");
   const confidenceBarFill = document.querySelector(".confidence-fill");
   const confidenceBarText = document.querySelector(".confidence-text");
@@ -163,8 +162,16 @@ document.addEventListener("DOMContentLoaded", () => {
 
       if (result.correct) {
         addAIResponse(`🎉 Correct! You guessed it!`);
+        // Show play again options after correct guess
+        setTimeout(() => {
+          showReversePlayAgainOptions(true);
+        }, 1500);
       } else {
         addAIResponse(`❌ Nope! It was ${result.actual_character}.`);
+        // Show play again options after wrong guess
+        setTimeout(() => {
+          showReversePlayAgainOptions(false);
+        }, 1500);
       }
 
       // Disable further guessing
@@ -265,9 +272,62 @@ document.addEventListener("DOMContentLoaded", () => {
         topGuess.confidence * 100
       )}%`;
 
-      // Set placeholder image (in a real app, you'd use actual character images)
-      topGuessImage.src = getCharacterImageUrl(topGuess.name, selectedCategory);
+      // Check if confidence is 90% or higher for final guess
+      if (topGuess.confidence >= 0.9) {
+        showFinalGuessConfirmation(topGuess.name, topGuess.confidence);
+        return;
+      }
     }
+  }
+
+  // Show play again options for reverse mode
+  function showReversePlayAgainOptions(success) {
+    const actionButtons = document.querySelector(".action-buttons");
+    actionButtons.innerHTML = `
+      <div class="reverse-play-again-section">
+        <h4>${success ? "🎉 Well done!" : "Better luck next time!"}</h4>
+        <div class="reverse-play-again-buttons">
+          <button class="guess-toggle-btn reverse-play-again-btn" id="reverse-play-again-btn">
+            <i class="fas fa-redo"></i> Play Again
+          </button>
+          <button class="guess-toggle-btn reverse-menu-btn" id="reverse-main-menu-btn">
+            <i class="fas fa-home"></i> Main Menu
+          </button>
+        </div>
+      </div>
+    `;
+
+    document
+      .getElementById("reverse-play-again-btn")
+      .addEventListener("click", () => {
+        // Clear conversation and restart reverse mode
+        conversationLog.innerHTML = "";
+
+        // Reset input fields
+        if (questionInput) {
+          questionInput.value = "";
+          questionInput.disabled = false;
+        }
+        if (guessInput) {
+          guessInput.value = "";
+          guessInput.disabled = false;
+        }
+        if (askButton) askButton.disabled = false;
+        if (submitGuessBtn) submitGuessBtn.disabled = false;
+        if (makeGuessBtn) makeGuessBtn.disabled = false;
+
+        // Hide guess input container
+        guessInputContainer.classList.add("hidden");
+
+        // Restart the game
+        location.reload();
+      });
+
+    document
+      .getElementById("reverse-main-menu-btn")
+      .addEventListener("click", () => {
+        showScreen("category");
+      });
   }
 
   // Update reverse game UI
@@ -275,6 +335,220 @@ document.addEventListener("DOMContentLoaded", () => {
     // Update category badge
     categoryBadges.forEach((badge) => {
       badge.textContent = getCategoryDisplayName(selectedCategory);
+    });
+
+    // Clear any existing conversation if this is a fresh start
+    if (divinatorGame.reverseConversation.length === 0) {
+      conversationLog.innerHTML = "";
+
+      // Add welcome message
+      const welcomeDiv = document.createElement("div");
+      welcomeDiv.classList.add("ai-response");
+      welcomeDiv.innerHTML = `🎭 I've picked a character from <strong>${getCategoryDisplayName(
+        selectedCategory
+      )}</strong>! Ask me yes/no questions to figure out who it is.`;
+      conversationLog.appendChild(welcomeDiv);
+      conversationLog.scrollTop = conversationLog.scrollHeight;
+    }
+
+    // Enable input if game is active and clear any previous values
+    if (questionInput) {
+      questionInput.value = "";
+      questionInput.disabled = false;
+      questionInput.focus();
+    }
+    if (guessInput) {
+      guessInput.value = "";
+      guessInput.disabled = false;
+    }
+    if (askButton) {
+      askButton.disabled = false;
+    }
+    if (makeGuessBtn) {
+      makeGuessBtn.disabled = false;
+    }
+    if (submitGuessBtn) {
+      submitGuessBtn.disabled = false;
+    }
+
+    // Make sure guess input container is hidden initially
+    if (guessInputContainer) {
+      guessInputContainer.classList.add("hidden");
+    }
+  }
+
+  // Show final guess confirmation
+  function showFinalGuessConfirmation(character, confidence) {
+    questionElement.innerHTML = `I'm thinking of... <strong>${character}</strong>?`;
+    traitElement.textContent = `${Math.round(confidence * 100)}% confident`;
+
+    // Replace answer buttons with Yes/No buttons
+    const answersContainer = document.querySelector(".answers");
+    answersContainer.innerHTML = `
+      <button class="answer-btn" id="final-yes-btn" data-answer="yes">
+        <i class="fas fa-check"></i> Yes, that's right!
+      </button>
+      <button class="answer-btn" id="final-no-btn" data-answer="no">
+        <i class="fas fa-times"></i> No, that's wrong
+      </button>
+    `;
+
+    // Add event listeners for final guess buttons
+    document
+      .getElementById("final-yes-btn")
+      .addEventListener("click", handleCorrectFinalGuess);
+    document
+      .getElementById("final-no-btn")
+      .addEventListener("click", handleWrongFinalGuess);
+  }
+
+  // Handle correct final guess
+  function handleCorrectFinalGuess() {
+    // Show success animation
+    showSuccessAnimation();
+
+    // Show play again options after animation
+    setTimeout(() => {
+      showPlayAgainOptions(true);
+    }, 2000);
+  }
+
+  // Handle wrong final guess
+  function handleWrongFinalGuess() {
+    // Show correction input
+    const answersContainer = document.querySelector(".answers");
+    answersContainer.innerHTML = `
+      <div class="correction-section">
+        <h4>Help me learn! Who were you thinking of?</h4>
+        <div class="correction-input-group">
+          <input type="text" id="final-correction-input" placeholder="Enter the correct character name">
+          <button id="submit-final-correction" class="answer-btn">
+            <i class="fas fa-paper-plane"></i> Submit
+          </button>
+        </div>
+      </div>
+    `;
+
+    document
+      .getElementById("submit-final-correction")
+      .addEventListener("click", submitFinalCorrection);
+    document
+      .getElementById("final-correction-input")
+      .addEventListener("keydown", (e) => {
+        if (e.key === "Enter") {
+          submitFinalCorrection();
+        }
+      });
+
+    document.getElementById("final-correction-input").focus();
+  }
+
+  // Submit final correction
+  async function submitFinalCorrection() {
+    const correctionInput = document.getElementById("final-correction-input");
+    const correction = correctionInput.value.trim();
+
+    if (!correction) return;
+
+    correctionInput.disabled = true;
+    document.getElementById("submit-final-correction").disabled = true;
+
+    try {
+      // Make learn request to backend
+      const response = await fetch(`${divinatorAPI.baseUrl}/learn`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          entry: correction,
+        }),
+      });
+
+      if (response.ok) {
+        // Show thank you message
+        const answersContainer = document.querySelector(".answers");
+        answersContainer.innerHTML = `
+          <div class="thank-you-message">
+            <h4><i class="fas fa-heart"></i> Thank you for teaching me!</h4>
+            <p>I'll remember that it was <strong>${correction}</strong></p>
+          </div>
+        `;
+
+        setTimeout(() => {
+          showPlayAgainOptions(false);
+        }, 2000);
+      } else {
+        throw new Error("Failed to submit correction");
+      }
+    } catch (error) {
+      console.error("Error submitting correction:", error);
+      alert("Failed to submit correction. Please try again.");
+      correctionInput.disabled = false;
+      document.getElementById("submit-final-correction").disabled = false;
+    }
+  }
+
+  // Show success animation
+  function showSuccessAnimation() {
+    const gameScreen = document.getElementById("classic-game-screen");
+
+    // Add success overlay
+    const successOverlay = document.createElement("div");
+    successOverlay.className = "success-overlay";
+    successOverlay.innerHTML = `
+      <div class="success-content">
+        <div class="success-icon">🎉</div>
+        <h2>Fantastic!</h2>
+        <p>I guessed it correctly!</p>
+        <div class="success-sparkles">
+          <span>✨</span><span>🌟</span><span>⭐</span><span>💫</span>
+        </div>
+      </div>
+    `;
+
+    gameScreen.appendChild(successOverlay);
+
+    // Add animation class
+    setTimeout(() => {
+      successOverlay.classList.add("animate");
+    }, 100);
+
+    // Remove overlay and show play again options after animation
+    setTimeout(() => {
+      successOverlay.remove();
+      showPlayAgainOptions(true);
+    }, 2500);
+  }
+
+  // Show play again options
+  function showPlayAgainOptions(success) {
+    const answersContainer = document.querySelector(".answers");
+    answersContainer.innerHTML = `
+      <div class="play-again-section">
+        <h4>${success ? "🎉 Great game!" : "Thanks for helping me learn!"}</h4>
+        <div class="play-again-buttons">
+          <button class="answer-btn play-again-btn" id="play-again-btn">
+            <i class="fas fa-redo"></i> Play Again
+          </button>
+          <button class="answer-btn menu-btn" id="main-menu-btn">
+            <i class="fas fa-home"></i> Main Menu
+          </button>
+        </div>
+      </div>
+    `;
+
+    document.getElementById("play-again-btn").addEventListener("click", () => {
+      // Remove any overlays
+      const overlay = document.querySelector(".success-overlay");
+      if (overlay) overlay.remove();
+
+      // Restart the game
+      location.reload();
+    });
+
+    document.getElementById("main-menu-btn").addEventListener("click", () => {
+      showScreen("category");
     });
   }
 
