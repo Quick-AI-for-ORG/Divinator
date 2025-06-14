@@ -408,6 +408,12 @@ document.addEventListener("DOMContentLoaded", () => {
     setTimeout(() => {
       successOverlay.classList.add("animate");
     }, 100);
+
+    // Remove overlay and show play again options after animation
+    setTimeout(() => {
+      successOverlay.remove();
+      showPlayAgainOptions(true);
+    }, 2500);
   }
 
   // Show play again options
