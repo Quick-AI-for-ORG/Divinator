@@ -908,6 +908,50 @@ input[type="text"]:focus {
   color: white !important;
 }
 
+/* Reverse Mode Play Again Styles */
+.reverse-play-again-section {
+  text-align: center;
+  padding: 2rem;
+  background: var(--surface-light);
+  border-radius: 16px;
+  margin-top: 1rem;
+}
+
+.reverse-play-again-section h4 {
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+  font-size: 1.2rem;
+}
+
+.reverse-play-again-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.reverse-play-again-btn {
+  background: var(--primary) !important;
+  color: white !important;
+  border: none !important;
+}
+
+.reverse-play-again-btn:hover {
+  background: var(--primary-dark) !important;
+  transform: translateY(-2px);
+}
+
+.reverse-menu-btn {
+  background: var(--secondary) !important;
+  color: white !important;
+  border: none !important;
+}
+
+.reverse-menu-btn:hover {
+  background: var(--secondary-dark) !important;
+  transform: translateY(-2px);
+}
+
 /* Success Animation */
 .success-overlay {
   position: fixed;

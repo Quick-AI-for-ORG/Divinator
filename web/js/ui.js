@@ -162,8 +162,16 @@ document.addEventListener("DOMContentLoaded", () => {
 
       if (result.correct) {
         addAIResponse(`🎉 Correct! You guessed it!`);
+        // Show play again options after correct guess
+        setTimeout(() => {
+          showReversePlayAgainOptions(true);
+        }, 1500);
       } else {
         addAIResponse(`❌ Nope! It was ${result.actual_character}.`);
+        // Show play again options after wrong guess
+        setTimeout(() => {
+          showReversePlayAgainOptions(false);
+        }, 1500);
       }
 
       // Disable further guessing
@@ -272,6 +280,56 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
+  // Show play again options for reverse mode
+  function showReversePlayAgainOptions(success) {
+    const actionButtons = document.querySelector(".action-buttons");
+    actionButtons.innerHTML = `
+      <div class="reverse-play-again-section">
+        <h4>${success ? "🎉 Well done!" : "Better luck next time!"}</h4>
+        <div class="reverse-play-again-buttons">
+          <button class="guess-toggle-btn reverse-play-again-btn" id="reverse-play-again-btn">
+            <i class="fas fa-redo"></i> Play Again
+          </button>
+          <button class="guess-toggle-btn reverse-menu-btn" id="reverse-main-menu-btn">
+            <i class="fas fa-home"></i> Main Menu
+          </button>
+        </div>
+      </div>
+    `;
+
+    document
+      .getElementById("reverse-play-again-btn")
+      .addEventListener("click", () => {
+        // Clear conversation and restart reverse mode
+        conversationLog.innerHTML = "";
+
+        // Reset input fields
+        if (questionInput) {
+          questionInput.value = "";
+          questionInput.disabled = false;
+        }
+        if (guessInput) {
+          guessInput.value = "";
+          guessInput.disabled = false;
+        }
+        if (askButton) askButton.disabled = false;
+        if (submitGuessBtn) submitGuessBtn.disabled = false;
+        if (makeGuessBtn) makeGuessBtn.disabled = false;
+
+        // Hide guess input container
+        guessInputContainer.classList.add("hidden");
+
+        // Restart the game
+        location.reload();
+      });
+
+    document
+      .getElementById("reverse-main-menu-btn")
+      .addEventListener("click", () => {
+        showScreen("category");
+      });
+  }
+
   // Update reverse game UI
   function updateReverseGameUI() {
     // Update category badge
@@ -281,26 +339,41 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Clear any existing conversation if this is a fresh start
     if (divinatorGame.reverseConversation.length === 0) {
-      conversationLog.innerHTML = '';
-      
+      conversationLog.innerHTML = "";
+
       // Add welcome message
       const welcomeDiv = document.createElement("div");
       welcomeDiv.classList.add("ai-response");
-      welcomeDiv.innerHTML = `🎭 I've picked a character from <strong>${getCategoryDisplayName(selectedCategory)}</strong>! Ask me yes/no questions to figure out who it is.`;
+      welcomeDiv.innerHTML = `🎭 I've picked a character from <strong>${getCategoryDisplayName(
+        selectedCategory
+      )}</strong>! Ask me yes/no questions to figure out who it is.`;
       conversationLog.appendChild(welcomeDiv);
       conversationLog.scrollTop = conversationLog.scrollHeight;
     }
 
-    // Enable input if game is active
+    // Enable input if game is active and clear any previous values
     if (questionInput) {
+      questionInput.value = "";
       questionInput.disabled = false;
       questionInput.focus();
+    }
+    if (guessInput) {
+      guessInput.value = "";
+      guessInput.disabled = false;
     }
     if (askButton) {
       askButton.disabled = false;
     }
     if (makeGuessBtn) {
       makeGuessBtn.disabled = false;
+    }
+    if (submitGuessBtn) {
+      submitGuessBtn.disabled = false;
+    }
+
+    // Make sure guess input container is hidden initially
+    if (guessInputContainer) {
+      guessInputContainer.classList.add("hidden");
     }
   }
 
