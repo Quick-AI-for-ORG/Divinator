@@ -31,7 +31,7 @@ class Divinator:
         self.excluded_categories = set()
 
         if self.use_embeddings:
-            self.model = SentenceTransformer('all-MiniLM-L6-v2')
+            self.model = model = SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2")
             self.trait_text_map = {trait: self._prettify_trait(trait) for trait in self.traits}
             self.trait_embeddings = self.model.encode(
                 list(self.trait_text_map.values()), convert_to_tensor=True
@@ -297,7 +297,7 @@ class Divinator:
 if __name__ == "__main__":
     pack = "./Anime Character_cleaned.csv"
     rl_model_path = f"ppo_divinator_{pack[2:-4]}"
-    game = Divinator(pack, rl_model_path=rl_model_path, use_embeddings=True, debug_mode=True)
+    game = Divinator(pack, rl_model_path=None, use_embeddings=True, debug_mode=True)
     mode = input("Choose mode: (1) Classic Akinator, (2) Reverse Akinator : ").strip()
     if mode == '1':
         game.run()
