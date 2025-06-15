@@ -218,3 +218,9 @@
     font-size: 0.9rem;
   }
 }
+
+
+/* For webkit browsers */
+::-webkit-scrollbar {
+  display: none;
+}

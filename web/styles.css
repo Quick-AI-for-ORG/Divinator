@@ -1426,3 +1426,9 @@ input[type="text"]:focus {
     grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
   }
 }
+
+
+/* For webkit browsers */
+::-webkit-scrollbar {
+  display: none;
+}

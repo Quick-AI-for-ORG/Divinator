@@ -1139,3 +1139,9 @@ body {
 .hidden {
   display: none !important;
 }
+
+
+/* For webkit browsers */
+::-webkit-scrollbar {
+  display: none;
+}

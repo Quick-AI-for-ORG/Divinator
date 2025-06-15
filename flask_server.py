@@ -26,7 +26,7 @@ def start():
     mode = data.get("mode")
     available_packs = {"disney":"./Disney Character_cleaned.csv",
                        "anime":"./Anime Character_cleaned.csv",
-                       "comic_books":"./Comic Book Character_cleaned.csv",
+                       "comic":"./Comic Book Character_cleaned.csv",
                        "harry_potter":"./Harry Potter Character_cleaned.csv",
                        "star_wars":"./Star Wars Character_cleaned.csv",
                        "video_game":"./Video Game Character_cleaned_more.csv"
@@ -98,7 +98,9 @@ def get_question():
     
     # If the game is not over, store the trait for the next answer and return the question
     trait = next_trait 
-    return jsonify({"question": f"Does the character have {trait}?", "current_guess": guess, "current_confidence": f"{confidence:.0%}"})
+    to_return = trait
+    if 'is' in trait: to_return = to_return.replace('is ', '')
+    return jsonify({"question": f"Is the character {to_return}?", "current_guess": guess, "current_confidence": f"{confidence:.0%}"})
 
 @app.route("/answer", methods=["POST"]) # Renamed from /question POST for clarity
 def submit_answer():
