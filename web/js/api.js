@@ -3,7 +3,7 @@
  */
 class DivinatorAPI {
   constructor() {
-    this.baseUrl = "http://192.168.1.169:5000"; // Flask server URL
+    this.baseUrl = "http://192.168.1.44:5000"; // Flask server URL
     this.gameInitialized = false;
     this.currentCategory = null;
     this.currentMode = null;
