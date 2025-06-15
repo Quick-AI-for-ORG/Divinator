@@ -487,16 +487,15 @@ body {
   backdrop-filter: blur(10px);
 }
 
-
-
 .guess-name {
   font-size: 1.2rem;
   font-weight: 600;
-  display: block;
+  display: none;
   margin-bottom: 1rem;
 }
 
 .confidence-bar {
+  margin-top: 1rem;
   background: var(--glass-bg);
   border-radius: 10px;
   height: 20px;
